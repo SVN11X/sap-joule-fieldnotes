@@ -700,6 +700,10 @@
     {
       "termino": "A2A",
       "definicion": "Traductor abierto para que dos agentes distintos colaboren."
+    },
+    {
+      "termino": "GA",
+      "definicion": "General Availability. Versión disponible para todos los clientes."
     }
   ]
 }

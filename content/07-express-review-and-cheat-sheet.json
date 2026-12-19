@@ -543,6 +543,10 @@
     {
       "termino": "LeanIX",
       "definicion": "SAP LeanIX da contexto del paisaje de sistemas para validar soluciones."
+    },
+    {
+      "termino": "GA",
+      "definicion": "General Availability. Versión disponible para todos los clientes."
     }
   ]
 }
