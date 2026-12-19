@@ -31,7 +31,7 @@
   "laminas": [
     {
       "tipo": "portada",
-      "etiqueta": "Módulo 02 de 06 | Entender la Herramienta desde Cero",
+      "etiqueta": "Módulo 02 de 07 | Entender la Herramienta desde Cero",
       "titulo": "Construir paso a paso en [[Joule Studio]] con casos reales",
       "subtitulo": "Maqueta de pantalla, PRD real línea por línea, Memoria, Evaluaciones y duelo de herramientas.",
       "notas": "PORTADA MÓDULO 02 (23 láminas): aquí abrimos la herramienta de verdad. Verás cómo luce la pantalla, leerás un documento de requisitos (PRD) real línea por línea, cazarás un error en un Specification y aprenderás cuándo usar cada herramienta."
@@ -169,7 +169,7 @@
           "color": "verde"
         }
       ],
-      "notas": "LAS 6 ETAPAS OFICIALES SEGÚN SAP LEARNING (curso Introducing Joule Studio, lección Building Solutions with Joule Studio): 1) Business Intent: el problema de María y el resultado que busca. Joule Studio lo cruza con el contexto de la empresa, por ejemplo SAP LeanIX (el mapa de sistemas). 2) PRD (Product Requirements Document): reglas, alcance y fuera de alcance. 3) Specification: el plano técnico. 4) Solution: Joule Studio genera herramientas, memoria y prompt. 5) Testing: pruebas y evaluaciones. 6) Deployment: publicar en el runtime gestionado por SAP. Los usuarios lo usan desde Joule Work. Apréndelas con estos nombres en inglés, así las nombra el avatar."
+      "notas": "LAS 6 ETAPAS OFICIALES SEGÚN SAP LEARNING (curso Introducing Joule Studio, lecciones Creating an AI Agent with Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e y Creating n8n Workflows in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0, donde el Idea Board las llama Intent, Requirement, Specification, Solution, Testing y Deployment. El quiz oficial de la unidad 3 usa el orden business intent analysis, PRD, specification, code, testing, deployment): 1) Business Intent: el problema de María y el resultado que busca. Joule Studio lo cruza con el contexto de la empresa, por ejemplo SAP LeanIX (el mapa de sistemas). 2) PRD (Product Requirements Document): reglas, alcance y fuera de alcance. 3) Specification: el plano técnico. 4) Solution: Joule Studio genera herramientas, memoria y prompt. 5) Testing: pruebas y evaluaciones. 6) Deployment: publicar en el runtime gestionado por SAP. Los usuarios lo usan desde Joule Work. Apréndelas con estos nombres en inglés, así las nombra el avatar."
     },
     {
       "tipo": "duelo_plataformas",
@@ -335,7 +335,7 @@
           "icono": "lab"
         }
       ],
-      "notas": "DOS PIEZAS CLAVE DE SAP HELP PORTAL: Memory evita que el usuario deba repetir el número de factura en cada mensaje. Evaluations permite verificar automáticamente que el agente sigue respetando guardrails después de editar instrucciones."
+      "notas": "DOS PIEZAS CLAVE (resumen de estudio, no texto oficial): Memory evita que el usuario deba repetir el número de factura en cada mensaje. Evaluations permite verificar automáticamente que el agente sigue respetando guardrails después de editar instrucciones. Lo oficial: la lección Creating an AI Agent with Joule Studio dice que la evaluación revisa la calidad del comportamiento del agente con resultados de validación, chequeos de comportamiento y resultados por componente. La página Known Issues de SAP Help Portal advierte que la memoria de los agentes es limitada https://help.sap.com/docs/joule-studio/joule-studio/known-issues"
     },
     {
       "tipo": "antes_despues",
@@ -372,7 +372,7 @@
           "delta_color": "verde"
         }
       ],
-      "notas": "SAP HELP PORTAL (Evaluations y Memory): el examen distingue Evaluaciones Técnicas (grounding, exactitud, latencia, tasa de error) de Evaluaciones de Negocio (si la decisión aporta valor y cumple políticas), y Memoria corta de conversación frente a Memoria operativa persistida en SAP HANA Cloud.",
+      "notas": "AYUDA DE ESTUDIO, NO ETIQUETA OFICIAL: separar Evaluaciones Técnicas (grounding, exactitud, latencia, tasa de error) de Evaluaciones de Negocio (si la decisión aporta valor y cumple políticas) es una forma de ordenar tu respuesta. No encontramos una página de SAP que use esos dos nombres. Lo oficial está en la lección Creating an AI Agent with Joule Studio: pruebas de punta a punta, evaluación del comportamiento del agente y observabilidad con trazas, métricas y registros. La memoria persistida en SAP HANA Cloud viene de un blog de SAP Community (SAP HANA Cloud Agent Memory Service), no del curso del examen.",
       "etiqueta_actual": "Sin medir",
       "etiqueta_propuesta": "Con evaluaciones"
     },
