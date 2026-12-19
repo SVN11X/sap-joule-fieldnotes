@@ -44,7 +44,7 @@
     {
       "tipo": "agenda",
       "titular": "Cuatro bloques cortos construyen tu base desde [[qué es SAP]] hasta el [[examen]]",
-      "notas": "MAPA DE ESTE MÓDULO (28 láminas): Bloque 1 explica ERP, nube, API, chat vs agente e historia 2023-2026. Bloque 2 muestra el caso real de María con datos JSON reales. Bloque 3 explica por qué SAP no inventa datos. Bloque 4 detalla las reglas ocultas del examen gratuito."
+      "notas": "MAPA DE ESTE MÓDULO (29 láminas): Bloque 1 explica ERP, nube, API, chat vs agente e historia 2023-2026. Bloque 2 muestra el caso real de María con datos JSON reales. Bloque 3 explica por qué SAP no inventa datos. Bloque 4 detalla las reglas ocultas del examen gratuito."
     },
     {
       "tipo": "portadilla_capitulo",
@@ -510,7 +510,7 @@
         {
           "id": "contexto",
           "titulo": "2. Context",
-          "detalle": "Contrato y PDF 4.2",
+          "detalle": "and Analysis",
           "icono": "database"
         },
         {
@@ -537,7 +537,7 @@
           "desde": "agente",
           "hasta": "contexto",
           "evento": "Context",
-          "detalle": "Cruza USD 10,700 y PDF 4.2."
+          "detalle": "Une datos y cruza USD 10,700."
         },
         {
           "desde": "agente",
