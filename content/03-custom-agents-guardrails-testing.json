@@ -34,7 +34,7 @@
       "etiqueta": "Módulo 03 de 07 | Ejercicio Práctico 1 desde Cero",
       "titulo": "Construir, blindar y probar un [[Agente IA]] real",
       "subtitulo": "Plantilla de prompt línea por línea, laboratorio de ataques, 5 pruebas y detective de logs.",
-      "notas": "PORTADA MÓDULO 03 (21 láminas): te prepara para construir y defender el Ejercicio Práctico 1 (Custom Agent) sin tecnicismos ocultos."
+      "notas": "PORTADA MÓDULO 03 (20 láminas): te prepara para construir y defender el Ejercicio Práctico 1 (Custom Agent) sin tecnicismos ocultos."
     },
     {
       "tipo": "agenda",
@@ -465,7 +465,7 @@
         {
           "fase": "1. Quick Create",
           "horizonte": "Minutos 1 a 30",
-          "entregable": "Crear **Conversational Agent** desde **Idea Board**.",
+          "entregable": "Crear **Conversational Agent** con **Quick Create** activo.",
           "color": "azul"
         },
         {
@@ -481,13 +481,13 @@
           "color": "indigo"
         },
         {
-          "fase": "4. Sandbox",
+          "fase": "4. Probar",
           "horizonte": "Minutos 130 a 180",
           "entregable": "Correr **5 pruebas mock**, **logs** y exportar **ZIP**.",
           "color": "verde"
         }
       ],
-      "notas": "EJEMPLO CONTADO POR LA COMUNIDAD, NO ES EL ENUNCIADO OFICIAL. SAP advierte que saltarse los ejercicios o la guía del examen es la causa más común de reprobar: lee y sigue las instrucciones de tu Practice System completas. EJERCICIO PRÁCTICO 1 TÍPICO (Customer Billing Review Agent): crear agente conversacional con Quick Create, comparar factura y contrato, aplicar guardrails de solo lectura, ejecutar pruebas con datos mock en Sandbox, validar logs INFO/WARN/ERROR y respetar si la consigna exige dejarlo en Draft o Deploy."
+      "notas": "EJEMPLO CONTADO POR LA COMUNIDAD, NO ES EL ENUNCIADO OFICIAL. SAP advierte que saltarse los ejercicios o la guía del examen es la causa más común de reprobar: lee y sigue las instrucciones de tu Practice System completas. EJERCICIO PRÁCTICO 1 TÍPICO (Customer Billing Review Agent): crear agente conversacional con Quick Create, comparar factura y contrato, aplicar guardrails de solo lectura, ejecutar pruebas con datos mock, validar logs INFO/WARN/ERROR y respetar si la consigna exige dejarlo en Draft o Deploy. NOMBRES OFICIALES: Quick Create es una casilla del diálogo de creación, y después de Create Joule Studio guía por Intent, Requirements y Specification. La prueba antes de publicar se hace con Test Solution y Preview with Mock Data, y Draft es el estado de una solución sin publicar. Las guías de la comunidad llaman sandbox a esa prueba, pero ninguna fuente oficial usa esa palabra. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e y https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0"
     },
     {
       "tipo": "repaso",
