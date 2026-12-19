@@ -34,7 +34,7 @@
       "etiqueta": "Módulo 05 de 07 | Automatización y Privacidad desde Cero",
       "titulo": "Automatizar con [[n8n]] y proteger datos reales en [[SAP]]",
       "subtitulo": "Historia de n8n en SAP, ejemplo real de Webhook, Data Masking en vivo y torre de control.",
-      "notas": "PORTADA MÓDULO 05 (21 láminas): explica qué es n8n, qué es un Webhook, cómo se ve Data Masking con datos reales y por qué existe SAP AI Agent Hub."
+      "notas": "PORTADA MÓDULO 05 (23 láminas): explica qué es n8n, qué es un Webhook, cómo se ve Data Masking con datos reales y por qué existe SAP AI Agent Hub."
     },
     {
       "tipo": "agenda",
@@ -76,7 +76,7 @@
         }
       ],
       "hallazgo": "n8n es una herramienta low-code que orquesta agentes y automatizaciones de SAP y de terceros.",
-      "notas": "Imagen oficial: SAP TechEd 2025 XP262 (SAP-samples), licencia Apache-2.0, fuente assets/photos/collected/sap-teched-build-process-automation-ui.png. HISTORIA CORREGIDA: en SAP TechEd 2025 (noviembre de 2025, Berlín) SAP y n8n anunciaron una alianza para que agentes de Joule Studio y agentes de n8n trabajen juntos. FUENTE: https://news.sap.com/2025/11/sap-empowers-developers-drive-business-ai-revolution/ . El 12 de mayo de 2026, en SAP Sapphire, SAP anunció una inversión minoritaria en n8n y un acuerdo de varios años para incluir n8n dentro de Joule Studio, con disponibilidad general prevista para el tercer trimestre de 2026 (Q3 2026). FUENTES: https://tech.eu/2026/05/12/n8n-s-valuation-doubles-to-5-2bn-following-sap-strategic-investment/ y https://erp.today/sap-moves-agent-orchestration-into-joule-studio-with-n8n-deal/ . DEFINICIÓN: n8n es una herramienta low-code de automatización de flujos integrada en Joule Studio para crear agentic workflows. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Creating n8n Workflows in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0"
+      "notas": "Imagen oficial: SAP TechEd 2025 XP262 (SAP-samples), licencia Apache-2.0, fuente assets/photos/collected/sap-teched-build-process-automation-ui.png. HISTORIA CORREGIDA: en SAP TechEd 2025 (noviembre de 2025, Berlín) SAP y n8n anunciaron una alianza para que agentes de Joule Studio y agentes de n8n trabajen juntos. FUENTE: https://news.sap.com/2025/11/sap-empowers-developers-drive-business-ai-revolution/ . El 12 de mayo de 2026, en SAP Sapphire, SAP anunció una inversión minoritaria en n8n y un acuerdo de varios años para incluir n8n dentro de Joule Studio, con disponibilidad general prevista para el tercer trimestre de 2026 (Q3 2026). FUENTES: https://tech.eu/2026/05/12/n8n-s-valuation-doubles-to-5-2bn-following-sap-strategic-investment/ y https://erp.today/sap-moves-agent-orchestration-into-joule-studio-with-n8n-deal/ . DEFINICIÓN: n8n es una herramienta low-code de automatización de flujos integrada en Joule Studio para crear agentic workflows. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Creating n8n Workflows in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0 FUENTE OFICIAL (video de demostración, subtítulos): https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e . Joule Studio incluye n8n: agentes, automatizaciones y aprobaciones humanas en un solo flujo. Se diseña en el lienzo visual o se genera el flujo con lenguaje natural, y luego se ajusta con controles visuales o código. Quien desarrolla abre la vista de código para ver la lógica de cada nodo. Los flujos se conectan a SAP S/4HANA y SAP Task Center, a muchas herramientas de terceros y, con integraciones propias, a cualquier sistema mediante SAP Integration Suite. Identidad, acceso y auditoría vienen integrados, y los flujos manejan reintentos, excepciones y escala."
     },
     {
       "tipo": "maqueta",
@@ -223,7 +223,77 @@
           "color": "verde"
         }
       ],
-      "notas": "IDEA BOARD: Intent es el documento formal con problema, metas y contexto. Requirement es el PRD con propuesta de valor y objetivos, por ejemplo automatizar la entrada de órdenes de compra con una OData API. Specification trae detalles técnicos, directorios de activos y pasos de implementación, y Joule Studio descarga las especificaciones de API y prepara la estructura de la solución. Solution configura el System Prompt, que define el rol y comportamiento del agente (por ejemplo un asistente de órdenes de compra), y la LLM Configuration, que elige el modelo y parámetros como la creatividad (temperature). El n8n canvas conecta nodos como webhook trigger, clasificación con IA, transformación de datos e integración con SAP Task Center. Testing ejecuta pruebas automáticas de estructura, disponibilidad del servidor y lógica del agente, y se revisan resultados y puntajes de cobertura. Deployment elige el entorno destino, por ejemplo Development, y Joule Studio empaqueta y despliega. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Creating n8n Workflows in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0\n\nGLOSARIO DE LA LÁMINA: PRD: Product Requirements Document, documento de requisitos del producto. | LLM: Large Language Model, modelo de lenguaje grande que entiende y genera texto."
+      "notas": "IDEA BOARD: Intent es el documento formal con problema, metas y contexto. Requirement es el PRD con propuesta de valor y objetivos, por ejemplo automatizar la entrada de órdenes de compra con una OData API. Specification trae detalles técnicos, directorios de activos y pasos de implementación, y Joule Studio descarga las especificaciones de API y prepara la estructura de la solución. Solution configura el System Prompt, que define el rol y comportamiento del agente (por ejemplo un asistente de órdenes de compra), y la LLM Configuration, que elige el modelo y parámetros como la creatividad (temperature). El n8n canvas conecta nodos como webhook trigger, clasificación con IA, transformación de datos e integración con SAP Task Center. Testing ejecuta pruebas automáticas de estructura, disponibilidad del servidor y lógica del agente, y se revisan resultados y puntajes de cobertura. Deployment elige el entorno destino, por ejemplo Development, y Joule Studio empaqueta y despliega. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Creating n8n Workflows in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0\n\nGLOSARIO DE LA LÁMINA: PRD: Product Requirements Document, documento de requisitos del producto. | LLM: Large Language Model, modelo de lenguaje grande que entiende y genera texto. DETALLE EN PANTALLA: ver las láminas siguientes. En el paso Requirement la lección muestra requisitos con trazabilidad a objetivos y el botón Generate Specifications."
+    },
+    {
+      "tipo": "hoja_de_ruta",
+      "capitulo": 1,
+      "subtema": "Flujo oficial",
+      "titular": "Así [[Joule Studio]] construye un flujo [[n8n]] desde una [[intención]]",
+      "fases": [
+        {
+          "fase": "1. Create n8n Workflow",
+          "horizonte": "Diálogo",
+          "entregable": "Eliges **Solution**, **Name** e **Intent Statement**.",
+          "color": "azul"
+        },
+        {
+          "fase": "2. Intent",
+          "horizonte": "intent.md",
+          "entregable": "Revisas metas y pulsas **Generate Requirements**.",
+          "color": "teal"
+        },
+        {
+          "fase": "3. Requirements",
+          "horizonte": "PRD",
+          "entregable": "Revisas 5 requisitos y pulsas **Generate Specifications**.",
+          "color": "indigo"
+        },
+        {
+          "fase": "4. Test y Deploy Now",
+          "horizonte": "Confirm Deploy Solution",
+          "entregable": "Elige el sistema destino y pulsa **Deploy Now**.",
+          "color": "verde"
+        }
+      ],
+      "notas": "PRD significa Product Requirements Document. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0 . Diálogo Create n8n Workflow: subtítulo Build agentic workflows that orchestrate SAP and n8n agents and automations across the enterprise. Campos Solution (New Solution), Name (First Workflow) e Intent Statement. Ejemplo de intención: un agente de IA que usa flujos n8n para conectar con SAP S/4HANA Private Cloud, traer órdenes de compra nuevas, responder preguntas sobre una orden y enviarlas a aprobación en SAP Task Center. La casilla Quick Create omite el refinamiento de la intención. Botones Create y Cancel. Paso intención: se guarda intent.md con Business Challenge y Business Goals & Success Criteria (tabla con Metric, Baseline, Target, Timeline, Process / Capability, Source). Joule dice que construirá 3 componentes conectados: n8n Workflow, AI Agent (Python) y MCP Server. Confirma la API OData CE_PURCHASEORDER_0001 de SAP S/4HANA como fuente, que el nodo SAP Task Center está disponible en n8n y que no existe un MCP server previo para la API de órdenes, así que genera uno. Paso requisitos: product-requirements-document.md con Title, Date, Owner y Solution Category, y las secciones Product Purpose & Value Proposition con Elevator Pitch, Expected Value y Product Objectives. El chat lista 5 requisitos obligatorios ligados a 3 objetivos: R1 traer órdenes nuevas de SAP S/4HANA, R2 responder consultas en lenguaje natural con el agente, R3 enviar órdenes a SAP Task Center, R4 registrar decisiones y actualizar SAP, R5 disparo programado más webhook bajo demanda. Añade 4 hitos instrumentados para observabilidad y la arquitectura n8n Workflow + AI Agent (Python/A2A) + MCP Server propio sobre la API OData. Botón Generate Specifications. Etapa Solution: System Prompt (el rol del agente, por ejemplo asistente de órdenes de compra) y LLM Configuration (el modelo, por ejemplo Claude 3.5 Sonnet, y parámetros como temperature)."
+    },
+    {
+      "tipo": "codigo_paso",
+      "capitulo": 1,
+      "subtema": "Lienzo oficial",
+      "titular": "El lienzo oficial [[po-processing-workflow]] recorre siete nodos de principio a fin",
+      "archivo": "po-processing-workflow-nodos.txt",
+      "lineas": [
+        "1. PO Processing Requested (webhook trigger)",
+        "2. Fetch New Purchase Orders (S4HANA)",
+        "3. Analyze PO Readiness",
+        "4. Approve Purchase Order",
+        "5. Route Approval Decision: approved o rejected",
+        "6. Update PO Status Approved o Rejected (S4HANA)",
+        "7. Respond: Decision Recorded"
+      ],
+      "focos": [
+        {
+          "desde": 1,
+          "hasta": 2,
+          "titulo": "Entrada",
+          "detalle": "Un webhook despierta el flujo y trae las órdenes nuevas."
+        },
+        {
+          "desde": 4,
+          "hasta": 5,
+          "titulo": "Decisión",
+          "detalle": "Se pide la aprobación y el flujo se divide en dos ramas."
+        },
+        {
+          "desde": 6,
+          "hasta": 7,
+          "titulo": "Cierre",
+          "detalle": "S4HANA se actualiza y el flujo responde."
+        }
+      ],
+      "notas": "FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0 . Lienzo del flujo po-processing-workflow con el botón Execute workflow y el panel Logs. La solución construida despliega 4 activos juntos: po-processing-agent (AI Agent), po-processing-workflow (n8n Workflow), sap-s4-ce-purchaseorder-0001-mcp-server y po-processing-workflow-mcp-server (ambos MCP Server). Pruebas en el chat: 107 pasaron, 0 fallaron, 77 % de cobertura. Testing Overview: Total Tests 107, Passed 107, Failed 0, Score 100 %, con el botón Test Solution. Para desplegar basta decir Deploy this solution. El diálogo Confirm Deploy Solution dice: Select the target system for each required connection. If only one system is available for a type, it has been pre-selected for you. La conexión de ejemplo es Purchase Order (1) hacia un sistema s4hana.cloud.sap. Muestra un indicador Quota, los botones Deploy Now y Cancel, y avisa que el despliegue puede tardar unos minutos. Las pruebas revisan estructura, disponibilidad de servidores y lógica del agente con puntajes de cobertura, y el despliegue apunta a un entorno como Development.\n\nGLOSARIO DE LA LÁMINA: S4HANA: SAP S/4HANA, el sistema ERP de SAP. | PO: Purchase Order, orden de compra."
     },
     {
       "tipo": "portadilla_capitulo",
