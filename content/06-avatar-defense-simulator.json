@@ -34,7 +34,7 @@
       "etiqueta": "Módulo 06 de 07 | Entrenamiento Final Anti-Estrés",
       "titulo": "Superar la charla con el [[Avatar IA]] sin bloquearte",
       "subtitulo": "Pantallas listas, bloques cortos de 24 h, fórmula de 3 frases y simulacro en español.",
-      "notas": "PORTADA MÓDULO 06 (23 láminas): te entrena para la experiencia real del examen con bloques cortos, calma mental y respuestas modelo listas."
+      "notas": "PORTADA MÓDULO 06 (24 láminas): te entrena para la experiencia real del examen con bloques cortos, calma mental y respuestas modelo listas."
     },
     {
       "tipo": "agenda",
@@ -140,7 +140,7 @@
           "icono": "accept"
         }
       ],
-      "notas": "REGLAS DEL DÍA DEL EXAMEN (FAQ oficial https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs). Se inicia desde la página de certificación con Go to Certification Exam, o desde el learning journey con Open. En el primer arranque el micrófono es obligatorio y la cámara es opcional. Entras al roleplay con tu SAP Universal ID, sin otro registro. El botón de pausa congela el roleplay con IA, pero no detiene la cuenta atrás general del examen. El menú Language está abajo a la izquierda de la vista previa del video. Si necesitas ayuda durante el examen, crea un caso con Service Category Scenario Based Assessment. REINTENTO: la FAQ general dice que si repruebas y aún queda tiempo en el reloj puedes reintentar de inmediato y cuenta como un solo intento. La FAQ de la campaña gratuita dice que un intento fallido se consume y no menciona esto. Confirma con soporte de SAP antes de confiar en el reintento. Fuente campaña: https://learning.sap.com/helpcenter/certification-support/free-joule-studio EN LA CHARLA: habla como si guiaras a un cliente real, con calma y a fondo. El avatar no te interrumpe, y es mejor dar más información que poca. Para mejorar una respuesta di algo como let me start again. Cuando respondes todo, la IA termina sola y pulsas Save and View Analysis. Luego recibes consejos de coaching y comentarios con fortalezas y áreas por mejorar. El examen por escenarios no tiene supervisión (no proctored) y se rige por los SAP Standard Terms and Conditions. FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs"
+      "notas": "REGLAS DEL DÍA DEL EXAMEN (FAQ oficial https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs). Se inicia desde la página de certificación con Go to Certification Exam, o desde el learning journey con Open. En el primer arranque el micrófono es obligatorio y la cámara es opcional. Entras al roleplay con tu SAP Universal ID, sin otro registro. El botón de pausa congela el roleplay con IA, pero no detiene la cuenta atrás general del examen. El menú Language está abajo a la izquierda de la vista previa del video. Si el avatar sale en otro idioma, la FAQ pide reiniciar por completo el navegador, dejar el inglés como primer idioma preferido del navegador y borrar la caché. Si sigue igual, crea un caso. La evaluación admite 22 idiomas. Si necesitas ayuda durante el examen, crea un caso con Service Category Scenario Based Assessment. REINTENTO: la FAQ general dice que si repruebas y aún queda tiempo en el reloj puedes reintentar de inmediato y cuenta como un solo intento. La FAQ de la campaña gratuita dice que un intento fallido se consume y no menciona esto. Confirma con soporte de SAP antes de confiar en el reintento. Fuente campaña: https://learning.sap.com/helpcenter/certification-support/free-joule-studio EN LA CHARLA: habla como si guiaras a un cliente real, con calma y a fondo. El avatar no te interrumpe, y es mejor dar más información que poca. Para mejorar una respuesta di algo como let me start again. Cuando respondes todo, la IA termina sola y pulsas Save and View Analysis. Luego recibes consejos de coaching y comentarios con fortalezas y áreas por mejorar. El examen por escenarios no tiene supervisión (no proctored) y se rige por los SAP Standard Terms and Conditions. FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs"
     },
     {
       "tipo": "tarjetas",
@@ -174,7 +174,7 @@
           "icono": "accept"
         }
       ],
-      "notas": "CÓMO EMPEZAR: en la página de certificación pulsa Go to Certification Exam, acepta los términos, pulsa Start Certification Exam y elige Scenario-Based Assessment en el cuadro Activity. Da acceso al micrófono y, si quieres, a la cámara. Se abre una ventana de video y el avatar IA inicia la conversación. Antes, activa el cupón y haz el ejercicio práctico: es requisito previo y sin él no puedes aprobar. Al inscribirte en el sistema de práctica empiezan las 24 horas, y al vencer ya no puedes rendir. En el roleplay compartes pantalla para mostrar cómo construiste y extendiste agentes, y la IA evalúa tus respuestas y tu trabajo práctico con criterios definidos por expertos. Al final revisas tu análisis y envías. FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs y https://learning.sap.com/certifications/sap-certified-joule-studio-developer"
+      "notas": "CÓMO EMPEZAR: en la página de certificación pulsa Go to Certification Exam, acepta los términos, pulsa Start Certification Exam y elige Scenario-Based Assessment en el cuadro Activity. Da acceso al micrófono y, si quieres, a la cámara. Se abre una ventana de video y el avatar IA inicia la conversación. Antes, activa el cupón y haz el ejercicio práctico: es requisito previo y sin él no puedes aprobar. Al inscribirte en el sistema de práctica empiezan las 24 horas, y al vencer ya no puedes rendir. En el roleplay compartes pantalla para mostrar cómo construiste y extendiste agentes, y la IA evalúa tus respuestas y tu trabajo práctico con criterios definidos por expertos. Al final revisas tu análisis y envías. RUTA SIN IA: al empezar eliges el roleplay con IA o grabar un video. El video va solo en inglés, en .mp4, con pantalla y audio, y pesa menos de 1.000 MB. En Mac graba con Shift + Command + 5. El archivo queda como .mov en el Escritorio y solo puedes renombrarlo a .mp4 si el códec es H.264, si no, usa un conversor. En Windows usa Microsoft Clipchamp, que viene en casi todos los equipos con Windows 11: Record Create, Screen, elige el micrófono, comparte la ventana de Joule Studio y graba. Si pesa más de 1.000 MB, expórtalo de nuevo en 720p (en Mac con QuickTime, File, Export As, 720p). Antes de subirlo revisa que la pantalla se lea, el audio se oiga claro, se vea Joule Studio, respondiste y mostraste todo lo pedido y el video se reproduce completo. Haz antes una grabación corta de prueba y no esperes al final del plazo para exportar y subir. Lo revisan personas y el resultado tarda hasta 20 días hábiles. FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/free-joule-studio FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs y https://learning.sap.com/certifications/sap-certified-joule-studio-developer"
     },
     {
       "tipo": "maqueta",
@@ -252,6 +252,40 @@
         }
       ],
       "notas": "TRABAJA EN BLOQUES DE 45 MINUTOS: descansa 10 minutos entre bloques, exporta tu respaldo ZIP al terminar cada práctica y deja siempre 2 horas de colchón antes de la hora 24. PLAZOS: según la página de campaña (https://learning.sap.com/joule-studio-certification) reclama el cupón gratis hasta el 31 de diciembre de 2026 y completa la certificación hasta el 31 de enero de 2027. En More time to get certified, quien ya reclamó el cupón tiene hasta el 31 de enero de 2027 para rendir. Una respuesta de la FAQ gratis antigua aún dice 31 de diciembre y la página de campaña la extiende. No lo dejes para los últimos días. FUENTE OFICIAL: https://learning.sap.com/joule-studio-certification"
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 1,
+      "subtema": "Después del examen",
+      "titular": "Si apruebas recibes tu [[insignia]], si repruebas activas el [[plan B]]",
+      "idea_clave": {
+        "etiqueta": "Plan B",
+        "texto": "El intento gratis no se repite. Desde el **1 de enero de 2027** compras otro."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "1. Si apruebas",
+          "titulo": "Insignia y certificado",
+          "detalle": "Aparecen en la sección Certification de tu perfil de SAP Learning.",
+          "color_hex": "#188918",
+          "icono": "badge"
+        },
+        {
+          "etiqueta": "2. Si repruebas",
+          "titulo": "Intento consumido",
+          "detalle": "No puedes volver a inscribirte en la campaña gratis.",
+          "color_hex": "#0070F2",
+          "icono": "restart"
+        },
+        {
+          "etiqueta": "3. Desde 2027",
+          "titulo": "Intentos pagados",
+          "detalle": "Hasta 4 en 12 meses, con 24 horas entre intentos.",
+          "color_hex": "#5D36FF",
+          "icono": "calendar"
+        }
+      ],
+      "notas": "DESPUÉS DEL EXAMEN (FAQ oficial de la campaña https://learning.sap.com/helpcenter/certification-support/free-joule-studio). RESULTADO: en el examen por escenarios el resultado suele aparecer apenas lo envías o poco después. Por la ruta de video tarda hasta 20 días hábiles. SI APRUEBAS: la insignia digital y el certificado aparecen en la sección Certification de tu perfil de SAP Learning, y puedes verificar y compartir la insignia en la página de verificación de insignias de SAP. La certificación vale como cualquier otra de SAP y la conservas cuando termina la campaña. Cuando pasa al portafolio comercial se aplican las reglas normales de Stay Certified, el programa de SAP para mantener vigente una certificación. SI REPRUEBAS: la campaña da un solo intento y el intento fallido se consume. No puedes inscribirte otra vez. Para volver a intentarlo espera al fin de la campaña. Desde el 1 de enero de 2027 el examen pasa al portafolio comercial y puedes comprar un intento o usar los de una suscripción a SAP Learning Hub. El intento gratis fallido no cuenta para tu límite de intentos pagados. REGLA GENERAL DE INTENTOS (FAQ de exámenes por escenario https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs): puedes rendir el mismo examen hasta cuatro veces en 12 meses, con 24 horas de espera entre intentos. Tras cuatro intentos fallidos debes esperar un año desde el último."
     },
     {
       "tipo": "portadilla_capitulo",
