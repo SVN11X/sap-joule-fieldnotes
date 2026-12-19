@@ -238,19 +238,19 @@
         {
           "etiqueta": "Palanca 2",
           "titulo": "Tools",
-          "detalle": "Añade las herramientas que puede usar.",
+          "detalle": "Añade herramientas. En GA llegan pronto.",
           "color_hex": "#5D36FF",
           "icono": "puzzle"
         },
         {
           "etiqueta": "Palanca 3",
           "titulo": "Hooks",
-          "detalle": "Añade controles antes o después de actuar.",
+          "detalle": "Añade controles. En GA llegan pronto.",
           "color_hex": "#188918",
           "icono": "shield"
         }
       ],
-      "notas": "Fuente: módulo 04 de este repositorio. Según una guía externa (no oficial, https://www.erpqna.com/sap-joule-studio-certification-c-jsd-build-then-defend/), crear un agente nuevo por defecto en vez de extender uno entregado por SAP es una forma común de perder puntos."
+      "notas": "Fuente: módulo 04 de este repositorio. Según una guía externa (no oficial, https://www.erpqna.com/sap-joule-studio-certification-c-jsd-build-then-defend/), crear un agente nuevo por defecto en vez de extender uno entregado por SAP es una forma común de perder puntos. LÍMITE GA: en el alcance de GA (General Availability) solo se admiten extensiones de tipo Instructions. Tools y Hooks llegan pronto y solo un administrador despliega una extensión. Si el avatar pregunta, explica el diseño y lo que GA soporta hoy. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
     },
     {
       "tipo": "tarjetas",
@@ -376,7 +376,7 @@
           "icono": "shield"
         }
       ],
-      "notas": "Fórmula del módulo 06. Ejemplo con María: C, evitar pagar USD 1,800 de más. A, extendí el agente SAP con una herramienta y un Hook. G, solo lectura y firma humana."
+      "notas": "Fórmula del módulo 06. Ejemplo con María: C, evitar pagar USD 1,800 de más. A, extendí el agente SAP con una herramienta y un Hook. G, solo lectura y firma humana. LÍMITE GA: en el alcance de GA (General Availability) solo se admiten extensiones de tipo Instructions. Tools y Hooks llegan pronto y solo un administrador despliega una extensión. Si el avatar pregunta, explica el diseño y lo que GA soporta hoy. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
     },
     {
       "tipo": "concepto_visual",
@@ -413,7 +413,7 @@
             ],
             [
               "Extender",
-              "Instructions, Tools y Hooks antes de crear."
+              "Instructions hoy en GA. Tools y Hooks pronto."
             ],
             [
               "Conectar",
@@ -437,7 +437,7 @@
         }
       ],
       "hallazgo": "respondes en tres frases cortas.",
-      "notas": "Imprime esta lámina. Resume todo el repaso en una página. Fila Examen: FAQ oficial https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs"
+      "notas": "Imprime esta lámina. Resume todo el repaso en una página. Fila Examen: FAQ oficial https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs LÍMITE GA: en el alcance de GA (General Availability) solo se admiten extensiones de tipo Instructions. Tools y Hooks llegan pronto y solo un administrador despliega una extensión. Si el avatar pregunta, explica el diseño y lo que GA soporta hoy. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
     },
     {
       "tipo": "repaso",
