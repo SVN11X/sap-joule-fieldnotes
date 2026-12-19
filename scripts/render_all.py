@@ -22,6 +22,7 @@ DECKS = [
     ("content/04-lob-extensions-mcp-hooks.json", "build/04_Extension_Agentes_SAP_LoB_MCP_y_Hooks.pptx"),
     ("content/05-n8n-workflows-and-governance.json", "build/05_Orquestacion_n8n_Workflows_y_Gobernanza_GRC.pptx"),
     ("content/06-avatar-defense-simulator.json", "build/06_Simulador_Defensa_Avatar_IA_y_Cheat_Sheet.pptx"),
+    ("content/07-express-review-and-cheat-sheet.json", "build/07_Repaso_Expres_y_Hoja_de_1_Pagina.pptx"),
 ]
 
 FORBIDDEN = [";", "\u2014", "\u2022", "\u00b7", "~", "'"]
