@@ -31,10 +31,10 @@
   "laminas": [
     {
       "tipo": "portada",
-      "etiqueta": "Módulo 04 de 06 | Ejercicio Práctico 2 y Protocolos",
+      "etiqueta": "Módulo 04 de 07 | Ejercicio Práctico 2 y Protocolos",
       "titulo": "Adaptar agentes SAP con [[MCP]], [[A2A]] y [[Hooks]]",
       "subtitulo": "Historia real (2024 a 2026), código real de mensajes y caso de la Factura 90412.",
-      "notas": "PORTADA MÓDULO 04 (21 láminas): explica desde cero qué son agentes estándar SAP (LoB), MCP, A2A y Hooks, mostrando exactamente cómo se ven sus mensajes en la vida real."
+      "notas": "PORTADA MÓDULO 04 (22 láminas): explica desde cero qué son agentes estándar SAP (LoB), MCP, A2A y Hooks, mostrando exactamente cómo se ven sus mensajes en la vida real."
     },
     {
       "tipo": "agenda",
@@ -71,7 +71,7 @@
         }
       ],
       "regla": "Adapta primero lo que SAP ya trae. Crea de cero solo en procesos únicos.",
-      "notas": "ANALOGÍA DEL AUTO: adaptar un agente estándar SAP (llamado agente LoB, de área de negocio como Finanzas o Compras) es como comprar un auto listo y ponerle tu GPS, en vez de fabricar el motor en casa."
+      "notas": "ANALOGÍA DEL AUTO: adaptar un agente estándar SAP (llamado agente LoB, de área de negocio como Finanzas o Compras) es como comprar un auto listo y ponerle tu GPS, en vez de fabricar el motor en casa. DATO OFICIAL: SAP entrega agentes listos para finanzas, cadena de suministro, RR. HH., compras y experiencia del cliente. Joule Studio los extiende con lógica de negocio propia, herramientas extra y comportamiento adaptado, siguiendo los principios de clean core. Una extensión es un artefacto separado: el código original del agente no cambia y no se expone al desarrollador de la extensión. Ya desplegada, la extensión se activa cuando el agente estándar se invoca desde Joule Work. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Understanding SAP-Delivered Agent Extensions https://learning.sap.com/courses/introducing-joule-studio/understanding-sap-delivered-agent-extensions_f7823672-7abd-4449-bb3a-59b33190e74e"
     },
     {
       "tipo": "tarjetas",
@@ -109,7 +109,7 @@
           "icono": "bell"
         }
       ],
-      "notas": "EJERCICIO PRÁCTICO 2: en el examen extenderás un agente estándar usando estas tres palancas limpias (y haciendo pruebas de regresión para confirmar que las funciones originales siguen andando)."
+      "notas": "EJERCICIO PRÁCTICO 2: en el examen extenderás un agente estándar usando estas tres palancas limpias (y haciendo pruebas de regresión para confirmar que las funciones originales siguen andando). DATO OFICIAL: son los tres tipos de punto de extensión. Instructions dan contexto del escenario, reglas de negocio y límites, por ejemplo pautas de negociación. Tools conectan sistemas y servicios extra mediante Model Context Protocol (MCP). Hooks ejecutan lógica propia antes o después del agente, por ejemplo un workflow que avisa a un equipo cuando se marca una factura de cuentas por pagar. No todos los agentes soportan todos los puntos: Joule Studio muestra las capacidades y puntos soportados de cada agente, revísalos antes de escribir requisitos. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Understanding SAP-Delivered Agent Extensions https://learning.sap.com/courses/introducing-joule-studio/understanding-sap-delivered-agent-extensions_f7823672-7abd-4449-bb3a-59b33190e74e"
     },
     {
       "tipo": "hoja_de_ruta",
@@ -143,6 +143,39 @@
         }
       ],
       "notas": "EJEMPLO CONTADO POR LA COMUNIDAD, NO ES EL ENUNCIADO OFICIAL. Sigue siempre las instrucciones de tu Practice System completas. Una guía externa advierte que crear un agente nuevo cuando la tarea pide extender uno de SAP es una forma común de perder puntos. EJERCICIO PRÁCTICO 2 TÍPICO (Extend the Financial Closing Assistant): abre el Agent Catalog, crea una Agent Extension sin modificar el código estándar (principio Clean Core), añade reglas de escalación Critical, Urgent y Flag manteniendo solo lectura, y corre pruebas de regresión."
+    },
+    {
+      "tipo": "hoja_de_ruta",
+      "capitulo": 1,
+      "subtema": "Recorrido oficial de SAP",
+      "titular": "Así se crea una [[extensión]] en [[Joule Studio]] paso a paso",
+      "fases": [
+        {
+          "fase": "1. Crear",
+          "horizonte": "Extension y Agent Catalog",
+          "entregable": "Elige **Extension** y abre el **Agent Catalog**.",
+          "color": "azul"
+        },
+        {
+          "fase": "2. Intent",
+          "horizonte": "Intent Statement",
+          "entregable": "Nombra la extensión y escribe el **Intent Statement**.",
+          "color": "teal"
+        },
+        {
+          "fase": "3. Revisar",
+          "horizonte": "PRD y artefactos",
+          "entregable": "Lee el **PRD** y mira **solution.yaml** en el File Explorer.",
+          "color": "indigo"
+        },
+        {
+          "fase": "4. Manage",
+          "horizonte": "Deploy y validar",
+          "entregable": "Pasa a **Manage**, haz **Deploy** y valida.",
+          "color": "verde"
+        }
+      ],
+      "notas": "RECORRIDO OFICIAL EN ORDEN. 1) Crea una solución nueva (opciones: agentes, workflows, aplicaciones, data products y extensiones) y elige Extension. 2) En la pantalla Create an Agent Extension, el botón junto al campo Agent abre el Agent Catalog, donde puedes explorar, buscar y filtrar. Cada agente muestra su descripción y sus puntos de extensión soportados: instructions, servidores MCP y hooks antes o después de la ejecución. 3) Revisa los detalles y pulsa Select Agent. Ejemplo oficial: el Sourcing Negotiation Agent de SAP, que analiza ofertas de proveedores y recomienda estrategias de negociación. 4) Pon un nombre, por ejemplo Sourcing Agent Extension, y escribe la conducta de negocio en Intent Statement. Intención del ejemplo: añadir un resumen ejecutivo a los análisis de ofertas con cumplimiento y auditoría, posición competitiva y riesgos, conservando la funcionalidad estándar del agente. 5) Quick Create, si está activo, omite las preguntas de aclaración. Pulsa Create y Joule Studio muestra el progreso de generación. 6) Revisa el Product Requirements Document (PRD): propósito, objetivos de negocio, métricas de éxito y requisitos funcionales. Comprueba que conserva las capacidades del agente original. 7) En el File Explorer verás archivos de configuración, especificaciones y activos. solution.yaml define la solución y referencia sus activos. En el ejemplo se generó la extensión más un workflow post-hook llamado executive-summary-post-hook que añade el resumen a la salida del agente. 8) Cambia de Develop a Manage. Overview muestra datos de creación, producto SAP asociado, descripción y estado de despliegue. Manage también da despliegue, gestión de versiones y monitoreo. Pulsa Deploy, revisa el estado y valida. GESTIÓN: puedes ver estado e historial de despliegue, hacer undeploy cuando ya no se necesite o se reemplace, y aplicar gobierno y controles de acceso. Si SAP actualiza el agente entregado, revisa que las extensiones sigan siendo compatibles. GLOSARIO DE LA LÁMINA: PRD: documento de requisitos del producto que Joule Studio genera. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Extending a Standard Agent Using Joule Studio https://learning.sap.com/courses/introducing-joule-studio/extending-a-standard-agent-using-joule-studio_fa8fe90b-a044-48e2-aed8-5c52df401f35"
     },
     {
       "tipo": "portadilla_capitulo",
@@ -361,7 +394,7 @@
           "color": "verde"
         }
       ],
-      "notas": "SECUENCIA CLARA: el agente decide consultar con MCP; al terminar con excepción, el Post-Hook se dispara automáticamente el 100 % de las veces y crea la tarea en SAP Task Center."
+      "notas": "SECUENCIA CLARA: el agente decide consultar con MCP; al terminar con excepción, el Post-Hook se dispara automáticamente el 100 % de las veces y crea la tarea en SAP Task Center. Ejemplo oficial de Hook: un workflow que avisa a un equipo cuando se marca una factura de cuentas por pagar. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Understanding SAP-Delivered Agent Extensions https://learning.sap.com/courses/introducing-joule-studio/understanding-sap-delivered-agent-extensions_f7823672-7abd-4449-bb3a-59b33190e74e"
     },
     {
       "tipo": "prediccion",
@@ -508,6 +541,34 @@
       ],
       "explicacion": "Un [[Post-Hook]] ejecuta lógica fija garantizada fuera del modelo de lenguaje, asegurando auditoría y control humano.",
       "notas": "QUIZ 2 MÓDULO 04."
+    },
+    {
+      "tipo": "quiz",
+      "capitulo": 3,
+      "subtema": "Chequeo 3",
+      "titular": "Chequeo 3: el papel del Intent Statement al extender un agente",
+      "pregunta": "¿Qué papel cumple el Intent Statement al extender un agente entregado por SAP?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Describe el comportamiento de negocio a añadir para que Joule Studio genere la extensión.",
+          "correcta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Reemplaza al agente por un agente personalizado nuevo."
+        },
+        {
+          "letra": "C",
+          "texto": "Se usa solo después del despliegue para evaluar la extensión en Joule Work."
+        },
+        {
+          "letra": "D",
+          "texto": "Es un archivo técnico que guarda los registros de ejecución."
+        }
+      ],
+      "explicacion": "El [[Intent Statement]] cuenta qué comportamiento nuevo quieres. Con él, Joule Studio genera los artefactos de la [[extensión]] sin tocar el agente original.",
+      "notas": "QUIZ 3 MÓDULO 04. Pregunta basada en el quiz oficial de la lección. Un segundo quiz oficial pregunta qué puntos de extensión personalizan agentes de SAP: la respuesta correcta es Instructions, MCP tools y hooks. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Extending a Standard Agent Using Joule Studio https://learning.sap.com/courses/introducing-joule-studio/extending-a-standard-agent-using-joule-studio_fa8fe90b-a044-48e2-aed8-5c52df401f35"
     },
     {
       "tipo": "cierre",
