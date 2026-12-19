@@ -31,10 +31,10 @@
   "laminas": [
     {
       "tipo": "portada",
-      "etiqueta": "Módulo 06 de 06 | Entrenamiento Final Anti-Estrés",
+      "etiqueta": "Módulo 06 de 07 | Entrenamiento Final Anti-Estrés",
       "titulo": "Superar la charla con el [[Avatar IA]] sin bloquearte",
       "subtitulo": "Pantallas listas, bloques cortos de 24 h, fórmula de 3 frases y simulacro en español.",
-      "notas": "PORTADA MÓDULO 06 (24 láminas): te entrena para la experiencia real del examen con bloques cortos, calma mental y respuestas modelo listas."
+      "notas": "PORTADA MÓDULO 06 (25 láminas): te entrena para la experiencia real del examen con bloques cortos, calma mental y respuestas modelo listas."
     },
     {
       "tipo": "agenda",
@@ -72,7 +72,7 @@
           "motivo": "El checklist técnico oficial valida todo sin estrés."
         }
       ],
-      "notas": "RECUERDA: antes de inscribirte al Practice System verifica 2 correos en tu SAP Universal ID y completa el Technical Readiness Checklist en la página oficial del examen."
+      "notas": "RECUERDA: antes de inscribirte al Practice System verifica 2 correos en tu SAP Universal ID y completa el Technical Readiness Checklist en la página oficial del examen. CAMPAÑA GRATUITA: no se envía correo de confirmación, la confirmación aparece en la página de inscripción. No necesitas subaccount personal de BTP ni suscripción a Joule Studio. Para aprobar son necesarias dos actividades: los ejercicios del Practice System y el examen por escenarios. Fuente: https://learning.sap.com/helpcenter/certification-support/free-joule-studio"
     },
     {
       "tipo": "tarjetas",
@@ -106,7 +106,41 @@
           "icono": "accept"
         }
       ],
-      "notas": "TECHNICAL READINESS CHECKLIST OFICIAL: la evaluación por escenarios usa plataforma de roleplay con avatar IA (como Yoodli) desde el navegador. Valida micrófono, permisos de compartir pantalla y estado final Draft/Sandbox o Deploy de ambos ejercicios antes de iniciar."
+      "notas": "TECHNICAL READINESS CHECKLIST OFICIAL: la evaluación por escenarios usa plataforma de roleplay con avatar IA (como Yoodli) desde el navegador. Valida micrófono, permisos de compartir pantalla y estado final Draft/Sandbox o Deploy de ambos ejercicios antes de iniciar. RED DE EMPRESA: si el roleplay no carga, cambia a Wi-Fi de casa o datos móviles, o pide a TI permitir *.yoodli.ai y storage.googleapis.com. Fuente: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs"
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 1,
+      "subtema": "Día del examen",
+      "titular": "Tres reglas del [[día del examen]] antes de pulsar [[Start]]",
+      "idea_clave": {
+        "etiqueta": "Cuenta atrás",
+        "texto": "Al pulsar **Start the Certification Exam** el reloj ya corre."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "1. Al entrar",
+          "titulo": "Micrófono sí",
+          "detalle": "Activa el micrófono. La cámara es opcional. Acepta cookies.",
+          "color_hex": "#0070F2",
+          "icono": "simulate"
+        },
+        {
+          "etiqueta": "2. Mientras hablas",
+          "titulo": "Pausa no frena",
+          "detalle": "Pausar congela al avatar, pero el reloj del examen sigue.",
+          "color_hex": "#5D36FF",
+          "icono": "shield"
+        },
+        {
+          "etiqueta": "3. Antes de enviar",
+          "titulo": "Save and view analysis",
+          "detalle": "Mira tu nota. Si aprobaste, envía el examen.",
+          "color_hex": "#188918",
+          "icono": "accept"
+        }
+      ],
+      "notas": "REGLAS DEL DÍA DEL EXAMEN (FAQ oficial https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs). Se inicia desde la página de certificación con Go to Certification Exam, o desde el learning journey con Open. En el primer arranque el micrófono es obligatorio y la cámara es opcional. Entras al roleplay con tu SAP Universal ID, sin otro registro. El botón de pausa congela el roleplay con IA, pero no detiene la cuenta atrás general del examen. El menú Language está abajo a la izquierda de la vista previa del video. Si necesitas ayuda durante el examen, crea un caso con Service Category Scenario Based Assessment. REINTENTO: la FAQ general dice que si repruebas y aún queda tiempo en el reloj puedes reintentar de inmediato y cuenta como un solo intento. La FAQ de la campaña gratuita dice que un intento fallido se consume y no menciona esto. Confirma con soporte de SAP antes de confiar en el reintento. Fuente campaña: https://learning.sap.com/helpcenter/certification-support/free-joule-studio"
     },
     {
       "tipo": "maqueta",
@@ -253,7 +287,7 @@
         }
       ],
       "regla": "Justifica siempre el motivo comparando contra la opción descartada.",
-      "notas": "CLAVE DE RÚBRICA: el avatar premia cuando explicas qué riesgo evitaste al descartar la otra opción."
+      "notas": "CLAVE DE RÚBRICA: el avatar premia cuando explicas qué riesgo evitaste al descartar la otra opción. PUNTAJE: la IA analiza la intención semántica de tu respuesta, no palabras clave. Cada objetivo del examen recibe de 1 (Insufficient) a 5 (Excellent) según criterios de expertos de SAP. Explica las ideas con tus palabras y con los términos oficiales. Fuente: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs"
     },
     {
       "tipo": "pausa",
@@ -272,12 +306,12 @@
         }
       ],
       "al_volver": "Entrenaremos 6 preguntas reales repartidas en los 3 bloques del examen.",
-      "notas": "PAUSA TDAH: bajar el pulso antes de hablar hace que tu voz salga clara y segura."
+      "notas": "PAUSA TDAH: bajar el pulso antes de hablar hace que tu voz salga clara y segura. La cifra de 3 bloques de 8 preguntas es un reporte de un aprendiz de la comunidad, no es oficial."
     },
     {
       "tipo": "portadilla_capitulo",
       "capitulo": 3,
-      "notas": "CAPÍTULO 3: simulacro práctico cubriendo los 3 bloques de 8 preguntas (24 preguntas en total)."
+      "notas": "CAPÍTULO 3: simulacro práctico cubriendo 3 bloques de 8 preguntas (24 en total). Es un reporte de la comunidad, no una cifra oficial de SAP."
     },
     {
       "tipo": "repaso",
@@ -375,7 +409,7 @@
           "color": "verde"
         }
       ],
-      "notas": "PRÁCTICA ORAL: responde en voz alta con la fórmula C-A-G, en unos 45 segundos, antes de hacer clic. Fuente de las 6 etapas, Quick Create, Iterative Track y el contexto de empresa: SAP Learning, lección Building Solutions with Joule Studio."
+      "notas": "PRÁCTICA ORAL: responde en voz alta con la fórmula C-A-G, en unos 45 segundos, antes de hacer clic. Fuente de las 6 etapas: SAP Learning, lecciones Creating an AI Agent with Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e y Creating n8n Workflows in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0 . Fuente de Quick Create, Iterative Track y el contexto de empresa: lección Building Solutions with Joule Studio."
     },
     {
       "tipo": "repaso",
@@ -405,7 +439,7 @@
           "color": "verde"
         }
       ],
-      "notas": "PRÁCTICA ORAL: responde en voz alta con la fórmula C-A-G, en unos 45 segundos, antes de hacer clic. Fuente de las 6 etapas, Quick Create, Iterative Track y el contexto de empresa: SAP Learning, lección Building Solutions with Joule Studio."
+      "notas": "PRÁCTICA ORAL: responde en voz alta con la fórmula C-A-G, en unos 45 segundos, antes de hacer clic. Fuente de las 6 etapas: SAP Learning, lecciones Creating an AI Agent with Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e y Creating n8n Workflows in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0 . Fuente de Quick Create, Iterative Track y el contexto de empresa: lección Building Solutions with Joule Studio."
     },
     {
       "tipo": "repaso",
@@ -435,7 +469,7 @@
           "color": "rojo"
         }
       ],
-      "notas": "PRÁCTICA ORAL: responde en voz alta con la fórmula C-A-G, en unos 45 segundos, antes de hacer clic. Fuente de las 6 etapas, Quick Create, Iterative Track y el contexto de empresa: SAP Learning, lección Building Solutions with Joule Studio."
+      "notas": "PRÁCTICA ORAL: responde en voz alta con la fórmula C-A-G, en unos 45 segundos, antes de hacer clic. Fuente de las 6 etapas: SAP Learning, lecciones Creating an AI Agent with Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e y Creating n8n Workflows in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0 . Fuente de Quick Create, Iterative Track y el contexto de empresa: lección Building Solutions with Joule Studio."
     },
     {
       "tipo": "prediccion",
