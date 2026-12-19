@@ -36,7 +36,7 @@
   "laminas": [
     {
       "tipo": "portada",
-      "etiqueta": "Módulo 01 de 06 | Guía Completa desde Cero",
+      "etiqueta": "Módulo 01 de 07 | Guía Completa desde Cero",
       "titulo": "De [[cero conocimiento]] a entender SAP y [[Joule Studio]]",
       "subtitulo": "Conceptos básicos sin jerga, historia real (2023 a 2026), datos reales y reglas del examen.",
       "notas": "CÓMO USAR ESTA PRESENTACIÓN: ábrela en PowerPoint con F5 (modo Presentación) para ver cada paso al clic y los juegos interactivos. Debajo de cada lámina, aquí en el panel de Notas, tienes la explicación ampliada paso a paso para profundizar sin saturar la pantalla."
@@ -44,7 +44,7 @@
     {
       "tipo": "agenda",
       "titular": "Cuatro bloques cortos construyen tu base desde [[qué es SAP]] hasta el [[examen]]",
-      "notas": "MAPA DE ESTE MÓDULO (26 láminas): Bloque 1 explica ERP, nube, API, chat vs agente e historia 2023-2026. Bloque 2 muestra el caso real de María con datos JSON reales. Bloque 3 explica por qué SAP no inventa datos. Bloque 4 detalla las reglas ocultas del examen gratuito."
+      "notas": "MAPA DE ESTE MÓDULO (28 láminas): Bloque 1 explica ERP, nube, API, chat vs agente e historia 2023-2026. Bloque 2 muestra el caso real de María con datos JSON reales. Bloque 3 explica por qué SAP no inventa datos. Bloque 4 detalla las reglas ocultas del examen gratuito."
     },
     {
       "tipo": "portadilla_capitulo",
@@ -242,7 +242,7 @@
         },
         {
           "titulo": "2. Mayo 2026",
-          "detalle": "Alianza con n8n para automatizar entre apps.",
+          "detalle": "SAP invierte en n8n dentro de Joule Studio.",
           "icono": "workflow-tasks"
         },
         {
@@ -252,7 +252,43 @@
         }
       ],
       "hallazgo": "ahora cada empresa diseña agentes propios con sus reglas y límites.",
-      "notas": "Imagen oficial: SAP Architecture Center (SAP SE), licencia Apache-2.0, fuente assets/photos/collected/sap-ac-autonomous-enterprise.png. Cronología verificada: 2025 primera generación, 12 mayo 2026 alianza SAP + n8n en Sapphire, octubre 2026 despliegue general en TechEd."
+      "notas": "Imagen oficial: SAP Architecture Center (SAP SE), licencia Apache-2.0, fuente assets/photos/collected/sap-ac-autonomous-enterprise.png. Cronología verificada: 2025 primera generación. SAP y n8n anunciaron su alianza en SAP TechEd 2025 (noviembre de 2025, Berlín) para que los agentes de Joule Studio y los de n8n trabajen juntos. El 12 de mayo de 2026, en SAP Sapphire, SAP anunció una inversión minoritaria en n8n y n8n integrado dentro de Joule Studio, con disponibilidad general prevista para el tercer trimestre de 2026. Octubre 2026 despliegue general en TechEd."
+    },
+    {
+      "tipo": "capas",
+      "capitulo": 1,
+      "subtema": "La familia Joule",
+      "titular": "La marca [[Joule]] reúne cuatro piezas: Work, Assistants, Agents y Studio",
+      "etiqueta_contexto": "FAMILIA JOULE",
+      "contexto_titulo": "Una marca, cuatro roles.",
+      "contexto_detalle": "**Joule** es la marca de IA de SAP.",
+      "capas": [
+        {
+          "titulo": "1. Joule Work",
+          "icon_type": "category",
+          "icon_id": "sap-digital-assistant",
+          "detalle": "Donde el usuario usa **IA** al hablar."
+        },
+        {
+          "titulo": "2. Joule Assistants",
+          "icon_type": "core",
+          "icon_id": "sap-ai-core",
+          "detalle": "**Coordinan** a los agentes según el rol."
+        },
+        {
+          "titulo": "3. Joule Agents",
+          "icon_type": "category",
+          "icon_id": "authorization-management",
+          "detalle": "Hacen tareas **especializadas** del flujo."
+        },
+        {
+          "titulo": "4. Joule Studio",
+          "icon_type": "category",
+          "icon_id": "document-grounding",
+          "detalle": "Taller para **crear** o ampliar agentes."
+        }
+      ],
+      "notas": "LA FAMILIA JOULE: Joule es la marca general de IA de SAP. Joule Work es el espacio de trabajo del usuario, donde las personas de negocio usan las capacidades de IA en lenguaje natural. Joule Assistants usan contexto de negocio y de rol para coordinar a los Joule Agents y apoyar procesos complejos. Joule Agents realizan tareas especializadas dentro de los flujos de trabajo. Joule Studio es el entorno de desarrollo para crear agentes propios y para extender los agentes entregados por SAP. Diferencia clave para el examen: un Assistant coordina, un Agent ejecuta una tarea especializada. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Introducing Joule Studio https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813"
     },
     {
       "tipo": "portadilla_capitulo",
@@ -297,7 +333,7 @@
           "detalle": "Bloquea pago y avisa al supervisor."
         }
       ],
-      "notas": "HISTORIA RECURRENTE DE LOS 6 MÓDULOS: María trabaja en Ferretería Industrial del Sur. Llega la Factura 90412 de un proveedor por USD 12,500, pero el contrato firmado era USD 10,700. Hay USD 1,800 extra. A lo largo de los 6 módulos veremos cómo construir, probar, conectar y proteger este caso real."
+      "notas": "HISTORIA RECURRENTE DE LOS 7 MÓDULOS: María trabaja en Ferretería Industrial del Sur. Llega la Factura 90412 de un proveedor por USD 12,500, pero el contrato firmado era USD 10,700. Hay USD 1,800 extra. A lo largo de los 7 módulos veremos cómo construir, probar, conectar y proteger este caso real."
     },
     {
       "tipo": "hoja_de_ruta",
@@ -434,24 +470,29 @@
           "icono": "decline"
         },
         {
-          "titulo": "2. Con Knowledge Graph",
-          "detalle": "Une Factura 90412, proveedor y contrato real.",
+          "titulo": "2. Apps y procesos",
+          "detalle": "SAP LeanIX ve sistemas y SAP Signavio ve procesos.",
+          "icono": "history"
+        },
+        {
+          "titulo": "3. Knowledge Graph",
+          "detalle": "Une Factura 90412, proveedor, contrato y regla PDF.",
           "icono": "combine"
         },
         {
-          "titulo": "3. Con políticas PDF",
-          "detalle": "Cita la regla escrita exacta de la empresa.",
+          "titulo": "4. Buenas prácticas",
+          "detalle": "Guías y patrones oficiales de desarrollo SAP.",
           "icono": "document-text"
         }
       ],
       "hallazgo": "los datos reales conectados alimentan a la IA y regresan decisiones seguras.",
-      "notas": "Imagen oficial: SAP Architecture Center (SAP SE), licencia Apache-2.0, fuente assets/photos/collected/sap-ac-data-flywheel.png. El SAP Knowledge Graph traduce tablas internas crípticas a relaciones reales de negocio."
+      "notas": "Imagen oficial: SAP Architecture Center (SAP SE), licencia Apache-2.0, fuente assets/photos/collected/sap-ac-data-flywheel.png. El SAP Knowledge Graph traduce tablas internas crípticas a relaciones reales de negocio. CUATRO FUENTES DE CONTEXTO DE NEGOCIO: Landscape insight viene de SAP LeanIX (arquitectura empresarial, aplicaciones y dependencias). Process insight viene de SAP Signavio (rendimiento de procesos, cuellos de botella y oportunidades de mejora). Application context viene del SAP Knowledge Graph y los modelos de dominio de SAP (objetos de negocio, estructuras de datos y relaciones). Best practices vienen de las guías de desarrollo de SAP, los principios de arquitectura y los patrones establecidos. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Introducing Joule Studio https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813"
     },
     {
       "tipo": "flujo_eventos",
       "capitulo": 3,
       "subtema": "Los tres pilares en vivo",
-      "titular": "El [[agente central]] une los tres pilares de SAP Business AI al clic",
+      "titular": "El [[agente central]] une los tres pilares de la plataforma Business AI al clic",
       "disposicion": "estrella",
       "nodos": [
         {
@@ -461,21 +502,21 @@
           "icono": "ai"
         },
         {
-          "id": "relevante",
-          "titulo": "1. Relevante",
-          "detalle": "María en Joule Work",
-          "icono": "employee"
+          "id": "creacion",
+          "titulo": "1. Creation",
+          "detalle": "Joule Studio",
+          "icono": "widgets"
         },
         {
-          "id": "confiable",
-          "titulo": "2. Confiable",
+          "id": "contexto",
+          "titulo": "2. Context",
           "detalle": "Contrato y PDF 4.2",
           "icono": "database"
         },
         {
-          "id": "responsable",
-          "titulo": "3. Responsable",
-          "detalle": "Masking y lectura",
+          "id": "gobierno",
+          "titulo": "3. Governance",
+          "detalle": "Seguridad y trazas",
           "icono": "shield"
         },
         {
@@ -487,22 +528,22 @@
       ],
       "eventos": [
         {
-          "desde": "relevante",
+          "desde": "creacion",
           "hasta": "agente",
-          "evento": "Relevante",
-          "detalle": "Entiende Factura 90412 real."
+          "evento": "Creation",
+          "detalle": "Joule Studio crea el agente."
         },
         {
           "desde": "agente",
-          "hasta": "confiable",
-          "evento": "Confiable",
+          "hasta": "contexto",
+          "evento": "Context",
           "detalle": "Cruza USD 10,700 y PDF 4.2."
         },
         {
           "desde": "agente",
-          "hasta": "responsable",
-          "evento": "Responsable",
-          "detalle": "Tacha datos y frena pago."
+          "hasta": "gobierno",
+          "evento": "Governance",
+          "detalle": "Frena pago y deja trazas."
         },
         {
           "desde": "agente",
@@ -511,7 +552,41 @@
           "detalle": "Escala USD 1,800 con prueba."
         }
       ],
-      "notas": "DISEÑO UX NATIVO EN POWERPOINT (ESTRELLA CENTRO-SATÉLITES): en vez de 3 bloques genéricos o una imagen densa ilegible, cada clic anima una flecha real, hace pulsar el nodo y escribe el pilar en el registro lateral. Repite estos tres pilares (Relevant, Reliable, Responsible) frente al Avatar IA."
+      "notas": "DISEÑO UX NATIVO EN POWERPOINT (ESTRELLA CENTRO-SATÉLITES): cada clic anima una flecha real, hace pulsar el nodo y escribe el pilar en el registro lateral. LOS TRES PILARES OFICIALES DE LA SAP BUSINESS AI PLATFORM: 1) Creation: construir y extender apps de IA. Incluye Joule Studio (entorno unificado para diseñar y construir agentes y flujos de IA) y SAP Integration Suite (conecta la IA entre sistemas). 2) Context and Analysis: la IA necesita datos relevantes y de alta calidad. Un Business Data Fabric, impulsado por SAP Datasphere, une datos de SAP y de terceros para dar contexto a la IA. 3) Governance: SAP AI Core y SAP AI Launchpad gestionan el ciclo de vida de la IA con seguridad, transparencia y cumplimiento. En la historia de María, el nodo Context muestra el contrato y la cláusula PDF 4.2 como datos de contexto y el nodo Governance muestra el freno de pago y las trazas. Repite estos nombres oficiales frente al Avatar IA: Creation, Context and Analysis y Governance. OJO: Relevant, Reliable, Responsible es un lema antiguo de SAP Business AI que este curso no usa. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección What is the SAP Business AI Platform? https://learning.sap.com/courses/introducing-joule-studio/what-is-the-sap-business-ai-platform_a4cb3085-5c53-48fc-8323-9cec86b4a95e"
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 3,
+      "subtema": "Agentes confiables",
+      "titular": "Tres principios hacen [[confiables]] a los agentes de SAP",
+      "idea_clave": {
+        "etiqueta": "Brecha de confianza",
+        "texto": "Un buen modelo de lenguaje no garantiza decisiones de negocio correctas."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Principio 1",
+          "titulo": "Context",
+          "detalle": "Entiende objetivos, datos y procesos del negocio.",
+          "color_hex": "#0070F2",
+          "icono": "database"
+        },
+        {
+          "etiqueta": "Principio 2",
+          "titulo": "Open and Enterprise Grade",
+          "detalle": "Se integra, usa estándares y se prueba con casos límite.",
+          "color_hex": "#07838F",
+          "icono": "chain-link"
+        },
+        {
+          "etiqueta": "Principio 3",
+          "titulo": "Governance",
+          "detalle": "Cumple políticas y permisos y deja rastro de cada acción.",
+          "color_hex": "#5D36FF",
+          "icono": "shield"
+        }
+      ],
+      "notas": "TRUST GAP (BRECHA DE CONFIANZA): un buen desempeño de un modelo de lenguaje no garantiza decisiones de negocio acertadas, ejecución confiable ni cumplimiento de políticas. Hay una brecha entre lo que el modelo puede hacer y lo que exigen los procesos críticos del negocio. LOS TRES PRINCIPIOS DE LAS SOLUCIONES AGÉNTICAS CONFIABLES: 1) Context: los agentes entienden los objetivos de negocio, el conocimiento del dominio, los datos de la empresa, las relaciones entre aplicaciones y los procesos. 2) Open and Enterprise Grade: se integran con la arquitectura existente, siguen estándares establecidos, son extensibles y se validan por completo, incluyendo excepciones, casos límite y situaciones inesperadas. 3) Governance: cumplen políticas, autorizaciones y seguridad. Incluye control de identidad y acceso, ejecución segura, capacidad de rastrear decisiones y acciones del agente y visibilidad de rendimiento, costo y valor de negocio. HACIA LA EMPRESA AUTÓNOMA: se pasa de acciones reactivas a decisiones proactivas, de flujos fijos a ejecución consciente del contexto y de automatización aislada a colaboración entre procesos. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Introducing Joule Studio https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813"
     },
     {
       "tipo": "tarjetas",
@@ -545,7 +620,7 @@
           "icono": "chain-link"
         }
       ],
-      "notas": "BLOQUE 3 DEL EXAMEN: el concepto SAP Autonomous Enterprise aparece explícitamente en las 8 preguntas conceptuales finales. Explícalo como una empresa donde aplicaciones, datos semánticos y redes de agentes gobernados resuelven procesos de punta a punta con supervisión humana."
+      "notas": "BLOQUE 3 DEL EXAMEN, SEGÚN UN REPORTE DE LA COMUNIDAD (no es información oficial de SAP): un aprobado contó que el tercer bloque de preguntas conceptuales menciona el concepto SAP Autonomous Enterprise. Explícalo como una empresa donde aplicaciones, datos semánticos y redes de agentes gobernados resuelven procesos de punta a punta con supervisión humana."
     },
     {
       "tipo": "capas",
@@ -717,6 +792,13 @@
           "respuesta": "Solo al inscribirte al Practice System.",
           "icono": "alert",
           "color": "rojo"
+        },
+        {
+          "etiqueta": "Pilares",
+          "pregunta": "¿Los tres pilares de Business AI Platform?",
+          "respuesta": "Creation, Context and Analysis y Governance.",
+          "icono": "shield",
+          "color": "indigo"
         }
       ],
       "notas": "AUTOEVALUACIÓN: si puedes responder estas 4 tarjetas en voz alta sin mirar, tienes la base del Módulo 01 dominada."
@@ -734,7 +816,7 @@
         },
         {
           "letra": "B",
-          "texto": "Asociar 2 correos en SAP Universal ID, reclamar el cupón y estudiar los 6 módulos antes de abrir el Practice System.",
+          "texto": "Asociar 2 correos en SAP Universal ID, reclamar el cupón y estudiar los 7 módulos antes de abrir el Practice System.",
           "correcta": true
         },
         {
