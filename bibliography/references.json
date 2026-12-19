@@ -255,6 +255,96 @@
       "source": "SAP Community",
       "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/give-business-agents-memory-with-sap-hana-cloud-agent-memory-service/ba-p/14494930",
       "apa": "Deng, D. (2026, September 30). Give Business Agents Memory with SAP HANA Cloud Agent Memory Service. SAP Community. https://community.sap.com/t5/technology-blog-posts-by-sap/give-business-agents-memory-with-sap-hana-cloud-agent-memory-service/ba-p/14494930"
+    },
+    {
+      "id": "sap-joule-studio-campaign",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Get Certified in Agentic Development using Joule Studio [Campaign page]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/joule-studio-certification",
+      "apa": "SAP SE. (2026). Get Certified in Agentic Development using Joule Studio [Campaign page]. SAP Learning. https://learning.sap.com/joule-studio-certification"
+    },
+    {
+      "id": "sap-practice-system-joule-studio",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Hands-on Practice for Joule Studio Developer [Practice System]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/practice-systems/joule-studio-developer",
+      "apa": "SAP SE. (2026). Hands-on Practice for Joule Studio Developer [Practice System]. SAP Learning. https://learning.sap.com/practice-systems/joule-studio-developer"
+    },
+    {
+      "id": "sap-video-cjsd-introduction",
+      "type": "video",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Joule Studio Developer Certification [Video on the certification page]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer",
+      "apa": "SAP SE. (2026). Joule Studio Developer Certification [Video on the certification page]. SAP Learning. https://learning.sap.com/certifications/sap-certified-joule-studio-developer"
+    },
+    {
+      "id": "sap-video-reimagining-certification",
+      "type": "video",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Reimagining certification in the age of AI [Video in the scenario-based assessment FAQs]",
+      "source": "SAP Learning Help Center",
+      "url": "https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs",
+      "apa": "SAP SE. (2026). Reimagining certification in the age of AI [Video in the scenario-based assessment FAQs]. SAP Learning Help Center. https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs"
+    },
+    {
+      "id": "sap-video-joule-studio-demo",
+      "type": "video",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "End-to-End Demo: Building with Joule Studio [Video in Creating an AI Agent with Joule Studio]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e",
+      "apa": "SAP SE. (2026). End-to-End Demo: Building with Joule Studio [Video in Creating an AI Agent with Joule Studio]. SAP Learning. https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e"
+    },
+    {
+      "id": "sap-quiz-unit-1",
+      "type": "course",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Knowledge quiz: Big-Picture: SAP Business AI Platform [Quiz in Introducing Joule Studio]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio/big-picture-sap-business-ai-platform_ce7b69d4-5781-44f5-a3b2-b1296cef2491",
+      "apa": "SAP SE. (2026). Knowledge quiz: Big-Picture: SAP Business AI Platform [Quiz in Introducing Joule Studio]. SAP Learning. https://learning.sap.com/courses/introducing-joule-studio/big-picture-sap-business-ai-platform_ce7b69d4-5781-44f5-a3b2-b1296cef2491"
+    },
+    {
+      "id": "sap-quiz-unit-2",
+      "type": "course",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Knowledge quiz: Joule Studio [Quiz in Introducing Joule Studio]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio/joule-studio_cac06c9e-509a-4cb0-9ea4-f7b5022cff4a",
+      "apa": "SAP SE. (2026). Knowledge quiz: Joule Studio [Quiz in Introducing Joule Studio]. SAP Learning. https://learning.sap.com/courses/introducing-joule-studio/joule-studio_cac06c9e-509a-4cb0-9ea4-f7b5022cff4a"
+    },
+    {
+      "id": "sap-quiz-unit-3",
+      "type": "course",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Knowledge quiz: AI Agents in Joule Studio [Quiz in Introducing Joule Studio]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio/ai-agents-in-joule-studio_c2aee50f-b92f-4cfc-8e77-d11e7fbf8a44",
+      "apa": "SAP SE. (2026). Knowledge quiz: AI Agents in Joule Studio [Quiz in Introducing Joule Studio]. SAP Learning. https://learning.sap.com/courses/introducing-joule-studio/ai-agents-in-joule-studio_c2aee50f-b92f-4cfc-8e77-d11e7fbf8a44"
+    },
+    {
+      "id": "sap-quiz-unit-4",
+      "type": "course",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Knowledge quiz: n8n Workflows in Joule Studio [Quiz in Introducing Joule Studio]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio/n8n-workflows-in-joule-studio_d5fb0b67-ae5d-45fb-b6cb-95d9d79009aa",
+      "apa": "SAP SE. (2026). Knowledge quiz: n8n Workflows in Joule Studio [Quiz in Introducing Joule Studio]. SAP Learning. https://learning.sap.com/courses/introducing-joule-studio/n8n-workflows-in-joule-studio_d5fb0b67-ae5d-45fb-b6cb-95d9d79009aa"
     }
   ]
 }
