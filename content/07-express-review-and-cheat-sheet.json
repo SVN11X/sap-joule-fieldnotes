@@ -68,11 +68,11 @@
         {
           "valor": "1 intento",
           "etiqueta": "Gratis",
-          "evidencia": "Rinde antes del **31 dic 2026**",
+          "evidencia": "Cupón hasta **31 dic 2026**. Examen hasta **31 ene 2027**",
           "color": "teal"
         }
       ],
-      "notas": "FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/free-joule-studio . En las 24 h haces las prácticas Y el examen. La FAQ menciona 31 de diciembre de 2026 y también 31 de enero de 2027. Consejo seguro: rinde antes del 31 de diciembre de 2026. Si repruebas, el intento gratis se agota. SIN CORREO: la FAQ de la campaña no envía correo de confirmación, la confirmación aparece en la página de inscripción. No necesitas subaccount personal de BTP ni suscripción a Joule Studio. Son dos actividades obligatorias: los ejercicios del Practice System y el examen por escenarios."
+      "notas": "FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/free-joule-studio . En las 24 h haces las prácticas Y el examen. PLAZOS: según la página de campaña (https://learning.sap.com/joule-studio-certification) reclama el cupón gratis hasta el 31 de diciembre de 2026 y completa la certificación hasta el 31 de enero de 2027. En More time to get certified, quien ya reclamó el cupón tiene hasta el 31 de enero de 2027 para rendir. Una respuesta de la FAQ gratis antigua aún dice 31 de diciembre y la página de campaña la extiende. No lo dejes para los últimos días. FUENTE OFICIAL: https://learning.sap.com/joule-studio-certification . Si repruebas, el intento gratis se agota. SIN CORREO: la FAQ de la campaña no envía correo de confirmación, la confirmación aparece en la página de inscripción. No necesitas subaccount personal de BTP ni suscripción a Joule Studio. Son dos actividades obligatorias: los ejercicios del Practice System y el examen por escenarios."
     },
     {
       "tipo": "hoja_de_ruta",
@@ -139,7 +139,7 @@
           "icono": "accept"
         }
       ],
-      "notas": "FUENTE OFICIAL: FAQ de evaluación por escenarios https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs . Se inicia desde la página de certificación con Go to Certification Exam o desde el learning journey con Open. Entras con tu SAP Universal ID, sin otro registro. El menú Language está abajo a la izquierda de la vista previa del video. Ayuda durante el examen: crea un caso con Service Category Scenario Based Assessment. PUNTAJE: la IA analiza la intención semántica, no palabras clave. Cada objetivo recibe de 1 (Insufficient) a 5 (Excellent). Explica con tus palabras y los términos oficiales. REINTENTO: la FAQ general dice que si repruebas y aún queda tiempo puedes reintentar de inmediato como un solo intento. La FAQ de la campaña gratuita dice que el intento fallido se consume. Confirma con soporte de SAP antes de confiar en el reintento."
+      "notas": "FUENTE OFICIAL: FAQ de evaluación por escenarios https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs . Se inicia desde la página de certificación con Go to Certification Exam o desde el learning journey con Open. Entras con tu SAP Universal ID, sin otro registro. El menú Language está abajo a la izquierda de la vista previa del video. Ayuda durante el examen: crea un caso con Service Category Scenario Based Assessment. PUNTAJE: la IA analiza la intención semántica, no palabras clave. Cada objetivo recibe de 1 (Insufficient) a 5 (Excellent). Explica con tus palabras y los términos oficiales. REINTENTO: la FAQ general dice que si repruebas y aún queda tiempo puedes reintentar de inmediato como un solo intento. La FAQ de la campaña gratuita dice que el intento fallido se consume. Confirma con soporte de SAP antes de confiar en el reintento. LIBRO ABIERTO: puedes usar SAP Help Portal, SAP Joule for Consultants y otras herramientas y recursos, como en un proyecto real. FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs"
     },
     {
       "tipo": "portadilla_capitulo",
@@ -397,7 +397,7 @@
           "filas": [
             [
               "Reglas",
-              "24 h, 60 %, 1 intento, antes del 31 dic. Lee todo."
+              "24 h, 60 %, 1 intento. Cupón 31 dic, examen 31 ene. Lee todo."
             ],
             [
               "Examen",
@@ -487,7 +487,7 @@
         },
         {
           "letra": "C",
-          "texto": "Pedir el cupón antes de diciembre."
+          "texto": "Dejar el examen para el último día."
         },
         {
           "letra": "D",
@@ -515,7 +515,7 @@
           "semana": "En las 24 h"
         },
         {
-          "decision": "Ensaya C-A-G en voz alta y rinde antes del 31 dic",
+          "decision": "Ensaya C-A-G en voz alta y rinde antes del 31 ene",
           "responsable": "Tú",
           "semana": "Examen"
         }
