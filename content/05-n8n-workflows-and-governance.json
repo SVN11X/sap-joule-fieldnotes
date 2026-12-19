@@ -14,7 +14,7 @@
   "capitulos": [
     {
       "titulo": "n8n Paso a Paso",
-      "resumen": "Alianza mayo 2026, pantalla tipo Lego, Webhook real y Task Center",
+      "resumen": "Historia 2025 y 2026, pantalla tipo Lego, Webhook real y Task Center",
       "icono": "workflow-tasks"
     },
     {
@@ -31,9 +31,9 @@
   "laminas": [
     {
       "tipo": "portada",
-      "etiqueta": "Módulo 05 de 06 | Automatización y Privacidad desde Cero",
+      "etiqueta": "Módulo 05 de 07 | Automatización y Privacidad desde Cero",
       "titulo": "Automatizar con [[n8n]] y proteger datos reales en [[SAP]]",
-      "subtitulo": "Alianza de mayo 2026, ejemplo real de Webhook, Data Masking en vivo y torre de control.",
+      "subtitulo": "Historia de n8n en SAP, ejemplo real de Webhook, Data Masking en vivo y torre de control.",
       "notas": "PORTADA MÓDULO 05 (21 láminas): explica qué es n8n, qué es un Webhook, cómo se ve Data Masking con datos reales y por qué existe SAP AI Agent Hub."
     },
     {
@@ -49,8 +49,8 @@
     {
       "tipo": "concepto_visual",
       "capitulo": 1,
-      "subtema": "Alianza mayo 2026",
-      "titular": "El [[12 de mayo de 2026]] SAP integró [[n8n]] dentro de Joule Studio",
+      "subtema": "Historia de n8n",
+      "titular": "[[n8n]] llegó a [[Joule Studio]] en dos pasos, [[2025]] y [[2026]]",
       "progreso": {
         "actual": 1,
         "total": 8
@@ -60,23 +60,23 @@
       },
       "pasos": [
         {
-          "titulo": "1. Por qué se unieron",
-          "detalle": "Hacía falta un tablero visual fijo para avisos.",
+          "titulo": "1. TechEd 2025",
+          "detalle": "En noviembre de 2025 SAP y n8n anunciaron su alianza.",
           "icono": "workflow-tasks"
         },
         {
-          "titulo": "2. Piezas tipo Lego",
-          "detalle": "Conecta SAP, Teams y correo sin otro servidor.",
+          "titulo": "2. Sapphire 2026",
+          "detalle": "El 12 de mayo de 2026 SAP invirtió en n8n.",
           "icono": "puzzle"
         },
         {
-          "titulo": "3. Nodo Task Center",
-          "detalle": "Crea botones oficiales de firma bajo seguridad SAP.",
+          "titulo": "3. Meta: Q3 2026",
+          "detalle": "n8n dentro de Joule Studio, disponible en general.",
           "icono": "approvals"
         }
       ],
-      "hallazgo": "n8n corre gestionado dentro de SAP usando tus mismos permisos y créditos.",
-      "notas": "Imagen oficial: SAP TechEd 2025 XP262 (SAP-samples), licencia Apache-2.0, fuente assets/photos/collected/sap-teched-build-process-automation-ui.png. Historia verificada: el 12 de mayo de 2026 (SAP Sapphire 2026), SAP anunció su alianza estratégica con n8n para integrarlo en Joule Studio."
+      "hallazgo": "n8n es una herramienta low-code que orquesta agentes y automatizaciones de SAP y de terceros.",
+      "notas": "Imagen oficial: SAP TechEd 2025 XP262 (SAP-samples), licencia Apache-2.0, fuente assets/photos/collected/sap-teched-build-process-automation-ui.png. HISTORIA CORREGIDA: en SAP TechEd 2025 (noviembre de 2025, Berlín) SAP y n8n anunciaron una alianza para que agentes de Joule Studio y agentes de n8n trabajen juntos. FUENTE: https://news.sap.com/2025/11/sap-empowers-developers-drive-business-ai-revolution/ . El 12 de mayo de 2026, en SAP Sapphire, SAP anunció una inversión minoritaria en n8n y un acuerdo de varios años para incluir n8n dentro de Joule Studio, con disponibilidad general prevista para el tercer trimestre de 2026 (Q3 2026). FUENTES: https://tech.eu/2026/05/12/n8n-s-valuation-doubles-to-5-2bn-following-sap-strategic-investment/ y https://erp.today/sap-moves-agent-orchestration-into-joule-studio-with-n8n-deal/ . DEFINICIÓN: n8n es una herramienta low-code de automatización de flujos integrada en Joule Studio para crear agentic workflows. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Creating n8n Workflows in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0"
     },
     {
       "tipo": "maqueta",
@@ -116,7 +116,7 @@
           "detalle": "Crea botón oficial de aprobar o rechazar."
         }
       ],
-      "notas": "PARA PRINCIPIANTES: n8n se usa arrastrando cajas en pantalla y uniéndolas con flechas. Cada caja (nodo) recibe datos de la anterior y hace una tarea exacta."
+      "notas": "PARA PRINCIPIANTES: n8n se usa arrastrando cajas en pantalla y uniéndolas con flechas. Cada caja (nodo) recibe datos de la anterior y hace una tarea exacta. CÓMO SE CREA: en la pantalla de inicio de Joule Studio hay cuatro opciones: Agent, n8n Workflow, Application y Agent Extension. Se elige Create en n8n Workflow y el diálogo pide Solution (agrupa activos relacionados, existente o nueva), Name (por ejemplo First Workflow) e Intent Statement (ejemplo oficial: conectar con SAP S/4HANA Private Cloud, traer órdenes de compra nuevas y enviarlas a SAP Task Center para aprobación). El n8n canvas es el entorno visual donde se conectan nodos de trigger, acciones e integraciones, con lógica de ramas y manejo de errores. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Creating n8n Workflows in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0"
     },
     {
       "tipo": "codigo_paso",
@@ -193,6 +193,39 @@
       "notas": "EQUIPO PERFECTO: el agente IA leyó el correo confuso; n8n ejecutó estos cuatro pasos con 100 % de exactitud."
     },
     {
+      "tipo": "hoja_de_ruta",
+      "capitulo": 1,
+      "subtema": "Idea Board",
+      "titular": "El [[Idea Board]] guía el workflow desde la idea hasta el despliegue",
+      "fases": [
+        {
+          "fase": "1. Intent y Requirement",
+          "horizonte": "Idea y PRD",
+          "entregable": "Define el **problema**, metas y el **PRD** con valor de negocio.",
+          "color": "azul"
+        },
+        {
+          "fase": "2. Specification",
+          "horizonte": "Detalles técnicos",
+          "entregable": "Joule Studio baja las **API** y arma la estructura.",
+          "color": "teal"
+        },
+        {
+          "fase": "3. Solution y canvas",
+          "horizonte": "Prompt y nodos",
+          "entregable": "Configura **System Prompt**, **LLM** y conecta nodos.",
+          "color": "indigo"
+        },
+        {
+          "fase": "4. Testing y Deployment",
+          "horizonte": "Prueba y entrega",
+          "entregable": "Revisa **cobertura** y elige el entorno, como Development.",
+          "color": "verde"
+        }
+      ],
+      "notas": "IDEA BOARD: Intent es el documento formal con problema, metas y contexto. Requirement es el PRD con propuesta de valor y objetivos, por ejemplo automatizar la entrada de órdenes de compra con una OData API. Specification trae detalles técnicos, directorios de activos y pasos de implementación, y Joule Studio descarga las especificaciones de API y prepara la estructura de la solución. Solution configura el System Prompt, que define el rol y comportamiento del agente (por ejemplo un asistente de órdenes de compra), y la LLM Configuration, que elige el modelo y parámetros como la creatividad (temperature). El n8n canvas conecta nodos como webhook trigger, clasificación con IA, transformación de datos e integración con SAP Task Center. Testing ejecuta pruebas automáticas de estructura, disponibilidad del servidor y lógica del agente, y se revisan resultados y puntajes de cobertura. Deployment elige el entorno destino, por ejemplo Development, y Joule Studio empaqueta y despliega. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Creating n8n Workflows in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0\n\nGLOSARIO DE LA LÁMINA: PRD: Product Requirements Document, documento de requisitos del producto. | LLM: Large Language Model, modelo de lenguaje grande que entiende y genera texto."
+    },
+    {
       "tipo": "portadilla_capitulo",
       "capitulo": 2,
       "notas": "CAPÍTULO 2: qué pasa cuando una empresa tiene 50 agentes funcionando y necesita orden y responsables."
@@ -233,7 +266,7 @@
           "icono": "approvals"
         }
       ],
-      "notas": "TEMA FIJO DEL BLOQUE 3 ORAL: explica SAP AI Agent Hub, Responsible Owner y Risk-Based Production Approval con la analogía de la torre de control."
+      "notas": "TEMA FIJO DEL BLOQUE 3 ORAL: explica SAP AI Agent Hub, Responsible Owner y Risk-Based Production Approval con la analogía de la torre de control. GOBIERNO: se gobierna en diseño y en ejecución, no solo después del despliegue. Gobernanza descubre y administra agentes, modelos de lenguaje y servidores MCP en todo el paisaje de sistemas. Monitoreo y evaluación revisan el desempeño, investigan el comportamiento y miden el valor de negocio. Observabilidad (tracing, métricas y logging) ayuda a investigar fallas y rendimiento. SAP AI Agent Hub es la capacidad central para descubrir y gobernar agentes. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Introducing Joule Studio https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813 y lección Creating an AI Agent with Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e"
     },
     {
       "tipo": "pilares",
@@ -451,7 +484,7 @@
           "detalle": "Guarda registro auditable de todo lo ocurrido."
         }
       ],
-      "notas": "DEFENSA EN PROFUNDIDAD: cuatro capas que funcionan juntas en tiempo de ejecución."
+      "notas": "DEFENSA EN PROFUNDIDAD: cuatro capas que funcionan juntas en tiempo de ejecución. RUNTIME: Joule Studio corre en un runtime administrado por SAP con identidad empresarial, seguridad, cumplimiento y controles operativos. La arquitectura de la lección nombra NVIDIA OpenShell para aislamiento seguro y escala empresarial. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Introducing Joule Studio https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813"
     },
     {
       "tipo": "quiz",
@@ -508,6 +541,34 @@
       ],
       "explicacion": "Igual que una [[torre de control]], [[SAP AI Agent Hub]] evita agentes sueltos sin dueño y exige controles acordes al riesgo.",
       "notas": "QUIZ 2 MÓDULO 05."
+    },
+    {
+      "tipo": "quiz",
+      "capitulo": 3,
+      "subtema": "Chequeo extra",
+      "titular": "Chequeo extra: para qué sirve el canvas de n8n en Joule Studio",
+      "pregunta": "¿Cuál es el papel del n8n canvas en Joule Studio?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Reemplaza al Idea Board y salta los pasos de requisitos y especificación."
+        },
+        {
+          "letra": "B",
+          "texto": "Se usa solo para monitorear workflows ya desplegados."
+        },
+        {
+          "letra": "C",
+          "texto": "Es un entorno visual para armar workflows conectando nodos de triggers, acciones e integraciones.",
+          "correcta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Sirve para definir requisitos de negocio y generar el PRD."
+        }
+      ],
+      "explicacion": "El [[n8n canvas]] es donde se conectan los nodos. Los requisitos y el PRD se trabajan antes, en el [[Idea Board]].",
+      "notas": "QUIZ OFICIAL de la lección. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Creating n8n Workflows in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0"
     },
     {
       "tipo": "cierre",
