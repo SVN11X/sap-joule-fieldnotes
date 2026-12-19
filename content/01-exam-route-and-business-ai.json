@@ -685,7 +685,7 @@
       ],
       "notas": "CÓMO ES EL EXAMEN SEGÚN SAP: un avatar de IA te pide mostrar los agentes que construiste en el Practice System y responder preguntas sobre ellos. Si te pide ver tu pantalla, usa el botón Share your screen, junto a Start. SAP advierte que saltarse los ejercicios o la guía del examen es la causa más común de reprobar. OPCIÓN SIN IA: puedes grabar un video en inglés (.mp4, menos de 1.000 MB), revisado por personas, con resultado en hasta 20 días hábiles. ESTRUCTURA REPORTADA POR LA COMUNIDAD, NO OFICIAL (SAP no publica el número de preguntas): un aprobado contó 3 bloques de 8 preguntas. Bloque 1 sobre tu Ejercicio Práctico 1 (Custom Agent), Bloque 2 sobre tu Ejercicio Práctico 2 (Extensión) y Bloque 3 conceptual sobre SAP Business AI y SAP Autonomous Enterprise. Úsalo como mapa de práctica.",
       "etiqueta_actual": "Examen clásico",
-      "etiqueta_propuesta": "Examen C_JSD"
+      "etiqueta_propuesta": "Examen práctico"
     },
     {
       "tipo": "repaso",

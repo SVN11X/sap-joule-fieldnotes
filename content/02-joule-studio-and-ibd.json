@@ -126,7 +126,7 @@
         }
       ],
       "notas": "ANALOGÍA DE LA CASA: antes construías cada ladrillo a mano. Con Intent-Based Development (IBD) le dices al arquitecto qué casa necesitas; él dibuja el plano (Intent, PRD, Specification) y tu responsabilidad es revisar puertas, cerraduras y presupuesto antes de aprobar la obra.",
-      "etiqueta_actual": "Programar a mano",
+      "etiqueta_actual": "Programar todo",
       "etiqueta_propuesta": "Desarrollo por intención"
     },
     {
