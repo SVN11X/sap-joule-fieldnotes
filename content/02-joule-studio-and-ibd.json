@@ -34,7 +34,7 @@
       "etiqueta": "Módulo 02 de 07 | Entender la Herramienta desde Cero",
       "titulo": "Construir paso a paso en [[Joule Studio]] con casos reales",
       "subtitulo": "Maqueta de pantalla, PRD real línea por línea, Memoria, Evaluaciones y duelo de herramientas.",
-      "notas": "PORTADA MÓDULO 02 (27 láminas): aquí abrimos la herramienta de verdad. Verás cómo luce la pantalla, leerás un documento de requisitos (PRD) real línea por línea, cazarás un error en un Specification y aprenderás cuándo usar cada herramienta."
+      "notas": "PORTADA MÓDULO 02 (28 láminas): aquí abrimos la herramienta de verdad. Verás cómo luce la pantalla, leerás un documento de requisitos (PRD) real línea por línea, cazarás un error en un Specification y aprenderás cuándo usar cada herramienta."
     },
     {
       "tipo": "agenda",
@@ -84,7 +84,7 @@
           "detalle": "Pruebas con datos falsos tus límites."
         }
       ],
-      "notas": "MAQUETA REALISTA: cuando entres al Practice System en tus 24 horas verás estas zonas. No es una pantalla negra de código puro: es un entorno guiado donde describes el caso de negocio, revisas los documentos generados, conectas herramientas y pruebas en un chat simulado. PANTALLA REAL: el encabezado muestra el nombre de la solución con el estado Draft, un selector Develop y Manage, el botón Deploy y el menú Actions. El panel izquierdo Solution Progress lista Intent Summary, Requirements, Specifications y Solution Artifacts, luego Testing con Overview, luego Preview with Mock Data y al final File Tree. El panel derecho es el chat de Joule (Message Joule...). La pantalla de inicio pregunta What do you want to create? con los mosaicos Agent, n8n Workflow, Application, Data Product y Extension, y una caja de texto con el selector de modo Guided. Draft es el estado real de una solución sin desplegar. Las guías de la comunidad llaman sandbox a Preview with Mock Data, pero ese nombre no aparece en las lecciones oficiales. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/building-solutions-with-joule-studio_d455289e-dc61-4a60-9a3e-a15b735130eb y https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e"
+      "notas": "MAQUETA REALISTA: cuando entres al Practice System en tus 24 horas verás estas zonas. No es una pantalla negra de código puro: es un entorno guiado donde describes el caso de negocio, revisas los documentos generados, conectas herramientas y pruebas en un chat simulado. PANTALLA REAL: el encabezado muestra el nombre de la solución con el estado Draft, un selector Develop y Manage, el botón Deploy y el menú Actions. El panel izquierdo Solution Progress lista Intent Summary, Requirements, Specifications y Solution Artifacts, luego Testing con Overview, luego Preview with Mock Data y al final File Tree. El panel derecho es el chat de Joule (Message Joule...). La pantalla de inicio pregunta What do you want to create? con los mosaicos Agent, n8n Workflow, Application, Data Product y Extension, y una caja de texto con el selector de modo Guided. Draft es el estado real de una solución sin desplegar. Sandbox es el nombre oficial del entorno de desarrollo al que despliegas (Help Portal). Preview with Mock Data es otra cosa: es el chat de prueba de Develop > Preview, que se usa antes de desplegar. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/building-solutions-with-joule-studio_d455289e-dc61-4a60-9a3e-a15b735130eb y https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/deploying-to-sandbox"
     },
     {
       "tipo": "antes_despues",
@@ -169,7 +169,7 @@
           "color": "verde"
         }
       ],
-      "notas": "LAS 6 ETAPAS OFICIALES SEGÚN SAP LEARNING (curso Introducing Joule Studio, lecciones Creating an AI Agent with Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e y Creating n8n Workflows in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0, donde el Idea Board las llama Intent, Requirement, Specification, Solution, Testing y Deployment. El quiz oficial de la unidad 3 usa el orden business intent analysis, PRD, specification, code, testing, deployment): 1) Business Intent: el problema de María y el resultado que busca. Joule Studio lo cruza con el contexto de la empresa, por ejemplo SAP LeanIX (el mapa de sistemas). 2) PRD (Product Requirements Document): reglas, alcance y fuera de alcance. 3) Specification: el plano técnico. 4) Solution: Joule Studio genera herramientas, memoria y prompt. 5) Testing: pruebas y evaluaciones. 6) Deployment: publicar en el runtime gestionado por SAP. Los usuarios lo usan desde Joule Work. Apréndelas con estos nombres en inglés, así las nombra el avatar. Aviso de nombres: el texto de la lección y el quiz oficial de la Unidad 3 dicen Code, y los diagramas de la lección dicen Solution. Son la misma cuarta fase. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e"
+      "notas": "LAS 6 ETAPAS OFICIALES SEGÚN SAP LEARNING (curso Introducing Joule Studio, lecciones Creating an AI Agent with Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e y Creating n8n Workflows in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0, donde el Idea Board las llama Intent, Requirement, Specification, Solution, Testing y Deployment. El quiz oficial de la unidad 3 usa el orden business intent analysis, PRD, specification, code, testing, deployment): 1) Business Intent: el problema de María y el resultado que busca. Joule Studio lo cruza con el contexto de la empresa, por ejemplo SAP LeanIX (el mapa de sistemas). 2) PRD (Product Requirements Document): reglas, alcance y fuera de alcance. 3) Specification: el plano técnico. 4) Solution: Joule Studio genera herramientas, memoria y prompt. 5) Testing: pruebas y evaluaciones. 6) Deployment: publicar en el runtime gestionado por SAP. Los usuarios lo usan desde Joule Work. Apréndelas con estos nombres en inglés, así las nombra el avatar. Aviso de nombres: el texto de la lección y el quiz oficial de la Unidad 3 dicen Code, y los diagramas de la lección dicen Solution. Son la misma cuarta fase. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e DETALLE DEL HELP PORTAL: los seis pasos son Intent, Requirements, Specification, Solution, Testing y Deployment. No son una secuencia rígida, puedes volver a un paso anterior. INTENT: el descubrimiento guiado por IA usa cuatro partes. 1) SAP Knowledge Graph mapea tu idea a la Reference Business Architecture (End-to-End Process, Phase, Sub-Process, Business Activity). 2) SAP LeanIX aporta el paisaje de sistemas: capacidades de negocio, aplicaciones, interfaces, componentes de TI e iniciativas en curso. 3) Fit-gap analysis y descubrimiento de APIs, datos y eventos de negocio. 4) SAP Domain Models aporta buenas prácticas de arquitectura. Joule hace preguntas de aclaración de opción múltiple o de texto libre y respondes con Submit Answer. El resultado es el archivo intent.md y un Intent Analysis Summary con un porcentaje de ajuste (intent fit). FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/intent-refinement-with-ai-driven-discovery REQUIREMENTS: se genera product-requirements-document.md. Se crea con Create Requirement en la tarjeta del Idea Board o con el chat Build requirement for this project. Incluye requisitos R01 y siguientes, cada uno con historia de usuario, criterios de aceptación y prioridad must-have, high-want o nice-to-have, además de hitos M1 y siguientes. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/requirements SPECIFICATION: se genera con el chat Build specification for this project. Produce specification.md, guidelines.md y la carpeta mcp-specs/ entre otros archivos. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/specification ROLES: el Joule Studio Developer trabaja solo en el sandbox. Para producción se sube la solución a Git, se hace un release y un administrador ejecuta el pipeline. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/promoting-solution-to-production"
     },
     {
       "tipo": "duelo_plataformas",
@@ -335,7 +335,7 @@
           "icono": "lab"
         }
       ],
-      "notas": "DOS PIEZAS CLAVE (resumen de estudio, no texto oficial): Memory evita que el usuario deba repetir el número de factura en cada mensaje. Evaluations permite verificar automáticamente que el agente sigue respetando guardrails después de editar instrucciones. Lo oficial: la lección Creating an AI Agent with Joule Studio dice que la evaluación revisa la calidad del comportamiento del agente con resultados de validación, chequeos de comportamiento y resultados por componente. La página Known Issues de SAP Help Portal advierte que la memoria de los agentes es limitada https://help.sap.com/docs/joule-studio/joule-studio/known-issues Preview with Mock Data (Preview Your Agent with Mock Data) es el lugar oficial para ver cómo se comporta tu agente antes de desplegarlo. Las guías de la comunidad lo llaman sandbox, pero esa palabra no aparece en las lecciones oficiales. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e"
+      "notas": "DOS PIEZAS CLAVE: Memory evita que el usuario deba repetir el número de factura en cada mensaje. Evaluations permite verificar automáticamente que el agente sigue respetando guardrails después de editar instrucciones. Lo oficial: la lección Creating an AI Agent with Joule Studio dice que la evaluación revisa la calidad del comportamiento del agente con resultados de validación, chequeos de comportamiento y resultados por componente. La página Known Issues de SAP Help Portal advierte que la memoria de los agentes es limitada https://help.sap.com/docs/joule-studio/joule-studio/known-issues Preview with Mock Data (Preview Your Agent with Mock Data) es el lugar oficial para ver cómo se comporta tu agente antes de desplegarlo. Sandbox es otra cosa: el entorno de desarrollo al que despliegas después. MEMORIA EN ESTA VERSIÓN: el estado de la conversación vive en la memoria del proceso. Un reinicio borra el historial y no hay persistencia en un almacén externo. Los hilos inactivos se eliminan tras el Thread TTL (3600 segundos por defecto). Known Issues dice que la memoria es limitada. FLUJO OFICIAL DE EVALUACIONES: 1) Generate scenarios, con nombres como 000_pre_setup, 01_Correctness_*, 05_Groundedness_*, 06_Digression_*, 07_Memory_* y zzz_post_teardown. 2) Reemplaza los valores de ejemplo (placeholders). 3) Despliega. 4) Manage > Monitoring & Analytics > tu agente > Evaluations > Create Evaluation > Run. Métricas: Task Success Rate, Output Correctness, Avg. Operation Duration y Rule Compliance. Fix all issues with Joule corrige el agente y Fix with Joule corrige un solo escenario. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e y https://help.sap.com/docs/joule-studio/joule-studio/agent-evaluations y https://help.sap.com/docs/joule-studio/joule-studio/agent-memory"
     },
     {
       "tipo": "tarjetas",
@@ -369,13 +369,46 @@
           "icono": "lab"
         }
       ],
-      "notas": "TESTING OFICIAL (Creating an AI Agent with Joule Studio): el diagrama de la lección tiene cuatro ideas: Validate end to end, Measure agent behavior, Pinpoint what broke y Release with confidence. El texto de la lección habla de validación de extremo a extremo, evaluación automatizada, reportes de comportamiento y rendimiento, resultados por componente y revisiones de preparación para el release. En pantalla, Testing Overview muestra Total Tests, Passed, Failed, Coverage y Score, con el botón Test Solution y resultados por agente. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e"
+      "notas": "TESTING OFICIAL (Creating an AI Agent with Joule Studio): el diagrama de la lección tiene cuatro ideas: Validate end to end, Measure agent behavior, Pinpoint what broke y Release with confidence. El texto de la lección habla de validación de extremo a extremo, evaluación automatizada, reportes de comportamiento y rendimiento, resultados por componente y revisiones de preparación para el release. En pantalla, Testing Overview muestra Total Tests, Passed, Failed, Coverage y Score, con el botón Test Solution y resultados por agente. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e HELP PORTAL: en Develop > Testing, Test Solution muestra además las categorías Structure Tests, Server Tests y Agent Tests. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/testing-in-joule-studio"
+    },
+    {
+      "tipo": "hoja_de_ruta",
+      "capitulo": 2,
+      "subtema": "Escalera de pruebas",
+      "titular": "La [[escalera de pruebas]] sube de Testing hasta Joule Conversations",
+      "fases": [
+        {
+          "fase": "Develop > Testing",
+          "horizonte": "Test Solution",
+          "entregable": "Mira **Passed**, **Failed** y **Coverage**.",
+          "color": "azul"
+        },
+        {
+          "fase": "Develop > Preview",
+          "horizonte": "Chat sin publicar",
+          "entregable": "Revisa **Traces** y **Logs** del chat.",
+          "color": "teal"
+        },
+        {
+          "fase": "Sandbox y Manage > Try",
+          "horizonte": "Sin Joule",
+          "entregable": "Espera **Running** y prueba directo.",
+          "color": "indigo"
+        },
+        {
+          "fase": "Joule Conversations",
+          "horizonte": "New Chat",
+          "entregable": "Copia el ejemplo del **AgentSkill**.",
+          "color": "verde"
+        }
+      ],
+      "notas": "ESCALERA OFICIAL DE PRUEBAS. 1) Develop > Testing: Test Solution y los mosaicos Total Tests, Passed, Failed, Coverage y Score, con las categorías Structure Tests, Server Tests y Agent Tests. 2) Develop > Preview (en la lección, Preview with Mock Data): chat con paneles Traces y Logs, antes del despliegue. 3) Deploy to the Sandbox con el botón Deploy o el chat deploy the solution. Pasos Validate, Build, Deploy y Register. Espera el estado Running. Luego Manage > Try, que evita el enrutamiento de Joule. 4) Joule Conversations en New Chat: usa un ejemplo del AgentSkill tal cual para que Joule enrute al agente. Una solución sin desplegar queda en estado Draft. En el examen haz exactamente lo que pida la tarea del Practice System. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/testing y https://help.sap.com/docs/joule-studio/joule-studio/deploying-to-sandbox y https://help.sap.com/docs/joule-studio/joule-studio/testing-with-joule-conversations"
     },
     {
       "tipo": "antes_despues",
       "capitulo": 2,
       "subtema": "Evaluaciones y Memoria",
-      "titular": "Distingue [[Evaluaciones técnicas]] frente a [[negocio]] y la memoria en [[SAP HANA]]",
+      "titular": "Distingue [[Evaluaciones técnicas]] frente a [[negocio]] y los [[límites]] de la memoria",
       "criterios": [
         {
           "criterio": "Técnica",
@@ -399,14 +432,14 @@
           "delta_color": "azul"
         },
         {
-          "criterio": "Largo plazo",
-          "actual": "Pierde casos entre días",
-          "propuesta": "**SAP HANA Cloud** guarda estado",
-          "delta": "Persistente",
-          "delta_color": "verde"
+          "criterio": "Reinicio",
+          "actual": "Cree que guarda todo siempre",
+          "propuesta": "**Memoria en proceso**, se borra al reiniciar",
+          "delta": "Limitada",
+          "delta_color": "azul"
         }
       ],
-      "notas": "AYUDA DE ESTUDIO, NO ETIQUETA OFICIAL: separar Evaluaciones Técnicas (grounding, exactitud, latencia, tasa de error) de Evaluaciones de Negocio (si la decisión aporta valor y cumple políticas) es una forma de ordenar tu respuesta. No encontramos una página de SAP que use esos dos nombres. Lo oficial está en la lección Creating an AI Agent with Joule Studio: pruebas de punta a punta, evaluación del comportamiento del agente y observabilidad con trazas, métricas y registros. La memoria persistida en SAP HANA Cloud viene de un blog de SAP Community (SAP HANA Cloud Agent Memory Service), no del curso del examen.",
+      "notas": "SAP HELP PORTAL (Monitoring a Solution, pestaña Evaluations): Technical evaluation y Business evaluation son los nombres oficiales de los dos tipos. La técnica mide exactitud, grounding, latencia y tasas de fallo. La de negocio mide cumplimiento de objetivos, satisfacción del usuario y tasas de éxito de tareas. MEMORIA (Agent Memory): el estado de la conversación se guarda en la memoria del proceso. Un reinicio borra el historial y no hay persistencia en un almacén externo en esta versión. Los hilos inactivos se eliminan tras el Thread TTL (3600 s por defecto). Known Issues dice que la memoria es limitada. Un SAP HANA Cloud Agent Memory Service existe en un blog de SAP Community, pero hoy no es una función de los agentes de Joule Studio. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/monitoring-solution y https://help.sap.com/docs/joule-studio/joule-studio/agent-memory y https://help.sap.com/docs/joule-studio/joule-studio/known-issues",
       "etiqueta_actual": "Sin medir",
       "etiqueta_propuesta": "Con evaluaciones"
     },
@@ -447,7 +480,7 @@
         }
       ],
       "nota_pipeline": "Al hacer Deploy entra al runtime SAP y se registra solo en Joule y AI Agent Hub.",
-      "notas": "LEE EL ENUNCIADO: revisa si la tarea del Practice System pide dejar el agente en Draft, probarlo con Preview with Mock Data o hacer Deploy, y haz exactamente eso. Las guías de la comunidad llaman sandbox a Preview with Mock Data, pero las lecciones oficiales no usan esa palabra. Draft es el estado real que se ve junto a una solución sin desplegar. En producción real, Deploy publica el agente en el runtime gestionado por SAP, lo activa en Joule Work y lo registra en SAP AI Agent Hub. DESPLIEGUE OFICIAL: Deployment to Git versiona la solución completa para revisarla y moverla. Corre en el runtime gestionado por SAP. Se vigila el rendimiento, incluidas señales de costo o uso, y se gestiona el ciclo de vida con tracing, métricas y logs, todo gobernado con SAP AI Agent Hub. Al desplegar, el chat informa Deployment Complete con todos los activos corriendo en SAP BTP. DEMO DE LA LECCIÓN (leída de sus subtítulos): una respuesta a una disrupción de aranceles para un fabricante minorista, creada con un solo prompt. El análisis de intención de Joule decide si hace falta un agente, un flujo o una aplicación. El desarrollo se apoya en SAP LeanIX, modelos de dominio SAP, SAP Knowledge Graph y SAP Signavio. Joule hace preguntas aclaratorias primero y recomienda tres capas: un agente de IA, flujos n8n y una app web. Genera el PRD como fuente común de verdad, luego la especificación y luego el agente Trade Impact Analyst en Python estándar. El LLM se encarga de planificar y razonar, y los servidores MCP extienden el agente más allá de SAP. Tras la vista previa se envía la solución a GitHub y se puede usar Joule Studio desde la CLI. Va de low-code a pro-code y de un agente a varios. La app web usa React y Next.js con las prácticas clean core de SAP. Antes de producción se observa el agente en Joule Studio: cada llamada queda trazada, con fallos, latencia y tasas de finalización. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e"
+      "notas": "LEE EL ENUNCIADO: revisa si la tarea del Practice System pide dejar el agente en Draft, probarlo con Preview with Mock Data o hacer Deploy, y haz exactamente eso. Sandbox es el nombre oficial del entorno de desarrollo al que despliegas con el botón Deploy o con el chat deploy the solution (pasos Validate, Build, Deploy y Register, hasta el estado Running). Preview with Mock Data es el chat de prueba previo al despliegue. Draft es el estado real que se ve junto a una solución sin desplegar. En producción real, Deploy publica el agente en el runtime gestionado por SAP, lo activa en Joule Work y lo registra en SAP AI Agent Hub. DESPLIEGUE OFICIAL: Deployment to Git versiona la solución completa para revisarla y moverla. Corre en el runtime gestionado por SAP. Se vigila el rendimiento, incluidas señales de costo o uso, y se gestiona el ciclo de vida con tracing, métricas y logs, todo gobernado con SAP AI Agent Hub. Al desplegar, el chat informa Deployment Complete con todos los activos corriendo en SAP BTP. DEMO DE LA LECCIÓN (leída de sus subtítulos): una respuesta a una disrupción de aranceles para un fabricante minorista, creada con un solo prompt. El análisis de intención de Joule decide si hace falta un agente, un flujo o una aplicación. El desarrollo se apoya en SAP LeanIX, modelos de dominio SAP, SAP Knowledge Graph y SAP Signavio. Joule hace preguntas aclaratorias primero y recomienda tres capas: un agente de IA, flujos n8n y una app web. Genera el PRD como fuente común de verdad, luego la especificación y luego el agente Trade Impact Analyst en Python estándar. El LLM se encarga de planificar y razonar, y los servidores MCP extienden el agente más allá de SAP. Tras la vista previa se envía la solución a GitHub y se puede usar Joule Studio desde la CLI. Va de low-code a pro-code y de un agente a varios. La app web usa React y Next.js con las prácticas clean core de SAP. Antes de producción se observa el agente en Joule Studio: cada llamada queda trazada, con fallos, latencia y tasas de finalización. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e ESCALERA DE PRUEBAS: Testing, Preview, Deploy to the Sandbox, Manage > Try (evita el enrutamiento de Joule) y Joule Conversations en New Chat. A producción no despliega el Developer: valida, sube a Git, hace un release y un administrador ejecuta el pipeline. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/deploying-to-sandbox y https://help.sap.com/docs/joule-studio/joule-studio/promoting-solution-to-production"
     },
     {
       "tipo": "pausa",
@@ -657,7 +690,7 @@
         }
       ],
       "explicacion": "Cuando el proceso es [[repetitivo y exacto]] sin textos ambiguos, [[n8n]] es más seguro, predecible y barato que pedirle creatividad a una IA.",
-      "notas": "QUIZ 2 MÓDULO 02."
+      "notas": "QUIZ 2 MÓDULO 02. NOTA: el n8n gestionado por SAP ofrece hoy solo Manual Trigger y Webhook Trigger. La respuesta correcta no cambia, porque la pregunta compara tipos de herramienta. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/n8n-workflows"
     },
     {
       "tipo": "quiz",
