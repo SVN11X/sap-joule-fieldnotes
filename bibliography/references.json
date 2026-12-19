@@ -345,6 +345,276 @@
       "source": "SAP Learning",
       "url": "https://learning.sap.com/courses/introducing-joule-studio/n8n-workflows-in-joule-studio_d5fb0b67-ae5d-45fb-b6cb-95d9d79009aa",
       "apa": "SAP SE. (2026). Knowledge quiz: n8n Workflows in Joule Studio [Quiz in Introducing Joule Studio]. SAP Learning. https://learning.sap.com/courses/introducing-joule-studio/n8n-workflows-in-joule-studio_d5fb0b67-ae5d-45fb-b6cb-95d9d79009aa"
+    },
+    {
+      "id": "sap-help-joule-studio-what-is-joule-studio",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "What Is Joule Studio? [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/what-is-joule-studio",
+      "apa": "SAP SE. (2026). What Is Joule Studio? [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/what-is-joule-studio"
+    },
+    {
+      "id": "sap-help-joule-studio-intent",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Intent Analysis [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/intent",
+      "apa": "SAP SE. (2026). Intent Analysis [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/intent"
+    },
+    {
+      "id": "sap-help-joule-studio-intent-refinement-with-ai-driven-discovery",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Intent Refinement with AI-Driven Discovery [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/intent-refinement-with-ai-driven-discovery",
+      "apa": "SAP SE. (2026). Intent Refinement with AI-Driven Discovery [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/intent-refinement-with-ai-driven-discovery"
+    },
+    {
+      "id": "sap-help-joule-studio-requirements",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Requirements [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/requirements",
+      "apa": "SAP SE. (2026). Requirements [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/requirements"
+    },
+    {
+      "id": "sap-help-joule-studio-specification",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Specification [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/specification",
+      "apa": "SAP SE. (2026). Specification [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/specification"
+    },
+    {
+      "id": "sap-help-joule-studio-agent-configuration",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Agents [Solution Artifacts] [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/agents-c79f605f44aa4cab8f1259478adf91bb",
+      "apa": "SAP SE. (2026). Agents [Solution Artifacts] [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/agents-c79f605f44aa4cab8f1259478adf91bb"
+    },
+    {
+      "id": "sap-help-joule-studio-agent-memory",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Agent Memory [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/agent-memory",
+      "apa": "SAP SE. (2026). Agent Memory [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/agent-memory"
+    },
+    {
+      "id": "sap-help-joule-studio-agent-evaluations",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Agent Evaluations [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/agent-evaluations",
+      "apa": "SAP SE. (2026). Agent Evaluations [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/agent-evaluations"
+    },
+    {
+      "id": "sap-help-joule-studio-mcp-servers",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "MCP Servers [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/mcp-servers",
+      "apa": "SAP SE. (2026). MCP Servers [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/mcp-servers"
+    },
+    {
+      "id": "sap-help-joule-studio-testing",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Testing [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/testing",
+      "apa": "SAP SE. (2026). Testing [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/testing"
+    },
+    {
+      "id": "sap-help-joule-studio-testing-in-joule-studio",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Testing in Joule Studio [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/testing-in-joule-studio",
+      "apa": "SAP SE. (2026). Testing in Joule Studio [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/testing-in-joule-studio"
+    },
+    {
+      "id": "sap-help-joule-studio-deploying-to-sandbox",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Deploying to the Sandbox [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/deploying-to-sandbox",
+      "apa": "SAP SE. (2026). Deploying to the Sandbox [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/deploying-to-sandbox"
+    },
+    {
+      "id": "sap-help-joule-studio-assigning-permissions",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Assigning Permissions [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/assigning-permissions",
+      "apa": "SAP SE. (2026). Assigning Permissions [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/assigning-permissions"
+    },
+    {
+      "id": "sap-help-joule-studio-testing-with-agent-card",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Testing with an Agent Card [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/testing-with-agent-card",
+      "apa": "SAP SE. (2026). Testing with an Agent Card [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/testing-with-agent-card"
+    },
+    {
+      "id": "sap-help-joule-studio-testing-with-joule-conversations",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Testing with Joule Conversations [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/testing-with-joule-conversations",
+      "apa": "SAP SE. (2026). Testing with Joule Conversations [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/testing-with-joule-conversations"
+    },
+    {
+      "id": "sap-help-joule-studio-promoting-solution-to-production",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Preparing for Deployment [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/promoting-solution-to-production",
+      "apa": "SAP SE. (2026). Preparing for Deployment [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/promoting-solution-to-production"
+    },
+    {
+      "id": "sap-help-joule-studio-monitoring-solution",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Monitoring a Solution [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/monitoring-solution",
+      "apa": "SAP SE. (2026). Monitoring a Solution [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/monitoring-solution"
+    },
+    {
+      "id": "sap-help-joule-studio-agent-extensions",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Agent Extensions [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions",
+      "apa": "SAP SE. (2026). Agent Extensions [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
+    },
+    {
+      "id": "sap-help-joule-studio-extension-development",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Extension Development [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/extension-development",
+      "apa": "SAP SE. (2026). Extension Development [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/extension-development"
+    },
+    {
+      "id": "sap-help-joule-studio-extension-deployment",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Extension Deployment [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/extension-deployment",
+      "apa": "SAP SE. (2026). Extension Deployment [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/extension-deployment"
+    },
+    {
+      "id": "sap-help-joule-studio-n8n-workflows",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "SAP-Managed n8n Workflows [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/n8n-workflows",
+      "apa": "SAP SE. (2026). SAP-Managed n8n Workflows [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/n8n-workflows"
+    },
+    {
+      "id": "sap-help-joule-studio-sap-specific-nodes",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "SAP-Specific Nodes [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/sap-specific-nodes",
+      "apa": "SAP SE. (2026). SAP-Specific Nodes [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/sap-specific-nodes"
+    },
+    {
+      "id": "sap-help-joule-studio-troubleshooting",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Troubleshooting [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/troubleshooting",
+      "apa": "SAP SE. (2026). Troubleshooting [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/troubleshooting"
+    },
+    {
+      "id": "sap-help-joule-studio-key-concepts",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Glossary [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/key-concepts",
+      "apa": "SAP SE. (2026). Glossary [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/key-concepts"
+    },
+    {
+      "id": "sap-lesson-enabling-interoperability",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Enabling Interoperability for AI Agents [Lesson in Boosting AI-Driven Business Transformation with Joule Agents]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/boosting-ai-driven-business-transformation-with-joule-agents/enabling-interoperability-for-ai-agents",
+      "apa": "SAP SE. (2026). Enabling Interoperability for AI Agents [Lesson in Boosting AI-Driven Business Transformation with Joule Agents]. SAP Learning. https://learning.sap.com/courses/boosting-ai-driven-business-transformation-with-joule-agents/enabling-interoperability-for-ai-agents"
+    },
+    {
+      "id": "sap-lesson-managing-ai-agent-hub",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Managing AI Agents using AI Agent Hub [Lesson in Boosting AI-Driven Business Transformation with Joule Agents]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/boosting-ai-driven-business-transformation-with-joule-agents/managing-ai-agents-using-ai-agent-hub",
+      "apa": "SAP SE. (2026). Managing AI Agents using AI Agent Hub [Lesson in Boosting AI-Driven Business Transformation with Joule Agents]. SAP Learning. https://learning.sap.com/courses/boosting-ai-driven-business-transformation-with-joule-agents/managing-ai-agents-using-ai-agent-hub"
+    },
+    {
+      "id": "sap-lesson-govern-pillar",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Exploring the Govern Pillar of SAP Business AI Platform [Lesson in Exploring SAP Business AI Platform Architecture]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/exploring-sap-business-ai-platform-architecture/exploring-the-govern-pillar-of-sap-business-ai-platform_bf774289-5b2b-4f21-8be6-3b72e0f919d0",
+      "apa": "SAP SE. (2026). Exploring the Govern Pillar of SAP Business AI Platform [Lesson in Exploring SAP Business AI Platform Architecture]. SAP Learning. https://learning.sap.com/courses/exploring-sap-business-ai-platform-architecture/exploring-the-govern-pillar-of-sap-business-ai-platform_bf774289-5b2b-4f21-8be6-3b72e0f919d0"
     }
   ]
 }
