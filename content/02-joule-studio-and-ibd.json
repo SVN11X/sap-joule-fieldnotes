@@ -125,7 +125,9 @@
           "delta_color": "verde"
         }
       ],
-      "notas": "ANALOGÍA DE LA CASA: antes construías cada ladrillo a mano. Con Intent-Based Development (IBD) le dices al arquitecto qué casa necesitas; él dibuja el plano (Intent, PRD, Specification) y tu responsabilidad es revisar puertas, cerraduras y presupuesto antes de aprobar la obra."
+      "notas": "ANALOGÍA DE LA CASA: antes construías cada ladrillo a mano. Con Intent-Based Development (IBD) le dices al arquitecto qué casa necesitas; él dibuja el plano (Intent, PRD, Specification) y tu responsabilidad es revisar puertas, cerraduras y presupuesto antes de aprobar la obra.",
+      "etiqueta_actual": "Programar a mano",
+      "etiqueta_propuesta": "Desarrollo por intención"
     },
     {
       "tipo": "portadilla_capitulo",
@@ -135,39 +137,62 @@
     {
       "tipo": "hoja_de_ruta",
       "capitulo": 2,
-      "subtema": "Los 6 pasos con María",
-      "titular": "Seis pasos ordenados construyen el agente de la [[Factura 90412]]",
+      "subtema": "Las 6 etapas con María",
+      "titular": "Seis etapas oficiales construyen el agente de la [[Factura 90412]]",
       "progreso": {
         "actual": 3,
         "total": 8
       },
       "fases": [
         {
-          "fase": "1 y 2. Idea e Intent",
-          "horizonte": "Qué lograr",
-          "entregable": "Detectar **cobros extra** antes de pagar.",
+          "fase": "1 y 2. Business Intent y PRD",
+          "horizonte": "Qué y reglas",
+          "entregable": "Detectar **cobros extra**, en **solo lectura** y escalar.",
           "color": "azul"
         },
         {
-          "fase": "3. Requisitos PRD",
-          "horizonte": "Reglas",
-          "entregable": "No pagar solo, **solo lectura** y escalar.",
+          "fase": "3. Specification",
+          "horizonte": "Plano",
+          "entregable": "Revisar el **plano técnico** antes de construir.",
           "color": "teal"
         },
         {
-          "fase": "4 y 5. Spec y Build",
+          "fase": "4. Solution",
           "horizonte": "Armar",
-          "entregable": "Revisar plano, conectar **SAP** y **memoria**.",
+          "entregable": "Joule genera el agente con **SAP** y **memoria**.",
           "color": "indigo"
         },
         {
-          "fase": "6. Test y Evaluar",
-          "horizonte": "Probar",
-          "entregable": "Chatear con datos falsos y **medir fallos**.",
+          "fase": "5 y 6. Testing y Deployment",
+          "horizonte": "Probar y publicar",
+          "entregable": "Probar con **datos falsos** y publicar si lo piden.",
           "color": "verde"
         }
       ],
-      "notas": "FLUJO EXACTO DEL EXAMEN: 1) Business scenario (el problema real de María), 2) Intent (qué quiere lograr el usuario), 3) PRD / Requirements (reglas, alcance y fuera de alcance), 4) Specification (el plano técnico), 5) Build (herramientas, memoria y prompt), 6) Test & Evaluations en Sandbox."
+      "notas": "LAS 6 ETAPAS OFICIALES SEGÚN SAP LEARNING (curso Introducing Joule Studio, lección Building Solutions with Joule Studio): 1) Business Intent: el problema de María y el resultado que busca. Joule Studio lo cruza con el contexto de la empresa, por ejemplo SAP LeanIX (el mapa de sistemas). 2) PRD (Product Requirements Document): reglas, alcance y fuera de alcance. 3) Specification: el plano técnico. 4) Solution: Joule Studio genera herramientas, memoria y prompt. 5) Testing: pruebas y evaluaciones. 6) Deployment: publicar en el runtime gestionado por SAP. Los usuarios lo usan desde Joule Work. Apréndelas con estos nombres en inglés, así las nombra el avatar."
+    },
+    {
+      "tipo": "duelo_plataformas",
+      "capitulo": 2,
+      "subtema": "Dos formas de arrancar",
+      "titular": "Dos formas de arrancar: [[Quick Create]] o [[Iterative Track]]",
+      "escenario": "María ya tiene sus reglas claras y escritas. ¿Cómo arrancas en Joule Studio?",
+      "candidatos": [
+        {
+          "nombre": "Quick Create",
+          "gana": true,
+          "motivo": "Salta las preguntas iniciales porque los requisitos ya están claros.",
+          "icono": "accept"
+        },
+        {
+          "nombre": "Iterative Track",
+          "gana": false,
+          "motivo": "Joule te pregunta para aclarar. Sirve cuando la idea aún es difusa.",
+          "icono": "decline"
+        }
+      ],
+      "regla": "Requisitos claros, Quick Create. Requisitos difusos, Iterative Track.",
+      "notas": "FUENTE OFICIAL SAP LEARNING (Building Solutions with Joule Studio): Quick Create se salta las preguntas de aclaración iniciales cuando los requisitos están claros. En Iterative Track, Joule Studio hace preguntas específicas para aclarar. Quien programa también puede trabajar fuera de la web, desde un IDE (editor de código) o la CLI (línea de comandos), con Git para guardar versiones y revisar código."
     },
     {
       "tipo": "codigo_paso",
@@ -216,20 +241,20 @@
       "titular": "Ordena mentalmente los [[4 momentos]] antes de destapar la respuesta",
       "pasos": [
         {
-          "titulo": "Escenario e Intent",
-          "detalle": "Cuentas el problema de la factura de María."
+          "titulo": "Business Intent y PRD",
+          "detalle": "Cuentas el problema y fijas qué tiene prohibido."
         },
         {
-          "titulo": "Requisitos PRD",
-          "detalle": "Fijas qué sí puede hacer y qué tiene prohibido."
+          "titulo": "Specification",
+          "detalle": "Revisas el plano técnico antes de construir."
         },
         {
-          "titulo": "Specification y Build",
-          "detalle": "Revisas el plano técnico y conectas datos."
+          "titulo": "Solution",
+          "detalle": "Joule genera el agente y conectas datos."
         },
         {
-          "titulo": "Test y Evaluations",
-          "detalle": "Pruebas casos buenos y casos trampa en Sandbox."
+          "titulo": "Testing y Deployment",
+          "detalle": "Pruebas casos trampa y publicas si lo piden."
         }
       ],
       "desorden": [
@@ -347,7 +372,9 @@
           "delta_color": "verde"
         }
       ],
-      "notas": "SAP HELP PORTAL (Evaluations y Memory): el examen distingue Evaluaciones Técnicas (grounding, exactitud, latencia, tasa de error) de Evaluaciones de Negocio (si la decisión aporta valor y cumple políticas), y Memoria corta de conversación frente a Memoria operativa persistida en SAP HANA Cloud."
+      "notas": "SAP HELP PORTAL (Evaluations y Memory): el examen distingue Evaluaciones Técnicas (grounding, exactitud, latencia, tasa de error) de Evaluaciones de Negocio (si la decisión aporta valor y cumple políticas), y Memoria corta de conversación frente a Memoria operativa persistida en SAP HANA Cloud.",
+      "etiqueta_actual": "Sin medir",
+      "etiqueta_propuesta": "Con evaluaciones"
     },
     {
       "tipo": "pipeline_cicd",
@@ -379,14 +406,14 @@
         },
         {
           "titulo": "4. Producción",
-          "servicio": "Deploy Kyma",
+          "servicio": "Runtime SAP",
           "entrada": "Aprobado",
           "salida": "Joule y Hub",
           "icono": "cloud"
         }
       ],
       "nota_pipeline": "Al hacer Deploy entra al runtime SAP y se registra solo en Joule y AI Agent Hub.",
-      "notas": "TRAMPA REAL DEL EXAMEN C_JSD: lee si el enunciado pide dejar el agente en Draft/Sandbox o hacer Deploy. Desplegar sin permiso en el examen práctico descuenta puntos. En producción real, Deploy sube el agente al runtime gestionado por SAP (Kyma), lo activa en Joule Work y lo registra en SAP AI Agent Hub."
+      "notas": "LEE EL ENUNCIADO: revisa si la tarea del Practice System pide dejar el agente en Draft o Sandbox o hacer Deploy, y haz exactamente eso. En producción real, Deploy publica el agente en el runtime gestionado por SAP, lo activa en Joule Work y lo registra en SAP AI Agent Hub."
     },
     {
       "tipo": "pausa",
