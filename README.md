@@ -1,27 +1,32 @@
 # sap-joule-fieldnotes
 
-Study fieldnotes and six modular PowerPoint study decks (in Spanish with official SAP English terminology) for the **SAP Certified - Joule Studio Developer (`C_JSD`)** scenario-based certification exam.
+Study fieldnotes and seven modular PowerPoint study decks (in Spanish with official SAP English terminology) for the **SAP Certified - Joule Studio Developer (`C_JSD`)** scenario-based certification exam.
 
 ## Exam overview and critical rules
 
-- **Campaign deadlines:** Claim the free voucher by **December 31, 2026**; complete the exam by **January 31, 2027**.
+- **Campaign deadlines:** Claim the free voucher by **December 31, 2026**. The official FAQ gives two completion dates, **January 31, 2027** in one place and **December 31, 2026** in another, so take the exam before December 31, 2026 to be safe.
+- **One free attempt:** A failed campaign attempt is consumed. There is no free retake.
 - **SAP Universal ID prerequisite:** Associate **two different email addresses** with your SAP Universal ID before registering.
 - **24-hour clock rule:** The 24-hour timer starts when you enroll in the **Practice System** (not when claiming the voucher) and covers both hands-on exercises **and** the 2-hour live exam. Study all theory before opening the Practice System.
-- **Roleplay format:** 2 hours, 60 % passing score, available in **Spanish** and English, structured in **3 blocks of 8 questions (24 questions)**: Practice Exercise 1, Practice Exercise 2, and conceptual questions on **SAP Business AI** and **SAP Autonomous Enterprise**.
+- **Practice System first:** SAP names skipping the practice exercises or the exam guidance as the most common reason learners fail. The exercise blueprints in these decks are community-reported examples, and the task instructions in the Practice System always take precedence.
+- **Roleplay format:** 2 hours, 60 % passing score. An AI avatar, available in **Spanish** and many other languages, asks you to show the agents you built and answer questions about them, sharing your screen with the **Share your screen** button. A non-AI alternative is a recorded video in English only, reviewed by people within up to 20 business days. SAP does not publish a question count. One learner reported **3 blocks of 8 questions**: Practice Exercise 1, Practice Exercise 2, and conceptual questions on **SAP Business AI** and **SAP Autonomous Enterprise**.
 
 ## Study modules (`content/`)
 
-Start with the plain-language companion guide `content/00-guia-completa-desde-cero.md` (zero prior SAP knowledge assumed), then open each interactive presentation in PowerPoint Slide Show mode (`F5`) to use click-by-click reveals, real code/JSON walkthroughs, active 2-minute breaks, and quizzes:
+Short on time, or need a short route for learners with attention deficit? Open module 07 first, an express review of about 25 minutes that ends with a one-page cheat sheet, and open it again the day before the exam.
+
+For the full route, start with the plain-language companion guide `content/00-guia-completa-desde-cero.md` (zero prior SAP knowledge assumed), then open each interactive presentation in PowerPoint Slide Show mode (`F5`) to use click-by-click reveals, real code/JSON walkthroughs, active 2-minute breaks, and quizzes:
 
 | Module | Source spec (`content/`) | Compiled output (`build/`) | Slides | Focus |
 | :--- | :--- | :--- | :---: | :--- |
 | 00 | `content/00-guia-completa-desde-cero.md` | Written fieldbook | N/A | Zero-jargon dictionary, verified 2023-2026 timeline, 6-step flow, 5 mock tests, logs, and C-A-G oral scripts |
 | 01 | `content/01-exam-route-and-business-ai.json` | `build/01_Ruta_Examen_C_JSD_y_SAP_Business_AI.pptx` | 30 | SAP/ERP/Cloud/API/JSON from zero, 2023-2026 history, Maria's Invoice #90412 case, AI Core/Launchpad, Knowledge Graph, 24 h and 3x8 exam rules |
-| 02 | `content/02-joule-studio-and-ibd.json` | `build/02_Joule_Studio_e_Intent_Based_Development.pptx` | 25 | Joule Studio UI, 6-step IBD flow, PRD & Spec bug hunt, Technical vs. Business Evaluations, HANA Memory, Idea Board/Draft/Sandbox/Deploy |
+| 02 | `content/02-joule-studio-and-ibd.json` | `build/02_Joule_Studio_e_Intent_Based_Development.pptx` | 26 | Joule Studio UI, 6 official IBD stages, Quick Create vs. Iterative Track, PRD & Spec bug hunt, Technical vs. Business Evaluations, HANA Memory, Idea Board/Draft/Sandbox/Deploy |
 | 03 | `content/03-custom-agents-guardrails-testing.json` | `build/03_Agentes_IA_Personalizados_Guardrails_y_Testing.pptx` | 23 | 5-piece agent anatomy, chunking/vectors, 5-block prompt, prompt-injection lab, 5 mock tests, logs detective, Exercise 1 blueprint, ZIP fallback |
 | 04 | `content/04-lob-extensions-mcp-hooks.json` | `build/04_Extension_Agentes_SAP_LoB_MCP_y_Hooks.pptx` | 23 | Extend vs. build duel, Agent Catalog & Clean Core Exercise 2 blueprint (`Critical`/`Urgent`/`Flag`), MCP (2024), A2A (2025), Hooks |
 | 05 | `content/05-n8n-workflows-and-governance.json` | `build/05_Orquestacion_n8n_Workflows_y_Gobernanza_GRC.pptx` | 21 | SAP + n8n (May 12, 2026), n8n mockup & real Webhook payload, SAP AI Agent Hub airport-tower model, live Data Masking example, permissions |
-| 06 | `content/06-avatar-defense-simulator.json` | `build/06_Simulador_Defensa_Avatar_IA_y_Cheat_Sheet.pptx` | 21 | Technical Readiness Checklist, 24 h schedule, 4 browser tabs, C-A-G formula, weak vs. winning answer duel, 3x8 oral drills, 7-day plan |
+| 06 | `content/06-avatar-defense-simulator.json` | `build/06_Simulador_Defensa_Avatar_IA_y_Cheat_Sheet.pptx` | 24 | Technical Readiness Checklist, Share your screen, 24 h schedule, 4 browser tabs, C-A-G formula, weak vs. winning answer duel, 15 spoken practice questions, 7-day plan |
+| 07 | `content/07-express-review-and-cheat-sheet.json` | `build/07_Repaso_Expres_y_Hoja_de_1_Pagina.pptx` | 19 | 25-minute express review for learners with attention deficit: exam rules, Practice System tasks, 6 official IBD stages, Quick Create vs. Iterative Track, Instructions/Tools/Hooks, MCP vs. A2A vs. n8n, C-A-G, one-page cheat sheet |
 
 ## Build and verify
 

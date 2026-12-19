@@ -392,7 +392,7 @@
           "detalle": "Confirma que nada se rompió."
         }
       ],
-      "hallazgo": "los 5 casos cubren todas las pruebas trampa del Bloque 1.",
+      "hallazgo": "los 5 casos cubren las trampas más comunes.",
       "notas": "FUENTE SAP COMMUNITY: los 5 tipos de pruebas con datos mock (nominal, borde/umbral, out of scope, manejo de errores y adversarial) son el estándar de oro para demostrar calidad en vivo."
     },
     {
@@ -460,7 +460,7 @@
       "tipo": "hoja_de_ruta",
       "capitulo": 3,
       "subtema": "Plano Ejercicio Práctico 1",
-      "titular": "Guion exacto del [[Ejercicio 1]]: agente de revisión de facturas paso a paso",
+      "titular": "Ejemplo del [[Ejercicio 1]]: el enunciado de tu [[Practice System]] siempre manda",
       "fases": [
         {
           "fase": "1. Quick Create",
@@ -487,7 +487,7 @@
           "color": "verde"
         }
       ],
-      "notas": "EJERCICIO PRÁCTICO 1 TÍPICO (Customer Billing Review Agent): crear agente conversacional con Quick Create, comparar factura y contrato, aplicar guardrails de solo lectura, ejecutar pruebas con datos mock en Sandbox, validar logs INFO/WARN/ERROR y respetar si la consigna exige dejarlo en Draft o Deploy."
+      "notas": "EJEMPLO CONTADO POR LA COMUNIDAD, NO ES EL ENUNCIADO OFICIAL. SAP advierte que saltarse los ejercicios o la guía del examen es la causa más común de reprobar: lee y sigue las instrucciones de tu Practice System completas. EJERCICIO PRÁCTICO 1 TÍPICO (Customer Billing Review Agent): crear agente conversacional con Quick Create, comparar factura y contrato, aplicar guardrails de solo lectura, ejecutar pruebas con datos mock en Sandbox, validar logs INFO/WARN/ERROR y respetar si la consigna exige dejarlo en Draft o Deploy."
     },
     {
       "tipo": "repaso",

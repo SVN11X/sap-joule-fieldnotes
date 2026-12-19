@@ -101,6 +101,26 @@
       "source": "Zequance",
       "url": "https://zequance.ai/sap-joule-studio-developer-certification-exam/",
       "apa": "Zequance. (2026). SAP Joule Studio Developer Certification Exam (C_JSD) Guide. https://zequance.ai/sap-joule-studio-developer-certification-exam/"
+    },
+    {
+      "id": "sap-lesson-building-solutions-joule-studio",
+      "type": "course",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Building Solutions with Joule Studio [Lesson in Introducing Joule Studio]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio/building-solutions-with-joule-studio_d455289e-dc61-4a60-9a3e-a15b735130eb",
+      "apa": "SAP SE. (2026). Building Solutions with Joule Studio [Lesson in Introducing Joule Studio]. SAP Learning. https://learning.sap.com/courses/introducing-joule-studio/building-solutions-with-joule-studio_d455289e-dc61-4a60-9a3e-a15b735130eb"
+    },
+    {
+      "id": "erpqna-cjsd-build-then-defend",
+      "type": "webpage",
+      "author": "ERPQnA",
+      "year": 2026,
+      "title": "SAP Joule Studio Certification C_JSD: Build, Then Defend",
+      "source": "ERPQnA",
+      "url": "https://www.erpqna.com/sap-joule-studio-certification-c-jsd-build-then-defend/",
+      "apa": "ERPQnA. (2026). SAP Joule Studio Certification C_JSD: Build, Then Defend. https://www.erpqna.com/sap-joule-studio-certification-c-jsd-build-then-defend/"
     }
   ]
 }

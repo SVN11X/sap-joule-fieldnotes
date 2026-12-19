@@ -29,7 +29,7 @@
     },
     {
       "titulo": "El Examen Gratis",
-      "resumen": "Regla 24 h, dos correos y 3 bloques de 8",
+      "resumen": "Regla 24 h, dos correos y un solo intento",
       "icono": "education"
     }
   ],
@@ -194,7 +194,9 @@
           "delta_color": "verde"
         }
       ],
-      "notas": "DIFERENCIA FUNDAMENTAL: un modelo de lenguaje (LLM, como ChatGPT) solo predice palabras. Un Agente IA en Joule Studio tiene un objetivo, lee datos reales de tu empresa mediante herramientas autorizadas, respeta políticas escritas y escala a un humano cuando algo supera un límite."
+      "notas": "DIFERENCIA FUNDAMENTAL: un modelo de lenguaje (LLM, como ChatGPT) solo predice palabras. Un Agente IA en Joule Studio tiene un objetivo, lee datos reales de tu empresa mediante herramientas autorizadas, respeta políticas escritas y escala a un humano cuando algo supera un límite.",
+      "etiqueta_actual": "Chat común",
+      "etiqueta_propuesta": "Agente IA"
     },
     {
       "tipo": "concepto_visual",
@@ -618,7 +620,7 @@
       "tipo": "kpi_heroe",
       "capitulo": 4,
       "subtema": "Reglas del examen gratis",
-      "titular": "Dos fechas y un detalle de [[dos correos]] protegen tu intento gratuito",
+      "titular": "Tres reglas protegen tu [[único intento]] gratis antes del [[31 de diciembre]]",
       "progreso": {
         "actual": 7,
         "total": 8
@@ -627,8 +629,8 @@
       "kpis": [
         {
           "valor": "31 Dic",
-          "etiqueta": "Pedir cupón 2026",
-          "evidencia": "Exige **2 correos** distintos en SAP Universal ID",
+          "etiqueta": "Cupón y examen",
+          "evidencia": "Fecha segura. Exige **2 correos** en Universal ID",
           "color": "azul"
         },
         {
@@ -640,17 +642,17 @@
         {
           "valor": "60 %",
           "etiqueta": "Nota para aprobar",
-          "evidencia": "Rinde antes del **31 ene 2027** en **español**",
+          "evidencia": "**1 solo intento** gratis. Si repruebas, se pierde",
           "color": "verde"
         }
       ],
-      "notas": "REGLAS CRÍTICAS VERIFICADAS: 1) Reclama tu cupón en learning.sap.com/joule-studio-certification antes del 31 de diciembre de 2026 y rinde el examen antes del 31 de enero de 2027. 2) Tu SAP Universal ID debe tener DOS correos electrónicos distintos asociados para evitar errores de registro. 3) El reloj de 24 horas NO arranca al pedir el cupón, sino al inscribirte en el Practice System. 4) En esas 24 horas completas la práctica Y el examen de 2 horas."
+      "notas": "REGLAS CRÍTICAS VERIFICADAS EN EL FAQ OFICIAL (learning.sap.com/helpcenter/certification-support/free-joule-studio): 1) Reclama tu cupón antes del 31 de diciembre de 2026. El FAQ da dos fechas para rendir: en una parte dice hasta el 31 de enero de 2027 y en otra que el intento vale hasta el 31 de diciembre de 2026. Lo seguro es rendir antes del 31 de diciembre. 2) Tu SAP Universal ID debe tener DOS correos electrónicos distintos asociados. 3) El reloj de 24 horas NO arranca al pedir el cupón, sino al inscribirte en el Practice System. En esas 24 horas completas la práctica Y el examen de 2 horas. 4) La campaña da un solo intento. Si repruebas, ese intento se pierde."
     },
     {
       "tipo": "antes_despues",
       "capitulo": 4,
       "subtema": "Cómo es el examen real",
-      "titular": "El examen cambia test de memoria por [[práctica]] y [[3 bloques de 8 preguntas]]",
+      "titular": "El examen cambia test de memoria por [[práctica]] y [[charla con un avatar]]",
       "criterios": [
         {
           "criterio": "Previo",
@@ -662,14 +664,14 @@
         {
           "criterio": "Práctica",
           "actual": "Sin acceso a herramientas",
-          "propuesta": "**1 agente** y **1 extensión** real",
+          "propuesta": "Haz **todas** las tareas del sistema",
           "delta": "Práctico",
           "delta_color": "azul"
         },
         {
           "criterio": "Charla 2 h",
           "actual": "Marcar A, B, C o D",
-          "propuesta": "**3 bloques** de **8 preguntas**",
+          "propuesta": "Avatar pide **ver** y **explicar** tu trabajo",
           "delta": "En español",
           "delta_color": "azul"
         },
@@ -681,7 +683,9 @@
           "delta_color": "verde"
         }
       ],
-      "notas": "ESTRUCTURA EXACTA DE LAS 24 PREGUNTAS: Bloque 1 (preguntas 1 a 8) sobre tu Ejercicio Práctico 1 (Custom Agent); Bloque 2 (preguntas 9 a 16) sobre tu Ejercicio Práctico 2 (Extensión); Bloque 3 (preguntas 17 a 24) conceptuales sobre SAP Business AI y SAP Autonomous Enterprise sin apuntes."
+      "notas": "CÓMO ES EL EXAMEN SEGÚN SAP: un avatar de IA te pide mostrar los agentes que construiste en el Practice System y responder preguntas sobre ellos. Si te pide ver tu pantalla, usa el botón Share your screen, junto a Start. SAP advierte que saltarse los ejercicios o la guía del examen es la causa más común de reprobar. OPCIÓN SIN IA: puedes grabar un video en inglés (.mp4, menos de 1.000 MB), revisado por personas, con resultado en hasta 20 días hábiles. ESTRUCTURA REPORTADA POR LA COMUNIDAD, NO OFICIAL (SAP no publica el número de preguntas): un aprobado contó 3 bloques de 8 preguntas. Bloque 1 sobre tu Ejercicio Práctico 1 (Custom Agent), Bloque 2 sobre tu Ejercicio Práctico 2 (Extensión) y Bloque 3 conceptual sobre SAP Business AI y SAP Autonomous Enterprise. Úsalo como mapa de práctica.",
+      "etiqueta_actual": "Examen clásico",
+      "etiqueta_propuesta": "Examen práctico"
     },
     {
       "tipo": "repaso",
@@ -742,7 +746,7 @@
           "texto": "Estudiar solo en inglés porque el examen no existe en español."
         }
       ],
-      "explicacion": "El cupón vence el [[31 dic 2026]], pero las [[24 horas]] corren al abrir el Practice System. Además puedes rendir el examen en [[español]] hasta el 31 ene 2027.",
+      "explicacion": "El cupón vence el [[31 dic 2026]], pero las [[24 horas]] corren al abrir el Practice System. Rinde en [[español]] y, por seguridad, antes del 31 dic 2026.",
       "notas": "QUIZ 2 MÓDULO 01: asegura que nadie pierda su intento gratis por desconocer la regla de las 24 horas."
     },
     {

@@ -115,7 +115,7 @@
       "tipo": "hoja_de_ruta",
       "capitulo": 1,
       "subtema": "Plano Ejercicio Práctico 2",
-      "titular": "Extiende desde [[Agent Catalog]] con [[Clean Core]] y prioridades claras",
+      "titular": "Ejemplo del [[Ejercicio 2]]: extiende desde [[Agent Catalog]] con [[Clean Core]]",
       "fases": [
         {
           "fase": "1. Catálogo",
@@ -142,7 +142,7 @@
           "color": "verde"
         }
       ],
-      "notas": "EJERCICIO PRÁCTICO 2 TÍPICO (Extend the Financial Closing Assistant): abre el Agent Catalog, crea una Agent Extension sin modificar el código estándar (principio Clean Core), añade reglas de escalación Critical, Urgent y Flag manteniendo solo lectura, y corre pruebas de regresión."
+      "notas": "EJEMPLO CONTADO POR LA COMUNIDAD, NO ES EL ENUNCIADO OFICIAL. Sigue siempre las instrucciones de tu Practice System completas. Una guía externa advierte que crear un agente nuevo cuando la tarea pide extender uno de SAP es una forma común de perder puntos. EJERCICIO PRÁCTICO 2 TÍPICO (Extend the Financial Closing Assistant): abre el Agent Catalog, crea una Agent Extension sin modificar el código estándar (principio Clean Core), añade reglas de escalación Critical, Urgent y Flag manteniendo solo lectura, y corre pruebas de regresión."
     },
     {
       "tipo": "portadilla_capitulo",

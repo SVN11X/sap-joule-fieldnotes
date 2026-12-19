@@ -1,0 +1,510 @@
+{
+  "titulo_presentacion": "Módulo 07: Repaso exprés del examen C_JSD y hoja de 1 página",
+  "modo_uso": "aprendizaje_sap",
+  "organizacion_autora": "",
+  "pie_marca": "Guía completa desde cero | Joule Studio | Módulo 07",
+  "tesis_central": "¿Qué necesitas recordar para aprobar el examen C_JSD si te cuesta mantener la atención?",
+  "fecha_estimacion": "Edición 2026",
+  "creditos_incluidos": true,
+  "transiciones": {
+    "modo": "morph_y_fade",
+    "animaciones_progresivas": true,
+    "revelado": "clic"
+  },
+  "capitulos": [
+    {
+      "titulo": "Reglas y tareas",
+      "resumen": "Números clave y qué te pide el Practice System",
+      "icono": "calendar"
+    },
+    {
+      "titulo": "Ideas clave",
+      "resumen": "Etapas, extensión, conexiones y control",
+      "icono": "puzzle"
+    },
+    {
+      "titulo": "Ensayo oral",
+      "resumen": "Fórmula C-A-G, hoja de 1 página y chequeo final",
+      "icono": "flag"
+    }
+  ],
+  "laminas": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Repaso exprés | 25 minutos",
+      "titulo": "Repaso exprés del examen [[C_JSD]]",
+      "subtitulo": "Una idea por lámina. Primera pasada y último repaso, con hoja de 1 página.",
+      "notas": "PORTADA: ruta corta para personas con déficit de atención. Complementa los módulos 01 a 06 y no los reemplaza. Fuente oficial: https://learning.sap.com/certifications/sap-certified-joule-studio-developer"
+    },
+    {
+      "tipo": "agenda",
+      "titular": "Tres partes cortas: [[reglas]], [[ideas clave]] y [[ensayo oral]]",
+      "notas": "AGENDA: 25 minutos en total. Haz una pausa de 2 minutos en la mitad. Si te distraes, vuelve a la última lámina que entendiste."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 1,
+      "notas": "CAPÍTULO 1: las reglas del examen y lo que te pide el Practice System."
+    },
+    {
+      "tipo": "kpi_heroe",
+      "capitulo": 1,
+      "subtema": "Reglas del examen",
+      "titular": "Tres números del examen que debes [[memorizar]]",
+      "pregunta": "¿Qué **tres datos** conviene tener claros antes de empezar?",
+      "kpis": [
+        {
+          "valor": "24 h",
+          "etiqueta": "Ventana total",
+          "evidencia": "Empieza al inscribirte en el **Practice System**",
+          "color": "azul"
+        },
+        {
+          "valor": "60 %",
+          "etiqueta": "Para aprobar",
+          "evidencia": "Examen de **2 horas** con avatar IA",
+          "color": "verde"
+        },
+        {
+          "valor": "1 intento",
+          "etiqueta": "Gratis",
+          "evidencia": "Rinde antes del **31 dic 2026**",
+          "color": "teal"
+        }
+      ],
+      "notas": "FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/free-joule-studio . En las 24 h haces las prácticas Y el examen. La FAQ menciona 31 de diciembre de 2026 y también 31 de enero de 2027. Consejo seguro: rinde antes del 31 de diciembre de 2026. Si repruebas, el intento gratis se agota."
+    },
+    {
+      "tipo": "hoja_de_ruta",
+      "capitulo": 1,
+      "subtema": "Qué te piden",
+      "titular": "Lee primero y luego haz lo que pida tu [[Practice System]]",
+      "fases": [
+        {
+          "fase": "1. Lee",
+          "horizonte": "Antes de empezar",
+          "entregable": "Lee **todas** las instrucciones.",
+          "color": "azul"
+        },
+        {
+          "fase": "2. Agente",
+          "horizonte": "Si lo pide",
+          "entregable": "Crea tu **agente propio**.",
+          "color": "teal"
+        },
+        {
+          "fase": "3. Extensión",
+          "horizonte": "Si lo pide",
+          "entregable": "Extiende un **agente SAP** entregado.",
+          "color": "indigo"
+        },
+        {
+          "fase": "4. Flujo",
+          "horizonte": "Si lo pide",
+          "entregable": "Arma un **flujo n8n**.",
+          "color": "verde"
+        }
+      ],
+      "notas": "SAP advierte: Complete all practice exercises and read the exam guidance in full before taking your exam. This is the single most common reason learners don't pass. Las tareas del examen reflejan lo que practicas en el sistema. Un avatar IA te pide mostrar los agentes que construiste y responde preguntas. Puede pedir compartir pantalla con el botón Share your screen junto a Start."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 2,
+      "notas": "CAPÍTULO 2: las ideas clave que más se usan en el examen."
+    },
+    {
+      "tipo": "hoja_de_ruta",
+      "capitulo": 2,
+      "subtema": "Seis etapas oficiales",
+      "titular": "Intent-Based Development tiene [[seis etapas]]",
+      "fases": [
+        {
+          "fase": "1 y 2",
+          "horizonte": "Intención",
+          "entregable": "**Business Intent** y **PRD**.",
+          "color": "azul"
+        },
+        {
+          "fase": "3",
+          "horizonte": "Plano",
+          "entregable": "**Specification**.",
+          "color": "teal"
+        },
+        {
+          "fase": "4",
+          "horizonte": "Construcción",
+          "entregable": "**Solution**.",
+          "color": "indigo"
+        },
+        {
+          "fase": "5 y 6",
+          "horizonte": "Cierre",
+          "entregable": "**Testing** y **Deployment**.",
+          "color": "verde"
+        }
+      ],
+      "notas": "FUENTE OFICIAL: curso Introducing Joule Studio, lección Building Solutions with Joule Studio https://learning.sap.com/courses/introducing-joule-studio/building-solutions-with-joule-studio_d455289e-dc61-4a60-9a3e-a15b735130eb . Las seis etapas: Business Intent, PRD, Specification, Solution, Testing, Deployment."
+    },
+    {
+      "tipo": "antes_despues",
+      "capitulo": 2,
+      "subtema": "Dos caminos",
+      "titular": "[[Iterative Track]] o [[Quick Create]]: elige según tus requisitos",
+      "etiqueta_actual": "Iterative Track",
+      "etiqueta_propuesta": "Quick Create",
+      "criterios": [
+        {
+          "criterio": "Cuándo",
+          "actual": "Requisitos poco claros",
+          "propuesta": "Requisitos **claros**",
+          "delta": "Según el caso",
+          "delta_color": "azul"
+        },
+        {
+          "criterio": "Preguntas",
+          "actual": "Joule hace preguntas puntuales",
+          "propuesta": "**Omite** las preguntas iniciales",
+          "delta": "Más rápido",
+          "delta_color": "verde"
+        },
+        {
+          "criterio": "Ideal para",
+          "actual": "Ideas todavía en borrador",
+          "propuesta": "Reglas ya escritas, como María",
+          "delta": "Ejemplo",
+          "delta_color": "azul"
+        },
+        {
+          "criterio": "Después",
+          "actual": "Afinas paso a paso",
+          "propuesta": "Revisas **PRD** y **Specification**",
+          "delta": "Revisa igual",
+          "delta_color": "verde"
+        }
+      ],
+      "notas": "FUENTE OFICIAL: lección Building Solutions with Joule Studio. Quick Create omite las preguntas iniciales de aclaración cuando los requisitos son claros. En Iterative Track, Joule Studio hace preguntas puntuales. Con cualquiera de los dos revisas el PRD y la Specification. Aparte, quien programa puede trabajar desde un IDE (editor de código) o la CLI (línea de comandos), con Git para guardar versiones."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 2,
+      "subtema": "Extender antes de crear",
+      "titular": "Un agente SAP se extiende con [[tres palancas]]",
+      "idea_clave": {
+        "etiqueta": "Regla de oro",
+        "texto": "Antes de crear, revisa si puedes extender un agente SAP."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Palanca 1",
+          "titulo": "Instructions",
+          "detalle": "Cambia lo que el agente debe hacer.",
+          "color_hex": "#0070F2",
+          "icono": "document-text"
+        },
+        {
+          "etiqueta": "Palanca 2",
+          "titulo": "Tools",
+          "detalle": "Añade las herramientas que puede usar.",
+          "color_hex": "#5D36FF",
+          "icono": "puzzle"
+        },
+        {
+          "etiqueta": "Palanca 3",
+          "titulo": "Hooks",
+          "detalle": "Añade controles antes o después de actuar.",
+          "color_hex": "#188918",
+          "icono": "shield"
+        }
+      ],
+      "notas": "Fuente: módulo 04 de este repositorio. Según una guía externa (no oficial, https://www.erpqna.com/sap-joule-studio-certification-c-jsd-build-then-defend/), crear un agente nuevo por defecto en vez de extender uno entregado por SAP es una forma común de perder puntos."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 2,
+      "subtema": "Conectar",
+      "titular": "[[MCP]], [[A2A]] y [[n8n]] conectan cosas distintas",
+      "idea_clave": {
+        "etiqueta": "Truco",
+        "texto": "MCP conecta herramientas. A2A conecta agentes."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Herramientas",
+          "titulo": "MCP",
+          "detalle": "Model Context Protocol. Conecta herramientas al agente.",
+          "color_hex": "#0070F2",
+          "icono": "chain-link"
+        },
+        {
+          "etiqueta": "Agentes",
+          "titulo": "A2A",
+          "detalle": "Comunicación de agente a agente.",
+          "color_hex": "#5D36FF",
+          "icono": "discussion"
+        },
+        {
+          "etiqueta": "Flujos",
+          "titulo": "n8n",
+          "detalle": "Workflows que automatizan pasos del proceso.",
+          "color_hex": "#188918",
+          "icono": "refresh"
+        }
+      ],
+      "notas": "FUENTE OFICIAL: lección Building Solutions with Joule Studio. La integración usa MCP y A2A. El resultado de la ruta incluye crear Agents, Extensions of Agents y n8n workflows."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 2,
+      "subtema": "Datos y control",
+      "titular": "Tres piezas que dan [[datos]], [[uso]] y [[control]]",
+      "idea_clave": {
+        "etiqueta": "Contexto empresarial",
+        "texto": "Joule Studio valida contra el contexto de la empresa, por ejemplo SAP LeanIX."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Datos",
+          "titulo": "Knowledge Graph",
+          "detalle": "Une datos reales del negocio. El agente no inventa cifras.",
+          "color_hex": "#0070F2",
+          "icono": "database"
+        },
+        {
+          "etiqueta": "Uso",
+          "titulo": "Joule Work",
+          "detalle": "Donde la persona de negocio usa la solución terminada.",
+          "color_hex": "#5D36FF",
+          "icono": "laptop"
+        },
+        {
+          "etiqueta": "Control",
+          "titulo": "AI Agent Hub",
+          "detalle": "Control central de todos los agentes.",
+          "color_hex": "#188918",
+          "icono": "inspect"
+        }
+      ],
+      "notas": "Caso de María: con datos reales el agente detecta USD 1,800 de más en la Factura 90412. Fuentes: módulos 01 y 05 de este repositorio y la lección oficial Building Solutions with Joule Studio. Joule Studio valida contra el contexto empresarial, por ejemplo SAP LeanIX. Las soluciones se despliegan en el runtime administrado por SAP."
+    },
+    {
+      "tipo": "pausa",
+      "capitulo": 2,
+      "subtema": "Respiro",
+      "titular": "Pausa de [[2 minutos]] antes del ensayo oral",
+      "minutos": 2,
+      "acciones": [
+        {
+          "texto": "Levántate y bebe agua.",
+          "icono": "refresh"
+        },
+        {
+          "texto": "Di en voz alta las 3 palancas: Instructions, Tools, Hooks.",
+          "icono": "discussion"
+        }
+      ],
+      "al_volver": "Practicarás cómo responder al avatar en 45 segundos.",
+      "notas": "PAUSA: las pausas cortas ayudan a mantener la atención."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 3,
+      "notas": "CAPÍTULO 3: practica tus respuestas en voz alta."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 3,
+      "subtema": "Fórmula C-A-G",
+      "titular": "Responde al avatar con la fórmula [[C-A-G]]",
+      "idea_clave": {
+        "etiqueta": "En 45 segundos",
+        "texto": "Tres frases. Primero el problema, luego la solución, al final la seguridad."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Frase 1",
+          "titulo": "Contexto",
+          "detalle": "Qué problema de negocio resuelve.",
+          "color_hex": "#0070F2",
+          "icono": "goal"
+        },
+        {
+          "etiqueta": "Frase 2",
+          "titulo": "Arquitectura",
+          "detalle": "Qué construiste y por qué esa opción.",
+          "color_hex": "#5D36FF",
+          "icono": "puzzle"
+        },
+        {
+          "etiqueta": "Frase 3",
+          "titulo": "Guardrails",
+          "detalle": "Qué límites y controles pusiste.",
+          "color_hex": "#188918",
+          "icono": "shield"
+        }
+      ],
+      "notas": "Fórmula del módulo 06. Ejemplo con María: C, evitar pagar USD 1,800 de más. A, extendí el agente SAP con una herramienta y un Hook. G, solo lectura y firma humana."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 3,
+      "subtema": "Hoja de 1 página",
+      "titular": "Hoja de [[1 página]]: imprímela o ten esta lámina a mano",
+      "etiqueta_rail": "HOJA DE 1 PÁGINA",
+      "visual": {
+        "tabla": {
+          "encabezados": [
+            "Tema",
+            "Lo esencial"
+          ],
+          "anchos": [
+            0.3,
+            0.7
+          ],
+          "filas": [
+            [
+              "Reglas",
+              "24 h, 60 %, 1 intento, antes del 31 dic. Lee todo."
+            ],
+            [
+              "Etapas",
+              "Business Intent, PRD, Specification, Solution, Testing, Deployment."
+            ],
+            [
+              "Arranque",
+              "Quick Create si está claro. Iterative Track si hay dudas."
+            ],
+            [
+              "Extender",
+              "Instructions, Tools y Hooks antes de crear."
+            ],
+            [
+              "Conectar",
+              "MCP herramientas, A2A agentes, n8n flujos."
+            ]
+          ]
+        }
+      },
+      "pasos": [
+        {
+          "titulo": "1. Contexto",
+          "detalle": "El problema de negocio."
+        },
+        {
+          "titulo": "2. Arquitectura",
+          "detalle": "Qué hiciste y por qué."
+        },
+        {
+          "titulo": "3. Guardrails",
+          "detalle": "Tus límites de seguridad."
+        }
+      ],
+      "hallazgo": "respondes en tres frases cortas.",
+      "notas": "Imprime esta lámina. Resume todo el repaso en una página."
+    },
+    {
+      "tipo": "repaso",
+      "capitulo": 3,
+      "subtema": "Di en voz alta",
+      "titular": "Responde [[en voz alta]] antes de destapar",
+      "preguntas": [
+        {
+          "etiqueta": "Reglas",
+          "pregunta": "¿Cuándo empiezan las 24 horas?",
+          "respuesta": "Al inscribirte en el Practice System.",
+          "icono": "calendar",
+          "color": "azul"
+        },
+        {
+          "etiqueta": "Extender",
+          "pregunta": "¿Qué haces antes de crear un agente?",
+          "respuesta": "Revisas si puedes extender uno de SAP.",
+          "icono": "puzzle",
+          "color": "verde"
+        },
+        {
+          "etiqueta": "Conectar",
+          "pregunta": "¿Qué diferencia hay entre MCP y A2A?",
+          "respuesta": "MCP conecta herramientas. A2A conecta agentes.",
+          "icono": "chain-link",
+          "color": "amarillo"
+        }
+      ],
+      "notas": "Un aprendiz reportó 3 bloques de 8 preguntas (ejercicio 1, ejercicio 2 y conceptos de SAP Business AI). Es un reporte de la comunidad, no oficial. SAP no publica el número de preguntas."
+    },
+    {
+      "tipo": "quiz",
+      "capitulo": 3,
+      "subtema": "Chequeo final",
+      "titular": "Chequeo final: qué hacer [[antes]] del examen",
+      "pregunta": "¿Qué recomienda SAP como la causa más común de no aprobar?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Usar el avatar en español."
+        },
+        {
+          "letra": "B",
+          "texto": "No completar los ejercicios ni leer la guía completa antes.",
+          "correcta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Pedir el cupón antes de diciembre."
+        },
+        {
+          "letra": "D",
+          "texto": "Compartir pantalla con el avatar."
+        }
+      ],
+      "explicacion": "Completa **todos** los ejercicios y lee la guía completa. Las tareas reflejan lo que practicas.",
+      "notas": "FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/free-joule-studio"
+    },
+    {
+      "tipo": "cierre",
+      "capitulo": 3,
+      "subtema": "Siguiente paso",
+      "titular": "Tu ruta corta: [[tres pasos]] y a practicar",
+      "conclusion": "Ya tienes lo esencial. Ahora practica en el [[Practice System]].",
+      "decisiones": [
+        {
+          "decision": "Lee la guía completa del examen",
+          "responsable": "Tú",
+          "semana": "Antes"
+        },
+        {
+          "decision": "Practica agente, extensión y flujo n8n",
+          "responsable": "Tú",
+          "semana": "En las 24 h"
+        },
+        {
+          "decision": "Ensaya C-A-G en voz alta y rinde antes del 31 dic",
+          "responsable": "Tú",
+          "semana": "Examen"
+        }
+      ],
+      "notas": "Alternativa sin IA: video grabado (.mp4, menos de 1,000 MB, pantalla y audio), solo en inglés, revisado por personas, resultado en hasta 20 días hábiles. El roleplay con IA está disponible en español. Requisito previo: SAP Universal ID con dos correos distintos."
+    }
+  ],
+  "terminos": [
+    {
+      "termino": "PRD",
+      "definicion": "Documento de requisitos del producto. Fija reglas y límites del agente."
+    },
+    {
+      "termino": "MCP",
+      "definicion": "Model Context Protocol. Conecta herramientas al agente."
+    },
+    {
+      "termino": "A2A",
+      "definicion": "Comunicación de agente a agente."
+    },
+    {
+      "termino": "n8n",
+      "definicion": "Herramienta de flujos de trabajo que automatiza pasos."
+    },
+    {
+      "termino": "LeanIX",
+      "definicion": "SAP LeanIX da contexto del paisaje de sistemas para validar soluciones."
+    }
+  ]
+}
