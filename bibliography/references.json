@@ -121,6 +121,140 @@
       "source": "ERPQnA",
       "url": "https://www.erpqna.com/sap-joule-studio-certification-c-jsd-build-then-defend/",
       "apa": "ERPQnA. (2026). SAP Joule Studio Certification C_JSD: Build, Then Defend. https://www.erpqna.com/sap-joule-studio-certification-c-jsd-build-then-defend/"
+    },
+    {
+      "id": "sap-scenario-assessment-faq",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "SAP Certification practical exams: Scenario-based assessment FAQs",
+      "source": "SAP Learning Help Center",
+      "url": "https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs",
+      "apa": "SAP SE. (2026). SAP Certification practical exams: Scenario-based assessment FAQs. SAP Learning Help Center. https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs"
+    },
+    {
+      "id": "sap-course-introducing-joule-studio-es",
+      "type": "course",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Introducing Joule Studio [Course, Spanish edition]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio-es",
+      "apa": "SAP SE. (2026). Introducing Joule Studio [Course, Spanish edition]. SAP Learning. https://learning.sap.com/courses/introducing-joule-studio-es"
+    },
+    {
+      "id": "sap-lesson-business-ai-platform",
+      "type": "course",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "What is the SAP Business AI Platform? [Lesson in Introducing Joule Studio]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio/what-is-the-sap-business-ai-platform_a4cb3085-5c53-48fc-8323-9cec86b4a95e",
+      "apa": "SAP SE. (2026). What is the SAP Business AI Platform? [Lesson in Introducing Joule Studio]. SAP Learning. https://learning.sap.com/courses/introducing-joule-studio/what-is-the-sap-business-ai-platform_a4cb3085-5c53-48fc-8323-9cec86b4a95e"
+    },
+    {
+      "id": "sap-lesson-introducing-joule-studio",
+      "type": "course",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Introducing Joule Studio [Lesson in Introducing Joule Studio]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813",
+      "apa": "SAP SE. (2026). Introducing Joule Studio [Lesson in Introducing Joule Studio]. SAP Learning. https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813"
+    },
+    {
+      "id": "sap-lesson-creating-ai-agent",
+      "type": "course",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Creating an AI Agent with Joule Studio [Lesson in Introducing Joule Studio]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e",
+      "apa": "SAP SE. (2026). Creating an AI Agent with Joule Studio [Lesson in Introducing Joule Studio]. SAP Learning. https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e"
+    },
+    {
+      "id": "sap-lesson-understanding-agent-extensions",
+      "type": "course",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Understanding SAP-Delivered Agent Extensions [Lesson in Introducing Joule Studio]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio/understanding-sap-delivered-agent-extensions_f7823672-7abd-4449-bb3a-59b33190e74e",
+      "apa": "SAP SE. (2026). Understanding SAP-Delivered Agent Extensions [Lesson in Introducing Joule Studio]. SAP Learning. https://learning.sap.com/courses/introducing-joule-studio/understanding-sap-delivered-agent-extensions_f7823672-7abd-4449-bb3a-59b33190e74e"
+    },
+    {
+      "id": "sap-lesson-extending-standard-agent",
+      "type": "course",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Extending a Standard Agent Using Joule Studio [Lesson in Introducing Joule Studio]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio/extending-a-standard-agent-using-joule-studio_fa8fe90b-a044-48e2-aed8-5c52df401f35",
+      "apa": "SAP SE. (2026). Extending a Standard Agent Using Joule Studio [Lesson in Introducing Joule Studio]. SAP Learning. https://learning.sap.com/courses/introducing-joule-studio/extending-a-standard-agent-using-joule-studio_fa8fe90b-a044-48e2-aed8-5c52df401f35"
+    },
+    {
+      "id": "sap-lesson-creating-n8n-workflows",
+      "type": "course",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Creating n8n Workflows in Joule Studio [Lesson in Introducing Joule Studio]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0",
+      "apa": "SAP SE. (2026). Creating n8n Workflows in Joule Studio [Lesson in Introducing Joule Studio]. SAP Learning. https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0"
+    },
+    {
+      "id": "sap-help-joule-studio-known-issues",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Known Issues [Joule Studio]",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio/joule-studio/known-issues",
+      "apa": "SAP SE. (2026). Known Issues [Joule Studio]. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/known-issues"
+    },
+    {
+      "id": "sap-news-teched-2025-developers",
+      "type": "press-release",
+      "author": "SAP News",
+      "year": 2025,
+      "date": "2025-11-04",
+      "title": "SAP Empowers Developers to Drive the Business AI Revolution",
+      "source": "SAP News Center",
+      "url": "https://news.sap.com/2025/11/sap-empowers-developers-drive-business-ai-revolution/",
+      "apa": "SAP News. (2025, November 4). SAP Empowers Developers to Drive the Business AI Revolution. SAP News Center. https://news.sap.com/2025/11/sap-empowers-developers-drive-business-ai-revolution/"
+    },
+    {
+      "id": "techeu-n8n-sap-investment",
+      "type": "article",
+      "author": "Reynolds, J.",
+      "year": 2026,
+      "date": "2026-05-12",
+      "title": "N8n's valuation doubles to $5.2BN following SAP strategic investment",
+      "source": "Tech.eu",
+      "url": "https://tech.eu/2026/05/12/n8n-s-valuation-doubles-to-5-2bn-following-sap-strategic-investment/",
+      "apa": "Reynolds, J. (2026, May 12). N8n's valuation doubles to $5.2BN following SAP strategic investment. Tech.eu. https://tech.eu/2026/05/12/n8n-s-valuation-doubles-to-5-2bn-following-sap-strategic-investment/"
+    },
+    {
+      "id": "erptoday-n8n-joule-studio",
+      "type": "article",
+      "author": "ERP Today",
+      "year": 2026,
+      "date": "2026-06-17",
+      "title": "SAP Moves Agent Orchestration into Joule Studio with n8n Deal",
+      "source": "ERP Today",
+      "url": "https://erp.today/sap-moves-agent-orchestration-into-joule-studio-with-n8n-deal/",
+      "apa": "ERP Today. (2026, June 17). SAP Moves Agent Orchestration into Joule Studio with n8n Deal. ERP Today. https://erp.today/sap-moves-agent-orchestration-into-joule-studio-with-n8n-deal/"
+    },
+    {
+      "id": "community-hana-agent-memory",
+      "type": "blog",
+      "author": "Deng, D.",
+      "year": 2026,
+      "date": "2026-09-30",
+      "title": "Give Business Agents Memory with SAP HANA Cloud Agent Memory Service",
+      "source": "SAP Community",
+      "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/give-business-agents-memory-with-sap-hana-cloud-agent-memory-service/ba-p/14494930",
+      "apa": "Deng, D. (2026, September 30). Give Business Agents Memory with SAP HANA Cloud Agent Memory Service. SAP Community. https://community.sap.com/t5/technology-blog-posts-by-sap/give-business-agents-memory-with-sap-hana-cloud-agent-memory-service/ba-p/14494930"
     }
   ]
 }
