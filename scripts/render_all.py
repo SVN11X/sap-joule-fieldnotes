@@ -1,4 +1,4 @@
-"""Build and UX-lint all C_JSD study decks from content/ into build/ using sap_pptx_template."""
+"""Build and UX-lint all C_JSD study decks from content/ into decks/ using sap_pptx_template."""
 
 from __future__ import annotations
 
@@ -16,13 +16,13 @@ RENDER_SCRIPT = TEMPLATE_REPO / "scripts" / "render_from_json.py"
 LINT_SCRIPT = TEMPLATE_REPO / "scripts" / "ux_lint.py"
 
 DECKS = [
-    ("content/01-exam-route-and-business-ai.json", "build/01_Ruta_Examen_C_JSD_y_SAP_Business_AI.pptx"),
-    ("content/02-joule-studio-and-ibd.json", "build/02_Joule_Studio_e_Intent_Based_Development.pptx"),
-    ("content/03-custom-agents-guardrails-testing.json", "build/03_Agentes_IA_Personalizados_Guardrails_y_Testing.pptx"),
-    ("content/04-lob-extensions-mcp-hooks.json", "build/04_Extension_Agentes_SAP_LoB_MCP_y_Hooks.pptx"),
-    ("content/05-n8n-workflows-and-governance.json", "build/05_Orquestacion_n8n_Workflows_y_Gobernanza_GRC.pptx"),
-    ("content/06-avatar-defense-simulator.json", "build/06_Simulador_Defensa_Avatar_IA_y_Cheat_Sheet.pptx"),
-    ("content/07-express-review-and-cheat-sheet.json", "build/07_Repaso_Expres_y_Hoja_de_1_Pagina.pptx"),
+    ("content/01-exam-route-and-business-ai.json", "decks/01_Ruta_Examen_C_JSD_y_SAP_Business_AI.pptx"),
+    ("content/02-joule-studio-and-ibd.json", "decks/02_Joule_Studio_e_Intent_Based_Development.pptx"),
+    ("content/03-custom-agents-guardrails-testing.json", "decks/03_Agentes_IA_Personalizados_Guardrails_y_Testing.pptx"),
+    ("content/04-lob-extensions-mcp-hooks.json", "decks/04_Extension_Agentes_SAP_LoB_MCP_y_Hooks.pptx"),
+    ("content/05-n8n-workflows-and-governance.json", "decks/05_Orquestacion_n8n_Workflows_y_Gobernanza_GRC.pptx"),
+    ("content/06-avatar-defense-simulator.json", "decks/06_Simulador_Defensa_Avatar_IA_y_Cheat_Sheet.pptx"),
+    ("content/07-express-review-and-cheat-sheet.json", "decks/07_Repaso_Expres_y_Hoja_de_1_Pagina.pptx"),
 ]
 
 FORBIDDEN = [";", "\u2014", "\u2022", "\u00b7", "~", "'"]
@@ -52,7 +52,7 @@ def check_punctuation(json_path: Path) -> list[str]:
 
 def main() -> int:
     any_fail = False
-    (WORKSPACE / "build").mkdir(parents=True, exist_ok=True)
+    (WORKSPACE / "decks").mkdir(parents=True, exist_ok=True)
     for src_rel, dst_rel in DECKS:
         src = WORKSPACE / src_rel
         dst = WORKSPACE / dst_rel

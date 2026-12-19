@@ -1,6 +1,6 @@
 # Guía Completa desde Cero: SAP Certified - Joule Studio Developer (`C_JSD`)
 
-Esta guía acompaña a las **7 presentaciones interactivas** en `build/*.pptx`. Si tienes poco tiempo, empieza por la **07**, un repaso exprés de unos 25 minutos que termina con una hoja de repaso de una página. Está escrita para personas con **cero conocimiento previo de SAP** y diseñada en bloques cortos con analogías de la vida diaria para mantener el foco sin abrumarse.
+Esta guía acompaña a las **7 presentaciones interactivas** en `decks/*.pptx`. Si tienes poco tiempo, empieza por la **07**, un repaso exprés de unos 25 minutos que termina con una hoja de repaso de una página. Está escrita para personas con **cero conocimiento previo de SAP** y diseñada en bloques cortos con analogías de la vida diaria para mantener el foco sin abrumarse.
 
 ## 1. Traductor rápido (de jerga SAP a español diario)
 

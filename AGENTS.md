@@ -49,6 +49,7 @@ If the task contradicts the goals or a decision, treat it as red and say so.
 - `templates/`: Institution or publisher templates.
 - `docs/`: goals, glossary, assumptions, decisions and specs.
 - `scripts/`: extra folder declared in .standard.yml. Single-command build and UX-lint automation invoking the sibling sap_pptx_template compiler.
+- `decks/`: extra folder declared in .standard.yml. Compiled .pptx study decks, versioned because CI cannot reach the sibling sap_pptx_template compiler.
 - Files created by the official tool of a language or framework are allowed where the tool puts them. Declare any other top-level folder in .standard.yml under extra_folders, with a reason.
 
 ## Fixed rules

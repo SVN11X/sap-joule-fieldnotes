@@ -20,16 +20,16 @@ Short on time, or need a short route for learners with attention deficit? Open m
 
 For the full route, start with the plain-language companion guide `content/00-guia-completa-desde-cero.md` (zero prior SAP knowledge assumed), then open each interactive presentation in PowerPoint Slide Show mode (`F5`) to use click-by-click reveals, real code/JSON walkthroughs, active 2-minute breaks, and quizzes:
 
-| Module | Source spec (`content/`) | Compiled output (`build/`) | Slides | Focus |
+| Module | Source spec (`content/`) | Compiled deck (`decks/`) | Slides | Focus |
 | :--- | :--- | :--- | :---: | :--- |
 | 00 | `content/00-guia-completa-desde-cero.md` | Written fieldbook | N/A | Zero-jargon dictionary, verified 2023-2026 timeline, 6-step flow, 5 mock tests, logs, and C-A-G oral scripts |
-| 01 | `content/01-exam-route-and-business-ai.json` | `build/01_Ruta_Examen_C_JSD_y_SAP_Business_AI.pptx` | 36 | SAP/ERP/Cloud/API/JSON from zero, 2023-2026 history, Maria's Invoice #90412 case, official Business AI Platform pillars (also named Build, Contextualize & Reason, Govern in the official diagram) and trusted agent principles, Build with Context, Build Your Way and Build with Confidence, official Unit 1 quiz, Joule Assistants vs. Agents, AI Core/Launchpad, Knowledge Graph, 24 h and 3x8 exam rules |
-| 02 | `content/02-joule-studio-and-ibd.json` | `build/02_Joule_Studio_e_Intent_Based_Development.pptx` | 33 | Joule Studio UI (Solution Progress, Draft, Preview with Mock Data), 6 official IBD stages (Code or Solution), Quick Create (Fast track) vs. Iterative Track, PRD & Spec bug hunt, official Testing panel, agent evaluations and memory, official Unit 2 and Unit 3 quiz questions |
-| 03 | `content/03-custom-agents-guardrails-testing.json` | `build/03_Agentes_IA_Personalizados_Guardrails_y_Testing.pptx` | 23 | 5-piece agent anatomy, chunking/vectors, 5-block prompt, prompt-injection lab, 5 mock tests, logs detective, Exercise 1 blueprint, ZIP fallback |
-| 04 | `content/04-lob-extensions-mcp-hooks.json` | `build/04_Extension_Agentes_SAP_LoB_MCP_y_Hooks.pptx` | 29 | Extend vs. build duel, Agent Catalog & Clean Core Exercise 2 blueprint (`Critical`/`Urgent`/`Flag`), official extension walkthrough (Agent Catalog, Intent Statement, `solution.yaml`, Develop and Manage), the real `solution.yaml` line by line, MCP (2024), A2A (2025), Hooks, official extension points quiz |
-| 05 | `content/05-n8n-workflows-and-governance.json` | `build/05_Orquestacion_n8n_Workflows_y_Gobernanza_GRC.pptx` | 26 | SAP + n8n (TechEd 2025 and May 12, 2026), official n8n Idea Board walkthrough, official flow from Create n8n Workflow to Deploy Now, the official 7-node canvas, n8n mockup & real Webhook payload, SAP AI Agent Hub airport-tower model, live Data Masking example, permissions |
-| 06 | `content/06-avatar-defense-simulator.json` | `build/06_Simulador_Defensa_Avatar_IA_y_Cheat_Sheet.pptx` | 26 | Technical Readiness Checklist, how the exam starts (Activity box), open-book rule, Share your screen, 24 h schedule, 4 browser tabs, C-A-G formula, weak vs. winning answer duel, 15 spoken practice questions, exam-day rules (Save and view analysis, pause, scoring), 7-day plan |
-| 07 | `content/07-express-review-and-cheat-sheet.json` | `build/07_Repaso_Expres_y_Hoja_de_1_Pagina.pptx` | 20 | 25-minute express review for learners with attention deficit: exam rules and deadlines, exam-day rules, Practice System tasks, 6 official IBD stages, Quick Create vs. Iterative Track, Instructions/Tools/Hooks, MCP vs. A2A vs. n8n, C-A-G, one-page cheat sheet |
+| 01 | `content/01-exam-route-and-business-ai.json` | `decks/01_Ruta_Examen_C_JSD_y_SAP_Business_AI.pptx` | 36 | SAP/ERP/Cloud/API/JSON from zero, 2023-2026 history, Maria's Invoice #90412 case, official Business AI Platform pillars (also named Build, Contextualize & Reason, Govern in the official diagram) and trusted agent principles, Build with Context, Build Your Way and Build with Confidence, official Unit 1 quiz, Joule Assistants vs. Agents, AI Core/Launchpad, Knowledge Graph, 24 h and 3x8 exam rules |
+| 02 | `content/02-joule-studio-and-ibd.json` | `decks/02_Joule_Studio_e_Intent_Based_Development.pptx` | 33 | Joule Studio UI (Solution Progress, Draft, Preview with Mock Data), 6 official IBD stages (Code or Solution), Quick Create (Fast track) vs. Iterative Track, PRD & Spec bug hunt, official Testing panel, agent evaluations and memory, official Unit 2 and Unit 3 quiz questions |
+| 03 | `content/03-custom-agents-guardrails-testing.json` | `decks/03_Agentes_IA_Personalizados_Guardrails_y_Testing.pptx` | 23 | 5-piece agent anatomy, chunking/vectors, 5-block prompt, prompt-injection lab, 5 mock tests, logs detective, Exercise 1 blueprint, ZIP fallback |
+| 04 | `content/04-lob-extensions-mcp-hooks.json` | `decks/04_Extension_Agentes_SAP_LoB_MCP_y_Hooks.pptx` | 29 | Extend vs. build duel, Agent Catalog & Clean Core Exercise 2 blueprint (`Critical`/`Urgent`/`Flag`), official extension walkthrough (Agent Catalog, Intent Statement, `solution.yaml`, Develop and Manage), the real `solution.yaml` line by line, MCP (2024), A2A (2025), Hooks, official extension points quiz |
+| 05 | `content/05-n8n-workflows-and-governance.json` | `decks/05_Orquestacion_n8n_Workflows_y_Gobernanza_GRC.pptx` | 26 | SAP + n8n (TechEd 2025 and May 12, 2026), official n8n Idea Board walkthrough, official flow from Create n8n Workflow to Deploy Now, the official 7-node canvas, n8n mockup & real Webhook payload, SAP AI Agent Hub airport-tower model, live Data Masking example, permissions |
+| 06 | `content/06-avatar-defense-simulator.json` | `decks/06_Simulador_Defensa_Avatar_IA_y_Cheat_Sheet.pptx` | 26 | Technical Readiness Checklist, how the exam starts (Activity box), open-book rule, Share your screen, 24 h schedule, 4 browser tabs, C-A-G formula, weak vs. winning answer duel, 15 spoken practice questions, exam-day rules (Save and view analysis, pause, scoring), 7-day plan |
+| 07 | `content/07-express-review-and-cheat-sheet.json` | `decks/07_Repaso_Expres_y_Hoja_de_1_Pagina.pptx` | 20 | 25-minute express review for learners with attention deficit: exam rules and deadlines, exam-day rules, Practice System tasks, 6 official IBD stages, Quick Create vs. Iterative Track, Instructions/Tools/Hooks, MCP vs. A2A vs. n8n, C-A-G, one-page cheat sheet |
 
 ## Build and verify
 
@@ -39,9 +39,11 @@ All presentations are compiled with the sibling **SAP Horizon Executive 2026** d
 python scripts/render_all.py
 ```
 
+The compiled decks live in `decks/` and are versioned, because GitHub Actions cannot reach the sibling template to build them. A change to any `content/0*.json` file must run this command and commit the regenerated `.pptx` in the same pull request.
+
 ## References and citation style
 
-Citations follow **APA** style. All official SAP Learning, SAP Help Portal, SAP Developer Center, and SAP Community references are cataloged in `bibliography/references.json`.
+Citations follow **APA** style. All official SAP Learning, SAP Help Portal, SAP Developer Center, and SAP Community references are cataloged in `bibliography/references.json`. Third-party images and icons inside the decks are credited in `docs/credits.md`.
 
 ## Repository layout
 
