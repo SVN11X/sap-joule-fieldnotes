@@ -1,6 +1,6 @@
 # sap-joule-fieldnotes
 
-Study fieldnotes and six modular PowerPoint study decks (in Spanish with official SAP English terminology) for the **SAP Certified - Joule Studio Developer (`C_JSD`)** scenario-based certification exam.
+Study fieldnotes and seven modular PowerPoint study decks (in Spanish with official SAP English terminology) for the **SAP Certified - Joule Studio Developer (`C_JSD`)** scenario-based certification exam.
 
 ## Exam overview and critical rules
 
@@ -26,6 +26,7 @@ For the full route, start with the plain-language companion guide `content/00-gu
 | 04 | `content/04-lob-extensions-mcp-hooks.json` | `build/04_Extension_Agentes_SAP_LoB_MCP_y_Hooks.pptx` | 23 | Extend vs. build duel, Agent Catalog & Clean Core Exercise 2 blueprint (`Critical`/`Urgent`/`Flag`), MCP (2024), A2A (2025), Hooks |
 | 05 | `content/05-n8n-workflows-and-governance.json` | `build/05_Orquestacion_n8n_Workflows_y_Gobernanza_GRC.pptx` | 21 | SAP + n8n (May 12, 2026), n8n mockup & real Webhook payload, SAP AI Agent Hub airport-tower model, live Data Masking example, permissions |
 | 06 | `content/06-avatar-defense-simulator.json` | `build/06_Simulador_Defensa_Avatar_IA_y_Cheat_Sheet.pptx` | 24 | Technical Readiness Checklist, Share your screen, 24 h schedule, 4 browser tabs, C-A-G formula, weak vs. winning answer duel, 15 spoken practice questions, 7-day plan |
+| 07 | `content/07-express-review-and-cheat-sheet.json` | `build/07_Repaso_Expres_y_Hoja_de_1_Pagina.pptx` | 19 | 25-minute express review for learners with attention deficit: exam rules, Practice System tasks, 6 official IBD stages, Quick Create vs. Iterative Track, Instructions/Tools/Hooks, MCP vs. A2A vs. n8n, C-A-G, one-page cheat sheet |
 
 ## Build and verify
 
