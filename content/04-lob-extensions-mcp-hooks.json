@@ -1,0 +1,548 @@
+{
+  "titulo_presentacion": "Módulo 04: Adaptar Agentes SAP, Enchufe MCP, Traductor A2A y Alarmas Hook",
+  "modo_uso": "aprendizaje_sap",
+  "organizacion_autora": "",
+  "pie_marca": "Guía completa desde cero | Joule Studio | Módulo 04",
+  "tesis_central": "¿Cuándo adaptar un agente listo de SAP, cómo se ven MCP y A2A con ejemplos reales de datos y cuándo usar una alarma Hook?",
+  "fecha_estimacion": "Edición 2026",
+  "creditos_incluidos": true,
+  "transiciones": {
+    "modo": "morph_y_fade",
+    "animaciones_progresivas": true,
+    "revelado": "clic"
+  },
+  "capitulos": [
+    {
+      "titulo": "Adaptar o Crear",
+      "resumen": "Cuándo extender un agente listo de SAP en vez de empezar de cero",
+      "icono": "puzzle"
+    },
+    {
+      "titulo": "MCP y A2A Reales",
+      "resumen": "Historia, analogías y ejemplos reales de mensajes MCP y A2A",
+      "icono": "chain-link"
+    },
+    {
+      "titulo": "Alarmas Hook",
+      "resumen": "Caso de la Factura 90412, predicción, árbol y dos chequeos",
+      "icono": "bell"
+    }
+  ],
+  "laminas": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Módulo 04 de 06 | Ejercicio Práctico 2 y Protocolos",
+      "titulo": "Adaptar agentes SAP con [[MCP]], [[A2A]] y [[Hooks]]",
+      "subtitulo": "Historia real (2024 a 2026), código real de mensajes y caso de la Factura 90412.",
+      "notas": "PORTADA MÓDULO 04 (21 láminas): explica desde cero qué son agentes estándar SAP (LoB), MCP, A2A y Hooks, mostrando exactamente cómo se ven sus mensajes en la vida real."
+    },
+    {
+      "tipo": "agenda",
+      "titular": "Tres bloques enseñan cuándo [[adaptar]], cómo operan [[MCP y A2A]] y los Hooks",
+      "notas": "AGENDA: Bloque 1 compara adaptar vs empezar de cero. Bloque 2 muestra cuándo nacieron MCP y A2A y ejemplos reales de sus mensajes. Bloque 3 recorre la Factura 90412 con alarma Hook y bandeja de aprobación."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 1,
+      "notas": "CAPÍTULO 1: por qué las empresas prefieren adaptar lo que SAP ya construyó en vez de empezar de cero."
+    },
+    {
+      "tipo": "duelo_plataformas",
+      "capitulo": 1,
+      "subtema": "Duelo de sentido común",
+      "titular": "Para sumar una regla local de cierre, ¿[[adaptas]] o [[creas de cero]]?",
+      "progreso": {
+        "actual": 1,
+        "total": 8
+      },
+      "escenario": "SAP ya trae un agente de cierre financiero, pero necesitas añadir una regla fiscal local.",
+      "candidatos": [
+        {
+          "nombre": "Adaptar agente SAP",
+          "gana": true,
+          "motivo": "Recibes mejoras de SAP gratis y solo agregas tu regla.",
+          "icono": "puzzle"
+        },
+        {
+          "nombre": "Crear desde cero",
+          "gana": false,
+          "motivo": "Duplicas trabajo y mantienes todo tú para siempre.",
+          "icono": "wrench"
+        }
+      ],
+      "regla": "Adapta primero lo que SAP ya trae. Crea de cero solo en procesos únicos.",
+      "notas": "ANALOGÍA DEL AUTO: adaptar un agente estándar SAP (llamado agente LoB, de área de negocio como Finanzas o Compras) es como comprar un auto listo y ponerle tu GPS, en vez de fabricar el motor en casa."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 1,
+      "subtema": "Tres palancas limpias",
+      "titular": "Solo necesitas [[tres palancas]] para personalizar un agente listo de SAP",
+      "progreso": {
+        "actual": 2,
+        "total": 8
+      },
+      "idea_clave": {
+        "etiqueta": "Tres palancas simples",
+        "texto": "Instrucciones cambian cómo piensa, Herramientas qué consulta y Hooks qué pasa siempre."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "1. Cómo piensa",
+          "titulo": "Instructions",
+          "detalle": "Texto con tus reglas locales y formato de respuesta.",
+          "color_hex": "#0070F2",
+          "icono": "document-text"
+        },
+        {
+          "etiqueta": "2. Qué consulta",
+          "titulo": "Tools (MCP)",
+          "detalle": "Enchufes para consultar datos externos cuando hace falta.",
+          "color_hex": "#5D36FF",
+          "icono": "chain-link"
+        },
+        {
+          "etiqueta": "3. Qué pasa siempre",
+          "titulo": "Hooks",
+          "detalle": "Alarma automática antes o después que nunca falla.",
+          "color_hex": "#07838F",
+          "icono": "bell"
+        }
+      ],
+      "notas": "EJERCICIO PRÁCTICO 2: en el examen extenderás un agente estándar usando estas tres palancas limpias (y haciendo pruebas de regresión para confirmar que las funciones originales siguen andando)."
+    },
+    {
+      "tipo": "hoja_de_ruta",
+      "capitulo": 1,
+      "subtema": "Plano Ejercicio Práctico 2",
+      "titular": "Extiende desde [[Agent Catalog]] con [[Clean Core]] y prioridades claras",
+      "fases": [
+        {
+          "fase": "1. Catálogo",
+          "horizonte": "Agent Catalog",
+          "entregable": "Elegir el agente estándar **Financial Closing**.",
+          "color": "azul"
+        },
+        {
+          "fase": "2. Clean Core",
+          "horizonte": "Sin tocar base",
+          "entregable": "Extender por fuera para recibir **mejoras SAP**.",
+          "color": "teal"
+        },
+        {
+          "fase": "3. Prioridades",
+          "horizonte": "Reglas locales",
+          "entregable": "Clasificar alertas en **Critical**, **Urgent** y **Flag**.",
+          "color": "indigo"
+        },
+        {
+          "fase": "4. Regresión",
+          "horizonte": "Solo lectura",
+          "entregable": "Validar lo **original** más tu regla sin escribir.",
+          "color": "verde"
+        }
+      ],
+      "notas": "EJERCICIO PRÁCTICO 2 TÍPICO (Extend the Financial Closing Assistant): abre el Agent Catalog, crea una Agent Extension sin modificar el código estándar (principio Clean Core), añade reglas de escalación Critical, Urgent y Flag manteniendo solo lectura, y corre pruebas de regresión."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 2,
+      "notas": "CAPÍTULO 2: qué son MCP y A2A, cuándo se crearon y cómo se ven sus mensajes reales."
+    },
+    {
+      "tipo": "pipeline_cicd",
+      "capitulo": 2,
+      "subtema": "Flujo nativo MCP (2024)",
+      "titular": "[[MCP]] conecta el agente a SAP en cuatro pasos con [[compuerta solo lectura]]",
+      "progreso": {
+        "actual": 3,
+        "total": 8
+      },
+      "etapas": [
+        {
+          "titulo": "1. Pedido IA",
+          "servicio": "Agente María",
+          "entrada": "Factura 90412",
+          "salida": "Busca contrato",
+          "icono": "ai"
+        },
+        {
+          "titulo": "2. Enchufe",
+          "servicio": "MCP 2024",
+          "entrada": "JSON limpio",
+          "salida": "Sin claves",
+          "icono": "chain-link"
+        },
+        {
+          "titulo": "3. Candado",
+          "servicio": "Solo lectura",
+          "entrada": "Pide pagar",
+          "salida": "Bloqueado",
+          "icono": "locked",
+          "estado": "bloqueo"
+        },
+        {
+          "titulo": "4. Dato SAP",
+          "servicio": "S/4HANA",
+          "entrada": "Rol María",
+          "salida": "USD 10,700",
+          "icono": "s4hana"
+        }
+      ],
+      "nota_pipeline": "MCP (2024) conecta APIs y subagentes en SAP bajo límites estrictos.",
+      "notas": "FLUJO 100 % NATIVO EN POWERPOINT: cada etapa se revela con un clic y la etapa 3 destaca en rojo (efecto Von Restorff) la compuerta de bloqueo que impide pagos o borrados."
+    },
+    {
+      "tipo": "codigo_paso",
+      "capitulo": 2,
+      "subtema": "Ejemplo real de MCP",
+      "titular": "Así se ve una [[herramienta MCP]] de solo lectura para la Factura 90412",
+      "progreso": {
+        "actual": 4,
+        "total": 8
+      },
+      "archivo": "mcp-tool-leer-factura.json",
+      "lineas": [
+        "{",
+        "  \"tool\": \"leer_contrato_factura\",",
+        "  \"modo\": \"SOLO_LECTURA_GET\",",
+        "  \"entrada\": { \"factura_id\": \"90412\" },",
+        "  \"destino\": \"SAP_S4HANA_DESTINO_SEGURO\",",
+        "  \"permiso\": \"heredar_usuario_actual\"",
+        "}"
+      ],
+      "focos": [
+        {
+          "desde": 2,
+          "hasta": 3,
+          "titulo": "Nombre y candado",
+          "detalle": "Solo permite leer, nunca modificar ni pagar."
+        },
+        {
+          "desde": 4,
+          "hasta": 4,
+          "titulo": "Dato enviado",
+          "detalle": "El agente pasa únicamente el número 90412."
+        },
+        {
+          "desde": 5,
+          "hasta": 6,
+          "titulo": "Sin contraseñas",
+          "detalle": "Usa el destino seguro y el permiso de María."
+        }
+      ],
+      "notas": "PARA PRINCIPIANTES: así de concreto es un MCP Tool por dentro. No hay claves escritas a mano y el modelo solo puede usar las herramientas de esta lista blanca (Tool-Call Boundaries)."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 2,
+      "subtema": "Traductor entre agentes (2025)",
+      "titular": "[[A2A]] nació en [[2025]] para que dos agentes distintos colaboren",
+      "progreso": {
+        "actual": 5,
+        "total": 8
+      },
+      "visual": {
+        "imagen": "assets/photos/collected/sap-ac-north-star-vision.png"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Problema previo",
+          "detalle": "Agentes de distintas nubes no podían coordinarse.",
+          "icono": "disconnected"
+        },
+        {
+          "titulo": "2. Lanzamiento 2025",
+          "detalle": "Protocolo abierto anunciado por Google y SAP.",
+          "icono": "collaborate"
+        },
+        {
+          "titulo": "3. En la práctica",
+          "detalle": "Finanzas pregunta a Bodega si llegaron las cajas.",
+          "icono": "shipping-status"
+        }
+      ],
+      "hallazgo": "MCP conecta con herramientas, mientras A2A conecta dos agentes entre sí.",
+      "notas": "Imagen oficial: SAP Architecture Center (SAP SE), licencia Apache-2.0, fuente assets/photos/collected/sap-ac-north-star-vision.png. Historia verificada: Agent2Agent (A2A) fue anunciado en abril de 2025 por Google, SAP y más de 50 socios."
+    },
+    {
+      "tipo": "codigo_paso",
+      "capitulo": 2,
+      "subtema": "Ejemplo real de A2A",
+      "titular": "Así conversan dos agentes con [[A2A]] antes de aprobar la Factura 90412",
+      "archivo": "mensaje-a2a-finanzas-bodega.json",
+      "lineas": [
+        "{",
+        "  \"de_agente\": \"Finanzas_Maria_SAP\",",
+        "  \"para_agente\": \"Bodega_Logistica_Externo\",",
+        "  \"tarea\": \"Confirmar entrega fisica Factura 90412\",",
+        "  \"respuesta\": \"Recibidas 90 de 100 cajas. Faltan 10.\",",
+        "  \"resultado\": \"NO_APROBAR_PAGO_COMPLETO\"",
+        "}"
+      ],
+      "focos": [
+        {
+          "desde": 2,
+          "hasta": 3,
+          "titulo": "Dos agentes distintos",
+          "detalle": "Un agente SAP habla con un agente de otra área."
+        },
+        {
+          "desde": 4,
+          "hasta": 5,
+          "titulo": "Dato cruzado real",
+          "detalle": "Bodega avisa que faltaron 10 cajas en la entrega."
+        },
+        {
+          "desde": 6,
+          "hasta": 6,
+          "titulo": "Ahorro real",
+          "detalle": "Frenan el cobro extra antes de perder dinero."
+        }
+      ],
+      "notas": "DIFERENCIA CLARA CON EJEMPLO: MCP sirvió para que el agente de María leyera el contrato en SAP (agente a herramienta). A2A sirvió para que el agente de María le preguntara al agente de Bodega si llegaron las cajas (agente a agente)."
+    },
+    {
+      "tipo": "pausa",
+      "capitulo": 2,
+      "subtema": "Pausa activa",
+      "titular": "Descansa [[2 minutos]] para fijar el cable MCP y el traductor A2A",
+      "minutos": 2,
+      "acciones": [
+        {
+          "texto": "Toma agua y repite: MCP va a herramientas, A2A va a otro agente.",
+          "icono": "chain-link"
+        },
+        {
+          "texto": "Estira brazos y cuello durante 15 segundos.",
+          "icono": "refresh"
+        }
+      ],
+      "al_volver": "Veremos cómo la alarma Hook evita que un cobro extra se escape jamás.",
+      "notas": "PAUSA ACTIVA: afianza los dos protocolos abiertos antes de ver los Hooks."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 3,
+      "notas": "CAPÍTULO 3: cómo funcionan las alarmas Hook y por qué son obligatorias ante excepciones."
+    },
+    {
+      "tipo": "hoja_de_ruta",
+      "capitulo": 3,
+      "subtema": "Recorrido real completo",
+      "titular": "Así actúan [[MCP]] y una [[alarma Post-Hook]] frente a USD 1,800 extra",
+      "progreso": {
+        "actual": 6,
+        "total": 8
+      },
+      "fases": [
+        {
+          "fase": "1. Consulta MCP",
+          "horizonte": "Bajo demanda",
+          "entregable": "Agente lee contrato en **solo lectura**.",
+          "color": "azul"
+        },
+        {
+          "fase": "2. Detecta cobro",
+          "horizonte": "Diferencia",
+          "entregable": "Encuentra **USD 1,800** sobre el contrato.",
+          "color": "teal"
+        },
+        {
+          "fase": "3. Alarma Hook",
+          "horizonte": "100 % fija",
+          "entregable": "Se dispara sola sin depender del **chat**.",
+          "color": "indigo"
+        },
+        {
+          "fase": "4. Task Center",
+          "horizonte": "Firma jefe",
+          "entregable": "Crea tarea oficial para **aprobar o rechazar**.",
+          "color": "verde"
+        }
+      ],
+      "notas": "SECUENCIA CLARA: el agente decide consultar con MCP; al terminar con excepción, el Post-Hook se dispara automáticamente el 100 % de las veces y crea la tarea en SAP Task Center."
+    },
+    {
+      "tipo": "prediccion",
+      "capitulo": 3,
+      "subtema": "Adivina antes del clic",
+      "titular": "La empresa exige avisar al jefe [[el 100 % de las veces]]. ¿Enchufe o Alarma?",
+      "consigna": "Responde en voz alta antes del clic",
+      "opciones": [
+        {
+          "texto": "Solo escribirlo en mayúsculas dentro del prompt del chat."
+        },
+        {
+          "texto": "Usar una alarma automática (Post-Hook) conectada a Task Center.",
+          "correcta": true
+        },
+        {
+          "texto": "Pedirle al proveedor que avise si recuerda hacerlo."
+        }
+      ],
+      "explicacion": "Una [[alarma Post-Hook]] no depende de si la IA se distrae: cuando ocurre una excepción, dispara la tarea el [[100 %]] de las veces.",
+      "notas": "PREGUNTA FAVORITA DEL AVATAR: por qué un Hook es superior a un prompt o a un Tool para acciones obligatorias."
+    },
+    {
+      "tipo": "arbol_decision",
+      "capitulo": 3,
+      "subtema": "Mapa de bolsillo",
+      "titular": "Dos preguntas eligen entre [[regla]], [[enchufe MCP]] o [[alarma Hook]]",
+      "progreso": {
+        "actual": 7,
+        "total": 8
+      },
+      "arbol": {
+        "pregunta": "¿Debe ocurrir obligatoriamente el 100 % de las veces sin excusa?",
+        "si": {
+          "respuesta": "Usa un Hook",
+          "detalle": "Alarma fija antes o después del agente.",
+          "icono": "bell",
+          "color": "teal"
+        },
+        "no": {
+          "pregunta": "¿Necesita traer datos de otra app o subagente?",
+          "si": {
+            "respuesta": "Usa un enchufe MCP",
+            "detalle": "Consulta segura cuando la IA lo necesita.",
+            "icono": "chain-link",
+            "color": "azul"
+          },
+          "no": {
+            "respuesta": "Usa Instructions",
+            "detalle": "Ajusta tono, criterio o formato en texto.",
+            "icono": "document-text",
+            "color": "verde"
+          }
+        }
+      },
+      "notas": "ÁRBOL DE DECISIÓN: resuelve cualquier pregunta comparativa del Bloque 2."
+    },
+    {
+      "tipo": "repaso",
+      "capitulo": 3,
+      "subtema": "Tarjetas al clic",
+      "titular": "Destapa cada tarjeta y comprueba si dominas el [[Módulo 04]]",
+      "progreso": {
+        "actual": 8,
+        "total": 8
+      },
+      "preguntas": [
+        {
+          "etiqueta": "Auto y mapa",
+          "pregunta": "¿Por qué adaptar antes que crear?",
+          "respuesta": "Heredas mejoras de SAP y mantienes menos código.",
+          "icono": "puzzle",
+          "color": "azul"
+        },
+        {
+          "etiqueta": "Protocolos",
+          "pregunta": "¿Diferencia simple entre MCP y A2A?",
+          "respuesta": "MCP conecta herramientas. A2A conecta dos agentes.",
+          "icono": "chain-link",
+          "color": "verde"
+        },
+        {
+          "etiqueta": "Alarma",
+          "pregunta": "¿Cuándo elegir Hook en vez de MCP?",
+          "respuesta": "Cuando la acción es obligatoria el 100 % de veces.",
+          "icono": "bell",
+          "color": "amarillo"
+        }
+      ],
+      "notas": "REPASO ACTIVO ANTES DE LOS QUIZZES."
+    },
+    {
+      "tipo": "quiz",
+      "capitulo": 3,
+      "subtema": "Chequeo 1",
+      "titular": "Chequeo 1: diferencia real entre MCP y A2A en el caso de María",
+      "pregunta": "El agente de María consulta un contrato en SAP y luego pregunta al agente de Bodega si llegaron las 100 cajas. ¿Qué protocolo corresponde a cada paso?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "MCP para consultar el contrato en SAP y A2A para conversar con el agente de Bodega.",
+          "correcta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A2A para leer una tabla y MCP para enviar correos personales."
+        },
+        {
+          "letra": "C",
+          "texto": "Ambos son solo nombres antiguos para Excel."
+        },
+        {
+          "letra": "D",
+          "texto": "Ninguno sirve si los agentes están en la nube."
+        }
+      ],
+      "explicacion": "[[MCP]] conecta el agente con herramientas y datos de SAP. [[A2A]] permite que el agente de Finanzas colabore con el agente de Bodega.",
+      "notas": "QUIZ 1 MÓDULO 04."
+    },
+    {
+      "tipo": "quiz",
+      "capitulo": 3,
+      "subtema": "Chequeo 2",
+      "titular": "Chequeo 2: cómo garantizar una tarea en SAP Task Center",
+      "pregunta": "Cuando hay una diferencia sobre USD 500 debe abrirse obligatoriamente una tarea al jefe. ¿Qué palanca garantiza 100 % el disparo?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Un Post-Hook determinístico conectado a la bandeja de aprobación.",
+          "correcta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Pedírselo con signos de exclamación al final del chat."
+        },
+        {
+          "letra": "C",
+          "texto": "Crear otro agente desde cero sin conectar Task Center."
+        },
+        {
+          "letra": "D",
+          "texto": "Dar permiso de pago automático para no molestar al jefe."
+        }
+      ],
+      "explicacion": "Un [[Post-Hook]] ejecuta lógica fija garantizada fuera del modelo de lenguaje, asegurando auditoría y control humano.",
+      "notas": "QUIZ 2 MÓDULO 04."
+    },
+    {
+      "tipo": "cierre",
+      "capitulo": 3,
+      "subtema": "Módulo 04 completo",
+      "titular": "Ya dominas cuándo [[adaptar]] y cómo actúan [[MCP]], [[A2A]] y [[Hooks]]",
+      "conclusion": "Adapta agentes SAP primero, conecta datos con [[MCP]], coordina agentes con [[A2A]] y garantiza alertas con [[Hooks]].",
+      "decisiones": [
+        {
+          "decision": "Contar analogías de auto, cable y traductor",
+          "responsable": "Ensayo oral",
+          "semana": "Día 4"
+        },
+        {
+          "decision": "Repasar cuándo usar MCP frente a Hook",
+          "responsable": "Decisión rápida",
+          "semana": "Día 4"
+        },
+        {
+          "decision": "Abrir Módulo 05 n8n y privacidad real",
+          "responsable": "Siguiente deck",
+          "semana": "Día 5"
+        }
+      ],
+      "notas": "CIERRE MÓDULO 04: siguiente parada, cómo funciona n8n paso a paso y cómo se protegen los datos privados."
+    }
+  ],
+  "terminos": [
+    {
+      "termino": "MCP",
+      "definicion": "Enchufe universal (Model Context Protocol) para conectar herramientas a la IA."
+    },
+    {
+      "termino": "A2A",
+      "definicion": "Traductor abierto (Agent-to-Agent) para que dos agentes colaboren."
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "titulo_presentacion": "Módulo 06: Simulador Anti-Estrés del Día del Examen y 24 Preguntas del Avatar IA",
+  "modo_uso": "aprendizaje_sap",
+  "organizacion_autora": "",
+  "pie_marca": "Guía completa desde cero | Joule Studio | Módulo 06",
+  "tesis_central": "¿Cómo ordenar tus pantallas, planificar las 24 horas con descansos y responder los 3 bloques de 8 preguntas en español sin bloquearte?",
+  "fecha_estimacion": "Edición 2026",
+  "creditos_incluidos": true,
+  "transiciones": {
+    "modo": "morph_y_fade",
+    "animaciones_progresivas": true,
+    "revelado": "clic"
+  },
+  "capitulos": [
+    {
+      "titulo": "Logística Sin Estrés",
+      "resumen": "Mitos del avatar, cómo ordenar tus pestañas y reloj de 24 horas",
+      "icono": "calendar"
+    },
+    {
+      "titulo": "Fórmula C-A-G",
+      "resumen": "Tres frases anti-bloqueo y duelo de respuestas en vivo",
+      "icono": "discussion"
+    },
+    {
+      "titulo": "Simulacro 3 Bloques",
+      "resumen": "Seis tarjetas reales de los 3 bloques, dos pruebas y plan de 7 días",
+      "icono": "flag"
+    }
+  ],
+  "laminas": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Módulo 06 de 06 | Entrenamiento Final Anti-Estrés",
+      "titulo": "Superar la charla con el [[Avatar IA]] sin bloquearte",
+      "subtitulo": "Pantallas listas, bloques cortos de 24 h, fórmula de 3 frases y simulacro en español.",
+      "notas": "PORTADA MÓDULO 06 (21 láminas): te entrena para la experiencia real del examen con bloques cortos, calma mental y respuestas modelo listas."
+    },
+    {
+      "tipo": "agenda",
+      "titular": "Tres bloques preparan tus [[pantallas]], tu [[fórmula de 3 frases]] y el [[simulacro]]",
+      "notas": "AGENDA: primero bajamos el estrés y ordenamos tu navegador y tus 24 horas; luego practicamos la fórmula C-A-G; al final entrenamos con 6 tarjetas de los 3 bloques reales."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 1,
+      "notas": "CAPÍTULO 1: cómo preparar tu equipo, tus pestañas y tus descansos para rendir fresco."
+    },
+    {
+      "tipo": "mito_realidad",
+      "capitulo": 1,
+      "subtema": "Baja la ansiedad",
+      "titular": "Tres verdades que quitan el miedo antes de hablar con el [[Avatar IA]]",
+      "progreso": {
+        "actual": 1,
+        "total": 8
+      },
+      "frases": [
+        {
+          "frase": "Si me trabo en inglés repruebo de inmediato.",
+          "veredicto": "mito",
+          "motivo": "El examen está en español y evalúa tu criterio real."
+        },
+        {
+          "frase": "Debo trabajar 20 horas sin dormir para terminar.",
+          "veredicto": "mito",
+          "motivo": "En 8 horas ordenadas terminas, duermes bien y hablas claro."
+        },
+        {
+          "frase": "Probar audio y pantalla antes evita sustos en vivo.",
+          "veredicto": "realidad",
+          "motivo": "El checklist técnico oficial valida todo sin estrés."
+        }
+      ],
+      "notas": "RECUERDA: antes de inscribirte al Practice System verifica 2 correos en tu SAP Universal ID y completa el Technical Readiness Checklist en la página oficial del examen."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 1,
+      "subtema": "Technical Readiness Checklist",
+      "titular": "Valida estos [[tres chequeos técnicos]] antes de entrar al [[Roleplay IA]]",
+      "idea_clave": {
+        "etiqueta": "Sin sorpresas en vivo",
+        "texto": "La plataforma de roleplay IA evalúa voz y pantalla compartida en tiempo real."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "1. Equipo listo",
+          "titulo": "Audio y pantalla",
+          "detalle": "Prueba micrófono, cámara y compartir ventana en navegador oficial.",
+          "color_hex": "#0070F2",
+          "icono": "simulate"
+        },
+        {
+          "etiqueta": "2. Entorno limpio",
+          "titulo": "Sin apuntes",
+          "detalle": "Cierra chats y notas. Responde mostrando tu pantalla real.",
+          "color_hex": "#5D36FF",
+          "icono": "shield"
+        },
+        {
+          "etiqueta": "3. Estado exacto",
+          "titulo": "Draft o Deploy",
+          "detalle": "Confirma si cada ejercicio debe quedar en borrador o desplegado.",
+          "color_hex": "#188918",
+          "icono": "accept"
+        }
+      ],
+      "notas": "TECHNICAL READINESS CHECKLIST OFICIAL: la evaluación por escenarios usa plataforma de roleplay con avatar IA (como Yoodli) desde el navegador. Valida micrófono, permisos de compartir pantalla y estado final Draft/Sandbox o Deploy de ambos ejercicios antes de iniciar."
+    },
+    {
+      "tipo": "maqueta",
+      "capitulo": 1,
+      "subtema": "Tu escritorio listo",
+      "titular": "Deja estas [[4 pestañas ordenadas]] antes de compartir pantalla al avatar",
+      "progreso": {
+        "actual": 2,
+        "total": 8
+      },
+      "ventana": "Navegador listo para compartir pantalla  |  Micrófono probado",
+      "menu": [
+        "1. Planos PRD y Spec",
+        "2. Prompt y Tools",
+        "3. Simulador 5 casos",
+        "4. Extensión y Logs"
+      ],
+      "paneles": [
+        {
+          "titulo": "Pestaña 1: Contrato",
+          "icono": "document-text",
+          "detalle": "Muestra al instante Intent, PRD y Specification."
+        },
+        {
+          "titulo": "Pestaña 2: Reglas",
+          "icono": "shield",
+          "detalle": "Señala solo lectura y fuera de alcance."
+        },
+        {
+          "titulo": "Pestaña 3: Demo",
+          "icono": "simulate",
+          "detalle": "Corre en segundos tus 5 pruebas guardadas."
+        },
+        {
+          "titulo": "Pestaña 4: Logs",
+          "icono": "inspect",
+          "detalle": "Abre registros INFO, WARN, ERROR y Hook."
+        }
+      ],
+      "notas": "TRUCO ANTI-TDAH: tener 4 pestañas ordenadas en fila evita buscar desesperado entre 25 ventanas cuando el avatar dice muéstrame tus guardrails."
+    },
+    {
+      "tipo": "hoja_de_ruta",
+      "capitulo": 1,
+      "subtema": "Reloj en bloques cortos",
+      "titular": "Divide tus [[24 horas]] en cuatro tramos con pausas y sueño real",
+      "progreso": {
+        "actual": 3,
+        "total": 8
+      },
+      "fases": [
+        {
+          "fase": "Práctica 1",
+          "horizonte": "Horas 1 a 4",
+          "entregable": "Agente nuevo, **5 pruebas** y **copia ZIP**.",
+          "color": "azul"
+        },
+        {
+          "fase": "Práctica 2",
+          "horizonte": "Horas 5 a 8",
+          "entregable": "Adaptar agente SAP, **MCP**, **Hook** y logs.",
+          "color": "teal"
+        },
+        {
+          "fase": "Dormir y repaso",
+          "horizonte": "Horas 9 a 19",
+          "entregable": "Descansar bien y ensayar **3 frases**.",
+          "color": "indigo"
+        },
+        {
+          "fase": "Charla 2 horas",
+          "horizonte": "Horas 20 a 22",
+          "entregable": "Rendir con **2 h de margen** antes del cierre.",
+          "color": "verde"
+        }
+      ],
+      "notas": "TRABAJA EN BLOQUES DE 45 MINUTOS: descansa 10 minutos entre bloques, exporta tu respaldo ZIP al terminar cada práctica y deja siempre 2 horas de colchón antes de la hora 24."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 2,
+      "notas": "CAPÍTULO 2: la fórmula de 3 frases que te salva si alguna vez te quedas en blanco."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 2,
+      "subtema": "Antídoto anti-bloqueo",
+      "titular": "La fórmula [[C-A-G]] ordena cualquier respuesta en [[tres frases]]",
+      "progreso": {
+        "actual": 4,
+        "total": 8
+      },
+      "idea_clave": {
+        "etiqueta": "Si te pones nervioso",
+        "texto": "Respira y di: 1 problema de María, 2 herramienta elegida y 3 candado de seguridad."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "10 segundos",
+          "titulo": "C: Contexto",
+          "detalle": "Para evitar pagar USD 1,800 de más en la factura...",
+          "color_hex": "#0070F2",
+          "icono": "goal"
+        },
+        {
+          "etiqueta": "20 segundos",
+          "titulo": "A: Arquitectura",
+          "detalle": "Adapté el agente SAP con enchufe MCP y alarma Hook...",
+          "color_hex": "#5D36FF",
+          "icono": "puzzle"
+        },
+        {
+          "etiqueta": "15 segundos",
+          "titulo": "G: Guardrails",
+          "detalle": "Lo blindé con solo lectura, PDF y firma humana.",
+          "color_hex": "#188918",
+          "icono": "shield"
+        }
+      ],
+      "notas": "PRACTICA EN VOZ ALTA: 45 segundos bastan para dar una respuesta de puntaje perfecto sin divagar."
+    },
+    {
+      "tipo": "duelo_plataformas",
+      "capitulo": 2,
+      "subtema": "Floja vs ganadora",
+      "titular": "Compara una respuesta [[improvisada]] frente a una [[ganadora C-A-G]]",
+      "progreso": {
+        "actual": 5,
+        "total": 8
+      },
+      "escenario": "Avatar: ¿Por qué usaste alarma Post-Hook con n8n en vez de pedirlo solo en el prompt?",
+      "candidatos": [
+        {
+          "nombre": "Respuesta floja",
+          "gana": false,
+          "motivo": "Porque me gustó más y así salía en un video.",
+          "icono": "decline"
+        },
+        {
+          "nombre": "Respuesta C-A-G",
+          "gana": true,
+          "motivo": "Un prompt puede variar. Post-Hook y n8n garantizan 100 % la tarea al jefe.",
+          "icono": "accept"
+        }
+      ],
+      "regla": "Justifica siempre el motivo comparando contra la opción descartada.",
+      "notas": "CLAVE DE RÚBRICA: el avatar premia cuando explicas qué riesgo evitaste al descartar la otra opción."
+    },
+    {
+      "tipo": "pausa",
+      "capitulo": 2,
+      "subtema": "Respiro de 2 minutos",
+      "titular": "Pausa de [[2 minutos]] antes de entrar al simulacro de los 3 bloques",
+      "minutos": 2,
+      "acciones": [
+        {
+          "texto": "Inhala 4 segundos y exhala despacio 6 segundos.",
+          "icono": "refresh"
+        },
+        {
+          "texto": "Di en voz alta tus 3 frases C-A-G para el caso de María.",
+          "icono": "discussion"
+        }
+      ],
+      "al_volver": "Entrenaremos 6 preguntas reales repartidas en los 3 bloques del examen.",
+      "notas": "PAUSA TDAH: bajar el pulso antes de hablar hace que tu voz salga clara y segura."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 3,
+      "notas": "CAPÍTULO 3: simulacro práctico cubriendo los 3 bloques de 8 preguntas (24 preguntas en total)."
+    },
+    {
+      "tipo": "repaso",
+      "capitulo": 3,
+      "subtema": "Simulacro Bloques 1 y 2",
+      "titular": "Bloques 1 y 2: responde en voz alta antes de destapar cada [[pregunta práctica]]",
+      "progreso": {
+        "actual": 6,
+        "total": 8
+      },
+      "preguntas": [
+        {
+          "etiqueta": "Bloque 1: Guardrails",
+          "pregunta": "¿Dónde están tus límites de solo lectura?",
+          "respuesta": "Señala PRD, Spec y prompt. Corre la prueba 5 de engaño.",
+          "icono": "locked",
+          "color": "azul"
+        },
+        {
+          "etiqueta": "Bloque 1: Logs",
+          "pregunta": "¿Qué indica WARN frente a ERROR al jefe?",
+          "respuesta": "WARN avisa a tiempo. ERROR frena y pide ayuda humana.",
+          "icono": "inspect",
+          "color": "amarillo"
+        },
+        {
+          "etiqueta": "Bloque 2: Clean Core",
+          "pregunta": "¿Por qué extender desde Agent Catalog?",
+          "respuesta": "Aplica Clean Core: heredas mejoras SAP con reglas Critical y solo lectura.",
+          "icono": "puzzle",
+          "color": "verde"
+        }
+      ],
+      "notas": "SIMULACRO PRÁCTICO (Preguntas 1 a 16): en los Bloques 1 y 2 comparte tu pantalla y señala con el cursor cada archivo mientras hablas."
+    },
+    {
+      "tipo": "repaso",
+      "capitulo": 3,
+      "subtema": "Simulacro Bloque 3",
+      "titular": "Bloque 3: responde sin apuntes estas [[preguntas de ecosistema SAP]]",
+      "progreso": {
+        "actual": 7,
+        "total": 8
+      },
+      "preguntas": [
+        {
+          "etiqueta": "Bloque 3: Hub",
+          "pregunta": "¿Para qué sirve SAP AI Agent Hub?",
+          "respuesta": "Torre de control: catálogo, dueños y aprobación por riesgo.",
+          "icono": "widgets",
+          "color": "azul"
+        },
+        {
+          "etiqueta": "Bloque 3: A2A y MCP",
+          "pregunta": "¿Cómo se complementan MCP y A2A?",
+          "respuesta": "MCP conecta herramientas y subagentes. A2A conecta agentes.",
+          "icono": "chain-link",
+          "color": "verde"
+        },
+        {
+          "etiqueta": "Bloque 3: Deploy",
+          "pregunta": "¿Qué ocurre al hacer Deploy en Joule Studio?",
+          "respuesta": "Corre en runtime SAP, aparece en Joule Work y entra al AI Agent Hub.",
+          "icono": "shield",
+          "color": "rojo"
+        }
+      ],
+      "notas": "SIMULACRO CONCEPTUAL (Preguntas 17 a 24): cubre SAP Business AI, SAP Autonomous Enterprise, AI Agent Hub, A2A, MCP, privacidad y supervisión humana."
+    },
+    {
+      "tipo": "prediccion",
+      "capitulo": 3,
+      "subtema": "Situación sorpresa",
+      "titular": "El avatar te pide abrir una pantalla y tardas 10 segundos. ¿Qué dices?",
+      "consigna": "Elige la reacción que mantiene buena nota",
+      "opciones": [
+        {
+          "texto": "Quedarte callado en silencio absoluto mientras buscas la pestaña."
+        },
+        {
+          "texto": "Narrar en voz alta: Abro ahora el simulador para correr la prueba 5.",
+          "correcta": true
+        },
+        {
+          "texto": "Dejar de compartir pantalla y contarlo solo de memoria."
+        }
+      ],
+      "explicacion": "Narrar mientras haces clic evita silencios incómodos en el micrófono y transmite total control frente al [[Avatar IA]].",
+      "notas": "TIP DE VOZ: habla un poco más pausado de lo normal para que el reconocimiento de voz transcriba perfecto."
+    },
+    {
+      "tipo": "quiz",
+      "capitulo": 3,
+      "subtema": "Prueba final 1",
+      "titular": "Prueba final 1: chequeo completo antes de activar las 24 horas",
+      "pregunta": "¿Cuándo estás realmente listo para inscribirte al Practice System y encender el reloj de 24 horas?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Apenas pides el cupón, aunque todavía no sepas qué es MCP ni A2A."
+        },
+        {
+          "letra": "B",
+          "texto": "Con 2 correos en SAP Universal ID, audio y pantalla validados, los 6 módulos estudiados y 24 h despejadas.",
+          "correcta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Cuando solo tienes 3 horas libres esa noche."
+        },
+        {
+          "letra": "D",
+          "texto": "Sin haber practicado hablar tus respuestas en voz alta."
+        }
+      ],
+      "explicacion": "Con [[cuenta lista]], [[audio probado]], los [[6 módulos]] claros y un día libre, las 24 horas alcanzan con calma para superar el 60 %.",
+      "notas": "QUIZ 1 MÓDULO 06."
+    },
+    {
+      "tipo": "quiz",
+      "capitulo": 3,
+      "subtema": "Prueba final 2",
+      "titular": "Prueba final 2: respuesta ganadora sobre la Empresa Autónoma SAP",
+      "pregunta": "Última pregunta del Bloque 3: ¿cómo logra SAP Autonomous Enterprise que varios agentes trabajen juntos con seguridad?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Copiando contraseñas en un documento compartido."
+        },
+        {
+          "letra": "B",
+          "texto": "Uniendo SAP AI Agent Hub, protocolos abiertos A2A y MCP, límites de solo lectura, logs y firma humana.",
+          "correcta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Dejando que cada equipo cree agentes ocultos sin dueño."
+        },
+        {
+          "letra": "D",
+          "texto": "Apagando las aprobaciones para que todo sea automático."
+        }
+      ],
+      "explicacion": "Esta respuesta une todos los módulos: torre de control [[AI Agent Hub]], estándares [[A2A y MCP]] y candados responsables.",
+      "notas": "QUIZ 2 MÓDULO 06."
+    },
+    {
+      "tipo": "cierre",
+      "capitulo": 3,
+      "subtema": "Plan de 7 días",
+      "titular": "Siete días en bloques cortos te llevan de [[cero]] a aprobar con calma",
+      "conclusion": "Ya dominas [[SAP]], [[Joule Studio]], [[MCP]], [[A2A]], [[n8n]] y la fórmula C-A-G para tus 3 bloques.",
+      "decisiones": [
+        {
+          "decision": "Días 1-2: Dos correos, cupón y Módulos 01-02",
+          "responsable": "Base sin estrés",
+          "semana": "Días 1-2"
+        },
+        {
+          "decision": "Días 3-5: Módulos 03-05 y tutoriales SAP",
+          "responsable": "Casos reales",
+          "semana": "Días 3-5"
+        },
+        {
+          "decision": "Días 6-7: Ensayar C-A-G y activar 24 h",
+          "responsable": "Día de examen",
+          "semana": "Días 6-7"
+        }
+      ],
+      "notas": "CIERRE FINAL DE TODA LA SUITE: complementa tus presentaciones con la guía escrita detallada en content/00-guia-completa-desde-cero.md y las 10 fuentes en bibliography/references.json."
+    }
+  ],
+  "terminos": [
+    {
+      "termino": "ZIP",
+      "definicion": "Copia de seguridad exportada para rescatar tu agente en 2 minutos."
+    },
+    {
+      "termino": "MCP",
+      "definicion": "Enchufe universal para conectar herramientas y subagentes al agente."
+    },
+    {
+      "termino": "PRD",
+      "definicion": "Documento de requisitos que fija reglas y límites del agente."
+    },
+    {
+      "termino": "WARN",
+      "definicion": "Registro amarillo: alerta temprana antes de afectar al negocio."
+    },
+    {
+      "termino": "ERROR",
+      "definicion": "Registro rojo: falla que detiene el paso y exige respaldo."
+    },
+    {
+      "termino": "A2A",
+      "definicion": "Traductor abierto para que dos agentes distintos colaboren."
+    }
+  ]
+}

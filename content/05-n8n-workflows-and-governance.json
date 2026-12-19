@@ -1,0 +1,539 @@
+{
+  "titulo_presentacion": "Módulo 05: n8n Paso a Paso, Torre de Control AI Agent Hub y Privacidad Real",
+  "modo_uso": "aprendizaje_sap",
+  "organizacion_autora": "",
+  "pie_marca": "Guía completa desde cero | Joule Studio | Módulo 05",
+  "tesis_central": "¿Qué es un Webhook de n8n con ejemplos reales, cómo controla una empresa 50 agentes y cómo se ve Data Masking en vivo?",
+  "fecha_estimacion": "Edición 2026",
+  "creditos_incluidos": true,
+  "transiciones": {
+    "modo": "morph_y_fade",
+    "animaciones_progresivas": true,
+    "revelado": "clic"
+  },
+  "capitulos": [
+    {
+      "titulo": "n8n Paso a Paso",
+      "resumen": "Alianza mayo 2026, pantalla tipo Lego, Webhook real y Task Center",
+      "icono": "workflow-tasks"
+    },
+    {
+      "titulo": "Torre de Control",
+      "resumen": "SAP AI Agent Hub, dueños responsables y tres niveles de riesgo",
+      "icono": "verified"
+    },
+    {
+      "titulo": "Privacidad en Vivo",
+      "resumen": "Permisos reales, ejemplo en vivo de Data Masking y cuatro escudos",
+      "icono": "shield"
+    }
+  ],
+  "laminas": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Módulo 05 de 06 | Automatización y Privacidad desde Cero",
+      "titulo": "Automatizar con [[n8n]] y proteger datos reales en [[SAP]]",
+      "subtitulo": "Alianza de mayo 2026, ejemplo real de Webhook, Data Masking en vivo y torre de control.",
+      "notas": "PORTADA MÓDULO 05 (21 láminas): explica qué es n8n, qué es un Webhook, cómo se ve Data Masking con datos reales y por qué existe SAP AI Agent Hub."
+    },
+    {
+      "tipo": "agenda",
+      "titular": "Tres bloques enseñan [[n8n con Webhook real]], la [[torre de control]] y [[Data Masking]]",
+      "notas": "AGENDA: primero vemos n8n paso a paso con la Factura 90412; luego cómo gobernar muchos agentes en SAP AI Agent Hub; al final probamos permisos y Data Masking en vivo."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 1,
+      "notas": "CAPÍTULO 1: qué es n8n, cuándo se integró con SAP y qué viaja exactamente dentro de un Webhook."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 1,
+      "subtema": "Alianza mayo 2026",
+      "titular": "El [[12 de mayo de 2026]] SAP integró [[n8n]] dentro de Joule Studio",
+      "progreso": {
+        "actual": 1,
+        "total": 8
+      },
+      "visual": {
+        "imagen": "assets/photos/collected/sap-teched-build-process-automation-ui.png"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Por qué se unieron",
+          "detalle": "Hacía falta un tablero visual fijo para avisos.",
+          "icono": "workflow-tasks"
+        },
+        {
+          "titulo": "2. Piezas tipo Lego",
+          "detalle": "Conecta SAP, Teams y correo sin otro servidor.",
+          "icono": "puzzle"
+        },
+        {
+          "titulo": "3. Nodo Task Center",
+          "detalle": "Crea botones oficiales de firma bajo seguridad SAP.",
+          "icono": "approvals"
+        }
+      ],
+      "hallazgo": "n8n corre gestionado dentro de SAP usando tus mismos permisos y créditos.",
+      "notas": "Imagen oficial: SAP TechEd 2025 XP262 (SAP-samples), licencia Apache-2.0, fuente assets/photos/collected/sap-teched-build-process-automation-ui.png. Historia verificada: el 12 de mayo de 2026 (SAP Sapphire 2026), SAP anunció su alianza estratégica con n8n para integrarlo en Joule Studio."
+    },
+    {
+      "tipo": "maqueta",
+      "capitulo": 1,
+      "subtema": "Así se ve n8n",
+      "titular": "Un tablero [[n8n]] une cuatro bloques tipo Lego sin programar código largo",
+      "progreso": {
+        "actual": 2,
+        "total": 8
+      },
+      "ventana": "Joule Studio  |  n8n Workflow: Alerta Cobro Extra",
+      "menu": [
+        "1. Timbre Webhook",
+        "2. Regla de monto",
+        "3. Aviso Teams",
+        "4. Task Center"
+      ],
+      "paneles": [
+        {
+          "titulo": "1. Timbre Webhook",
+          "icono": "bell",
+          "detalle": "Despierta el flujo al recibir una alerta."
+        },
+        {
+          "titulo": "2. Regla fija",
+          "icono": "decision",
+          "detalle": "Revisa si el cobro supera USD 1,000."
+        },
+        {
+          "titulo": "3. Mensaje Teams",
+          "icono": "discussion",
+          "detalle": "Avisa al gerente en su chat diario."
+        },
+        {
+          "titulo": "4. Nodo Task Center",
+          "icono": "approvals",
+          "detalle": "Crea botón oficial de aprobar o rechazar."
+        }
+      ],
+      "notas": "PARA PRINCIPIANTES: n8n se usa arrastrando cajas en pantalla y uniéndolas con flechas. Cada caja (nodo) recibe datos de la anterior y hace una tarea exacta."
+    },
+    {
+      "tipo": "codigo_paso",
+      "capitulo": 1,
+      "subtema": "Qué es un Webhook",
+      "titular": "Un [[Webhook]] es un timbre digital que entrega esta ficha a n8n",
+      "progreso": {
+        "actual": 3,
+        "total": 8
+      },
+      "archivo": "sobre-webhook-factura-90412.json",
+      "lineas": [
+        "{",
+        "  \"evento\": \"COBRO_EXTRA_DETECTADO\",",
+        "  \"factura\": \"90412\",",
+        "  \"diferencia_usd\": 1800,",
+        "  \"usuaria\": \"Maria_Finanzas\",",
+        "  \"accion_pedida\": \"CREAR_TAREA_JEFE\"",
+        "}"
+      ],
+      "focos": [
+        {
+          "desde": 2,
+          "hasta": 2,
+          "titulo": "El timbre suena",
+          "detalle": "El Post-Hook avisa a n8n que hubo un cobro extra."
+        },
+        {
+          "desde": 3,
+          "hasta": 4,
+          "titulo": "Datos exactos",
+          "detalle": "Viajan el número 90412 y los USD 1,800."
+        },
+        {
+          "desde": 5,
+          "hasta": 6,
+          "titulo": "Destino claro",
+          "detalle": "n8n sabe a qué jefe enviar la tarea."
+        }
+      ],
+      "notas": "EXPLICACIÓN CERO JERGA: un Webhook suena raro, pero es solo un timbre automático entre dos programas. Cuando el Post-Hook del agente detecta un problema, toca el timbre de n8n y le pasa esta ficha JSON."
+    },
+    {
+      "tipo": "hoja_de_ruta",
+      "capitulo": 1,
+      "subtema": "Recorrido completo",
+      "titular": "Así recorre la [[Factura 90412]] los cuatro nodos del tablero n8n",
+      "fases": [
+        {
+          "fase": "1. Recibe sobre",
+          "horizonte": "Webhook",
+          "entregable": "Entra **90412** con **USD 1,800 extra**.",
+          "color": "azul"
+        },
+        {
+          "fase": "2. Evalúa regla",
+          "horizonte": "Nodo IF",
+          "entregable": "Confirma que supera el tope de **USD 1,000**.",
+          "color": "teal"
+        },
+        {
+          "fase": "3. Avisa Teams",
+          "horizonte": "Chat jefe",
+          "entregable": "Envía mensaje urgente al **gerente**.",
+          "color": "indigo"
+        },
+        {
+          "fase": "4. Crea firma",
+          "horizonte": "Task Center",
+          "entregable": "Genera tarea auditable en **SAP Task Center**.",
+          "color": "verde"
+        }
+      ],
+      "notas": "EQUIPO PERFECTO: el agente IA leyó el correo confuso; n8n ejecutó estos cuatro pasos con 100 % de exactitud."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 2,
+      "notas": "CAPÍTULO 2: qué pasa cuando una empresa tiene 50 agentes funcionando y necesita orden y responsables."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 2,
+      "subtema": "Torre de control",
+      "titular": "[[SAP AI Agent Hub]] es la torre de control para evitar agentes sueltos",
+      "progreso": {
+        "actual": 4,
+        "total": 8
+      },
+      "idea_clave": {
+        "etiqueta": "Analogía del aeropuerto",
+        "texto": "Ningún avión despega sin registro, piloto responsable ni revisión según el riesgo."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "El radar",
+          "titulo": "Catálogo único",
+          "detalle": "Lista en un lugar todos los agentes activos de la empresa.",
+          "color_hex": "#0070F2",
+          "icono": "widgets"
+        },
+        {
+          "etiqueta": "El piloto",
+          "titulo": "Dueño responsable",
+          "detalle": "Cada agente tiene un responsable claro ante fallos.",
+          "color_hex": "#07838F",
+          "icono": "manager"
+        },
+        {
+          "etiqueta": "Permiso de vuelo",
+          "titulo": "Aprobación riesgo",
+          "detalle": "Agente de lectura sale rápido. Finanzas pasa auditoría.",
+          "color_hex": "#E76500",
+          "icono": "approvals"
+        }
+      ],
+      "notas": "TEMA FIJO DEL BLOQUE 3 ORAL: explica SAP AI Agent Hub, Responsible Owner y Risk-Based Production Approval con la analogía de la torre de control."
+    },
+    {
+      "tipo": "pilares",
+      "variante": "bandas_horizontales",
+      "capitulo": 2,
+      "subtema": "Tres niveles de riesgo",
+      "titular": "La [[aprobación por riesgo]] pide más candados cuando hay dinero en juego",
+      "progreso": {
+        "actual": 5,
+        "total": 8
+      },
+      "columnas": [
+        {
+          "estado": "hoy",
+          "titulo": "Riesgo bajo (Solo lee)",
+          "horizonte": "Salida rápida",
+          "detalle": "Consultas de manuales o estado de pedidos en **solo lectura**."
+        },
+        {
+          "estado": "escalamiento",
+          "titulo": "Riesgo medio (Borradores)",
+          "horizonte": "Revisión negocio",
+          "detalle": "Crea alertas **n8n** con **Data Masking** y revisión de logs."
+        },
+        {
+          "estado": "evolucion",
+          "titulo": "Riesgo alto (Dinero)",
+          "horizonte": "Auditoría estricta",
+          "detalle": "Facturas o datos privados exigen **firma humana** y control."
+        }
+      ],
+      "notas": "EJEMPLO REAL: el agente de Factura 90412 toca información financiera y proveedores, así que cae en riesgo medio-alto y exige supervisión humana y trazabilidad."
+    },
+    {
+      "tipo": "pausa",
+      "capitulo": 2,
+      "subtema": "Pausa activa",
+      "titular": "Descansa [[2 minutos]] antes de ver permisos y Data Masking en vivo",
+      "minutos": 2,
+      "acciones": [
+        {
+          "texto": "Toma agua y suelta las manos 20 segundos.",
+          "icono": "refresh"
+        },
+        {
+          "texto": "Di en voz alta por qué SAP AI Agent Hub es una torre de control.",
+          "icono": "manager"
+        }
+      ],
+      "al_volver": "Veremos cómo se bloquean permisos y cómo Data Masking tacha datos privados.",
+      "notas": "PAUSA TDAH: recarga atención antes de seguridad y privacidad."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 3,
+      "notas": "CAPÍTULO 3: ejemplos reales de permisos de usuario y anonimización automática de datos privados."
+    },
+    {
+      "tipo": "matriz_permisos",
+      "capitulo": 3,
+      "subtema": "Permisos al clic",
+      "titular": "Destapa cada celda para ver los [[límites reales]] según quién pregunta",
+      "progreso": {
+        "actual": 6,
+        "total": 8
+      },
+      "identidades": [
+        "Agente María",
+        "Practicante",
+        "Jefe"
+      ],
+      "destinos": [
+        "Ver factura",
+        "Pagar"
+      ],
+      "celdas": [
+        {
+          "identidad": "Agente María",
+          "destino": "Ver factura",
+          "valor": "si",
+          "motivo": "Solo lectura."
+        },
+        {
+          "identidad": "Agente María",
+          "destino": "Pagar",
+          "valor": "no",
+          "motivo": "Pide jefe."
+        },
+        {
+          "identidad": "Practicante",
+          "destino": "Ver factura",
+          "valor": "no",
+          "motivo": "Sin rol."
+        },
+        {
+          "identidad": "Practicante",
+          "destino": "Pagar",
+          "valor": "no",
+          "motivo": "Bloqueado."
+        },
+        {
+          "identidad": "Jefe",
+          "destino": "Ver factura",
+          "valor": "si",
+          "motivo": "Rol total."
+        },
+        {
+          "identidad": "Jefe",
+          "destino": "Pagar",
+          "valor": "si",
+          "motivo": "Task Center."
+        }
+      ],
+      "notas": "MATRIZ INTERACTIVA NATIVA AL CLIC: demuestra Principal Propagation (el agente hereda los permisos exactos del usuario) y límites de solo lectura."
+    },
+    {
+      "tipo": "codigo_paso",
+      "capitulo": 3,
+      "subtema": "Data Masking en vivo",
+      "titular": "Mira cómo [[Data Masking]] tacha datos privados antes de llegar a la IA",
+      "progreso": {
+        "actual": 7,
+        "total": 8
+      },
+      "archivo": "ejemplo-data-masking.txt",
+      "lineas": [
+        "# 1. Texto original que sube Maria:",
+        "Proveedor: Juan Perez | Cuenta: 4500-9912 | Cobro: USD 12500",
+        "# 2. Texto anonimizado que ve el modelo IA:",
+        "Proveedor: [NOMBRE_1] | Cuenta: [CUENTA_1] | Cobro: USD 12500",
+        "# 3. Respuesta restaurada solo para Maria:",
+        "Juan Perez cobra USD 1,800 extra. Escalar al supervisor."
+      ],
+      "focos": [
+        {
+          "desde": 2,
+          "hasta": 2,
+          "titulo": "Datos sensibles",
+          "detalle": "Incluye nombre real y número de cuenta bancaria."
+        },
+        {
+          "desde": 4,
+          "hasta": 4,
+          "titulo": "Marcador negro",
+          "detalle": "La IA razona la cifra sin ver jamás el nombre ni la cuenta."
+        },
+        {
+          "desde": 6,
+          "hasta": 6,
+          "titulo": "Vuelve limpio",
+          "detalle": "SAP devuelve el nombre real solo a María autorizada."
+        }
+      ],
+      "notas": "EJEMPLO REAL INOLVIDABLE: después de ver estas 6 líneas nadie olvida qué es Data Masking ni cómo protege los datos personales."
+    },
+    {
+      "tipo": "mito_realidad",
+      "capitulo": 3,
+      "subtema": "Verdad sobre privacidad",
+      "titular": "Tres mitos frecuentes sobre [[privacidad]] en la IA empresarial",
+      "frases": [
+        {
+          "frase": "Mis facturas en SAP entrenan modelos públicos de internet.",
+          "veredicto": "mito",
+          "motivo": "SAP corre modelos en entorno privado sin entrenar públicos."
+        },
+        {
+          "frase": "Data Masking tacha nombres y cuentas antes de la IA.",
+          "veredicto": "realidad",
+          "motivo": "Igual que tapar tu documento antes de sacar fotocopia."
+        },
+        {
+          "frase": "Con escribir no hagas trampa en el prompt basta.",
+          "veredicto": "mito",
+          "motivo": "Hacen falta filtros, solo lectura y alarmas fuera del chat."
+        }
+      ],
+      "notas": "JUEGO AL CLIC: destapa cada mito y repítelo con tus propias palabras."
+    },
+    {
+      "tipo": "capas",
+      "capitulo": 3,
+      "subtema": "Cuatro escudos",
+      "titular": "Cuatro [[escudos automáticos]] protegen cada consulta en tiempo real",
+      "progreso": {
+        "actual": 8,
+        "total": 8
+      },
+      "etiqueta_contexto": "DEFENSA REAL",
+      "contexto_titulo": "Cuatro candados independientes.",
+      "contexto_detalle": "Si un atacante intenta engañar al chat, los candados lo frenan.",
+      "capas": [
+        {
+          "titulo": "1. Filtro de entrada",
+          "icon_type": "core",
+          "icon_id": "sap-ai-core",
+          "detalle": "Detecta intentos de engaño o lenguaje prohibido."
+        },
+        {
+          "titulo": "2. Tachar datos (Masking)",
+          "icon_type": "core",
+          "icon_id": "sap-credential-store",
+          "detalle": "Oculta nombres, correos y cuentas bancarias."
+        },
+        {
+          "titulo": "3. Credencial real",
+          "icon_type": "core",
+          "icon_id": "identity-authentication",
+          "detalle": "Aplica el permiso exacto de quien pregunta."
+        },
+        {
+          "titulo": "4. Caja negra",
+          "icon_type": "core",
+          "icon_id": "sap-audit-log-service",
+          "detalle": "Guarda registro auditable de todo lo ocurrido."
+        }
+      ],
+      "notas": "DEFENSA EN PROFUNDIDAD: cuatro capas que funcionan juntas en tiempo de ejecución."
+    },
+    {
+      "tipo": "quiz",
+      "capitulo": 3,
+      "subtema": "Chequeo 1",
+      "titular": "Chequeo 1: qué escudo oculta nombres y cuentas antes de la IA",
+      "pregunta": "La Factura 90412 tiene el nombre y la cuenta bancaria del proveedor. ¿Qué mecanismo los oculta antes de enviarlos al modelo?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Pedirle por favor al chat que ignore el nombre."
+        },
+        {
+          "letra": "B",
+          "texto": "Activar Data Masking para reemplazar datos personales por etiquetas seguras.",
+          "correcta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Borrar al proveedor del archivo de SAP."
+        },
+        {
+          "letra": "D",
+          "texto": "Dar acceso libre a todos los practicantes."
+        }
+      ],
+      "explicacion": "[[Data Masking]] reemplaza datos privados por etiquetas antes de llegar al modelo y los restaura al responder.",
+      "notas": "QUIZ 1 MÓDULO 05."
+    },
+    {
+      "tipo": "quiz",
+      "capitulo": 3,
+      "subtema": "Chequeo 2",
+      "titular": "Chequeo 2: para qué sirve SAP AI Agent Hub cuando crecen los agentes",
+      "pregunta": "Una empresa ya tiene 40 agentes entre Finanzas, Compras y Bodega. ¿Qué problema resuelve SAP AI Agent Hub?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Cataloga todos los agentes, asigna un dueño responsable y aplica aprobaciones según riesgo.",
+          "correcta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Elimina los permisos de usuario para que todo sea más rápido."
+        },
+        {
+          "letra": "C",
+          "texto": "Reemplaza a los supervisores humanos en pagos millonarios."
+        },
+        {
+          "letra": "D",
+          "texto": "Sirve únicamente para diseñar iconos de colores."
+        }
+      ],
+      "explicacion": "Igual que una [[torre de control]], [[SAP AI Agent Hub]] evita agentes sueltos sin dueño y exige controles acordes al riesgo.",
+      "notas": "QUIZ 2 MÓDULO 05."
+    },
+    {
+      "tipo": "cierre",
+      "capitulo": 3,
+      "subtema": "Módulo 05 completo",
+      "titular": "Ya dominas [[n8n]], [[Webhooks]], la torre de control y [[Data Masking]]",
+      "conclusion": "Automatiza con [[n8n]] y [[Task Center]], gobierna en AI Agent Hub y blinda privacidad con Data Masking y solo lectura.",
+      "decisiones": [
+        {
+          "decision": "Contar en 30 s qué es un Webhook y n8n",
+          "responsable": "Ensayo oral",
+          "semana": "Día 5"
+        },
+        {
+          "decision": "Repasar el ejemplo real de Data Masking",
+          "responsable": "Privacidad",
+          "semana": "Día 5"
+        },
+        {
+          "decision": "Abrir Módulo 06 simulador del examen",
+          "responsable": "Último deck",
+          "semana": "Día 6"
+        }
+      ],
+      "notas": "CIERRE MÓDULO 05: ya tienes el 100 % del temario dominado con ejemplos reales. Vamos al simulador final en el Módulo 06."
+    }
+  ],
+  "terminos": []
+}

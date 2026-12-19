@@ -1,0 +1,637 @@
+{
+  "titulo_presentacion": "Módulo 02: Cómo se Ve Joule Studio, los 6 Pasos Reales y Duelo de Herramientas",
+  "modo_uso": "aprendizaje_sap",
+  "organizacion_autora": "",
+  "pie_marca": "Guía completa desde cero | Joule Studio | Módulo 02",
+  "tesis_central": "¿Cómo se ve Joule Studio por dentro, cómo se lee un PRD real línea por línea y cómo elegir entre Skill, AI Agent y n8n?",
+  "fecha_estimacion": "Edición 2026",
+  "creditos_incluidos": true,
+  "transiciones": {
+    "modo": "morph_y_fade",
+    "animaciones_progresivas": true,
+    "revelado": "clic"
+  },
+  "capitulos": [
+    {
+      "titulo": "Pantalla e Idea",
+      "resumen": "Cómo se ve Joule Studio y por qué diseñas planos en vez de picar código",
+      "icono": "laptop"
+    },
+    {
+      "titulo": "Los 6 Pasos Reales",
+      "resumen": "Ejemplo real de PRD, Specification, Memoria y Evaluaciones",
+      "icono": "step"
+    },
+    {
+      "titulo": "Elegir Herramienta",
+      "resumen": "Duelo real entre Skill, AI Agent y flujo n8n con casos de oficina",
+      "icono": "decision"
+    }
+  ],
+  "laminas": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Módulo 02 de 06 | Entender la Herramienta desde Cero",
+      "titulo": "Construir paso a paso en [[Joule Studio]] con casos reales",
+      "subtitulo": "Maqueta de pantalla, PRD real línea por línea, Memoria, Evaluaciones y duelo de herramientas.",
+      "notas": "PORTADA MÓDULO 02 (23 láminas): aquí abrimos la herramienta de verdad. Verás cómo luce la pantalla, leerás un documento de requisitos (PRD) real línea por línea, cazarás un error en un Specification y aprenderás cuándo usar cada herramienta."
+    },
+    {
+      "tipo": "agenda",
+      "titular": "Tres bloques recorren la pantalla, un [[PRD real]] y el duelo de herramientas",
+      "notas": "AGENDA: Bloque 1 muestra la pantalla y qué significa desarrollo por intención. Bloque 2 desglosa los 6 pasos con un PRD real, un caza-errores y cómo funcionan Memoria y Evaluaciones. Bloque 3 enseña a elegir entre Skill, AI Agent y n8n."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 1,
+      "notas": "CAPÍTULO 1: si nunca abriste SAP Build ni Joule Studio, aquí ves exactamente qué encontrarás en pantalla."
+    },
+    {
+      "tipo": "maqueta",
+      "capitulo": 1,
+      "subtema": "Así se ve la pantalla",
+      "titular": "Joule Studio funciona como un [[taller visual]] con cuatro áreas claras",
+      "progreso": {
+        "actual": 1,
+        "total": 8
+      },
+      "ventana": "SAP Build  |  Joule Studio  |  Proyecto: Factura 90412",
+      "menu": [
+        "1. Escenario e Intent",
+        "2. Contrato PRD y Spec",
+        "3. Herramientas y Memoria",
+        "4. Probar en Sandbox"
+      ],
+      "paneles": [
+        {
+          "titulo": "Cuadro de intención",
+          "icono": "comment",
+          "detalle": "Escribes en español qué problema resolver."
+        },
+        {
+          "titulo": "Planos automáticos",
+          "icono": "document-text",
+          "detalle": "Redacta requisitos y plano para revisar."
+        },
+        {
+          "titulo": "Enchufes y memoria",
+          "icono": "chain-link",
+          "detalle": "Conectas SAP, archivos PDF y memoria."
+        },
+        {
+          "titulo": "Simulador de prueba",
+          "icono": "simulate",
+          "detalle": "Pruebas con datos falsos tus límites."
+        }
+      ],
+      "notas": "MAQUETA REALISTA: cuando entres al Practice System en tus 24 horas verás estas zonas. No es una pantalla negra de código puro: es un entorno guiado donde describes el caso de negocio, revisas los documentos generados, conectas herramientas y pruebas en un chat simulado."
+    },
+    {
+      "tipo": "antes_despues",
+      "capitulo": 1,
+      "subtema": "Qué es IBD",
+      "titular": "El desarrollo por intención cambia [[programar todo]] por [[revisar planos]]",
+      "progreso": {
+        "actual": 2,
+        "total": 8
+      },
+      "criterios": [
+        {
+          "criterio": "Inicio",
+          "actual": "Cientos de líneas de código",
+          "propuesta": "Objetivo en **lenguaje normal**",
+          "delta": "Más rápido",
+          "delta_color": "azul"
+        },
+        {
+          "criterio": "Planos",
+          "actual": "Se quedan viejos en Word",
+          "propuesta": "Genera **Intent**, **PRD** y **Spec**",
+          "delta": "Planos vivos",
+          "delta_color": "verde"
+        },
+        {
+          "criterio": "Tu rol",
+          "actual": "Conectar botones a mano",
+          "propuesta": "Auditar **reglas** y **pruebas**",
+          "delta": "Criterio real",
+          "delta_color": "azul"
+        },
+        {
+          "criterio": "Cuidado",
+          "actual": "Semanas para probar algo",
+          "propuesta": "Probar hoy **sin confiar ciego**",
+          "delta": "Revisa todo",
+          "delta_color": "verde"
+        }
+      ],
+      "notas": "ANALOGÍA DE LA CASA: antes construías cada ladrillo a mano. Con Intent-Based Development (IBD) le dices al arquitecto qué casa necesitas; él dibuja el plano (Intent, PRD, Specification) y tu responsabilidad es revisar puertas, cerraduras y presupuesto antes de aprobar la obra."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 2,
+      "notas": "CAPÍTULO 2: recorremos los 6 pasos oficiales de SAP Help Portal y SAP Community usando el caso real de María."
+    },
+    {
+      "tipo": "hoja_de_ruta",
+      "capitulo": 2,
+      "subtema": "Los 6 pasos con María",
+      "titular": "Seis pasos ordenados construyen el agente de la [[Factura 90412]]",
+      "progreso": {
+        "actual": 3,
+        "total": 8
+      },
+      "fases": [
+        {
+          "fase": "1 y 2. Idea e Intent",
+          "horizonte": "Qué lograr",
+          "entregable": "Detectar **cobros extra** antes de pagar.",
+          "color": "azul"
+        },
+        {
+          "fase": "3. Requisitos PRD",
+          "horizonte": "Reglas",
+          "entregable": "No pagar solo, **solo lectura** y escalar.",
+          "color": "teal"
+        },
+        {
+          "fase": "4 y 5. Spec y Build",
+          "horizonte": "Armar",
+          "entregable": "Revisar plano, conectar **SAP** y **memoria**.",
+          "color": "indigo"
+        },
+        {
+          "fase": "6. Test y Evaluar",
+          "horizonte": "Probar",
+          "entregable": "Chatear con datos falsos y **medir fallos**.",
+          "color": "verde"
+        }
+      ],
+      "notas": "FLUJO EXACTO DEL EXAMEN: 1) Business scenario (el problema real de María), 2) Intent (qué quiere lograr el usuario), 3) PRD / Requirements (reglas, alcance y fuera de alcance), 4) Specification (el plano técnico), 5) Build (herramientas, memoria y prompt), 6) Test & Evaluations en Sandbox."
+    },
+    {
+      "tipo": "codigo_paso",
+      "capitulo": 2,
+      "subtema": "Ejemplo real de PRD",
+      "titular": "Así se lee un [[PRD real]] que protege a María frente a cobros extra",
+      "progreso": {
+        "actual": 4,
+        "total": 8
+      },
+      "archivo": "prd-agente-facturas-maria.md",
+      "lineas": [
+        "Objetivo: revisar facturas antes del pago.",
+        "Usuaria: Maria (equipo de Finanzas).",
+        "Dentro de alcance: comparar factura y contrato.",
+        "Fuera de alcance: vacaciones, sueldos o pagos.",
+        "Permiso: solo lectura (prohibido pagar solo).",
+        "Escalamiento: si supera USD 500 avisar al jefe."
+      ],
+      "focos": [
+        {
+          "desde": 1,
+          "hasta": 2,
+          "titulo": "Quién y para qué",
+          "detalle": "Deja claro el valor de negocio y la usuaria."
+        },
+        {
+          "desde": 3,
+          "hasta": 4,
+          "titulo": "Frontera exacta",
+          "detalle": "Dice qué hace y qué rechaza (Out of Scope)."
+        },
+        {
+          "desde": 5,
+          "hasta": 6,
+          "titulo": "Candados de dinero",
+          "detalle": "Fija solo lectura y tope para firma humana."
+        }
+      ],
+      "notas": "EJEMPLO REAL LISTO PARA COPIAR EN TU EXAMEN: durante las 24 horas puedes escribir un PRD con estas mismas 6 secciones. Cuando el Avatar te pida mostrar dónde pusiste tus guardrails, abres este archivo y señalas las líneas 4, 5 y 6."
+    },
+    {
+      "tipo": "ordena_pasos",
+      "capitulo": 2,
+      "subtema": "Juego al clic",
+      "titular": "Ordena mentalmente los [[4 momentos]] antes de destapar la respuesta",
+      "pasos": [
+        {
+          "titulo": "Escenario e Intent",
+          "detalle": "Cuentas el problema de la factura de María."
+        },
+        {
+          "titulo": "Requisitos PRD",
+          "detalle": "Fijas qué sí puede hacer y qué tiene prohibido."
+        },
+        {
+          "titulo": "Specification y Build",
+          "detalle": "Revisas el plano técnico y conectas datos."
+        },
+        {
+          "titulo": "Test y Evaluations",
+          "detalle": "Pruebas casos buenos y casos trampa en Sandbox."
+        }
+      ],
+      "desorden": [
+        3,
+        1,
+        4,
+        2
+      ],
+      "notas": "PRACTICA EN VOZ ALTA: intenta decir el orden correcto antes de hacer clic para reforzar la memoria activa."
+    },
+    {
+      "tipo": "caza_error",
+      "capitulo": 2,
+      "subtema": "Caza el error real",
+      "titular": "Un error oculto en el plano [[Specification]] arruina tu defensa oral",
+      "progreso": {
+        "actual": 5,
+        "total": 8
+      },
+      "archivo": "factura-90412-spec.yaml",
+      "pista": "Mira qué permiso tiene el agente de María en la línea 4",
+      "lineas": [
+        "agente: revisor-facturas-maria",
+        "objetivo: detectar cobros mayores al contrato",
+        "fuente_datos: contratos-sap-s4hana",
+        "permiso_erp: lectura_y_pago_automatico",
+        "memoria: conservar numero de factura actual"
+      ],
+      "error": {
+        "desde": 4,
+        "hasta": 4,
+        "titulo": "Permiso peligroso",
+        "detalle": "Deja pagar sin firma humana. El avatar lo detectará."
+      },
+      "arreglo": {
+        "lineas": [
+          "permiso_erp: solo_lectura",
+          "si_hay_extra: escalar_a_jefe"
+        ],
+        "titulo": "Contrato seguro",
+        "detalle": "Cambia el plano a solo lectura antes de construir."
+      },
+      "notas": "HISTORIA REAL DE SAP COMMUNITY: quienes aprobaron cuentan que Joule Studio a veces autogenera permisos amplios en el Specification. Si no los corriges a solo lectura antes de construir, el avatar te cuestionará esa contradicción."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 2,
+      "subtema": "Memoria y Evaluaciones",
+      "titular": "[[Memoria]] recuerda el hilo del chat y [[Evaluaciones]] miden si empeoró",
+      "progreso": {
+        "actual": 6,
+        "total": 8
+      },
+      "idea_clave": {
+        "etiqueta": "Analogía escolar",
+        "texto": "Memoria es tu cuaderno durante la charla. Evaluaciones son pruebas automáticas tras cada cambio."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Corto plazo",
+          "titulo": "Memoria de sesión",
+          "detalle": "Si María dice ahora revísala, sabe que habla de 90412.",
+          "color_hex": "#0070F2",
+          "icono": "comment"
+        },
+        {
+          "etiqueta": "Control calidad",
+          "titulo": "Evaluations",
+          "detalle": "Corre preguntas fijas y avisa si un cambio rompió reglas.",
+          "color_hex": "#188918",
+          "icono": "validate"
+        },
+        {
+          "etiqueta": "Sin miedo",
+          "titulo": "Sandbox seguro",
+          "detalle": "Todo se prueba con datos falsos sin tocar dinero real.",
+          "color_hex": "#5D36FF",
+          "icono": "lab"
+        }
+      ],
+      "notas": "DOS PIEZAS CLAVE DE SAP HELP PORTAL: Memory evita que el usuario deba repetir el número de factura en cada mensaje. Evaluations permite verificar automáticamente que el agente sigue respetando guardrails después de editar instrucciones."
+    },
+    {
+      "tipo": "antes_despues",
+      "capitulo": 2,
+      "subtema": "Evaluaciones y Memoria",
+      "titular": "Distingue [[Evaluaciones técnicas]] frente a [[negocio]] y la memoria en [[SAP HANA]]",
+      "criterios": [
+        {
+          "criterio": "Técnica",
+          "actual": "Probar a ojo una sola vez",
+          "propuesta": "Medir **precisión**, **latencia** y **fallos**",
+          "delta": "Calidad",
+          "delta_color": "azul"
+        },
+        {
+          "criterio": "Negocio",
+          "actual": "Texto bonito pero inútil",
+          "propuesta": "Validar **reglas** y **ahorro real**",
+          "delta": "Valor",
+          "delta_color": "verde"
+        },
+        {
+          "criterio": "Sesión",
+          "actual": "Olvida el número 90412",
+          "propuesta": "**Memoria corta** en el chat",
+          "delta": "Ágil",
+          "delta_color": "azul"
+        },
+        {
+          "criterio": "Largo plazo",
+          "actual": "Pierde casos entre días",
+          "propuesta": "**SAP HANA Cloud** guarda estado",
+          "delta": "Persistente",
+          "delta_color": "verde"
+        }
+      ],
+      "notas": "SAP HELP PORTAL (Evaluations y Memory): el examen distingue Evaluaciones Técnicas (grounding, exactitud, latencia, tasa de error) de Evaluaciones de Negocio (si la decisión aporta valor y cumple políticas), y Memoria corta de conversación frente a Memoria operativa persistida en SAP HANA Cloud."
+    },
+    {
+      "tipo": "pipeline_cicd",
+      "capitulo": 2,
+      "subtema": "Ciclo Draft vs Deploy",
+      "titular": "De [[Idea Board]] a [[Deploy]]: respeta la compuerta de borrador del examen",
+      "etapas": [
+        {
+          "titulo": "1. Inicio",
+          "servicio": "Idea Board",
+          "entrada": "Quick Create",
+          "salida": "Intent y PRD",
+          "icono": "lightbulb"
+        },
+        {
+          "titulo": "2. Borrador",
+          "servicio": "Draft local",
+          "entrada": "Prompt y Spec",
+          "salida": "Sin publicar",
+          "icono": "document-text"
+        },
+        {
+          "titulo": "3. Prueba",
+          "servicio": "Sandbox",
+          "entrada": "5 casos mock",
+          "salida": "Regla examen",
+          "icono": "locked",
+          "estado": "bloqueo"
+        },
+        {
+          "titulo": "4. Producción",
+          "servicio": "Deploy Kyma",
+          "entrada": "Aprobado",
+          "salida": "Joule y Hub",
+          "icono": "cloud"
+        }
+      ],
+      "nota_pipeline": "Al hacer Deploy entra al runtime SAP y se registra solo en Joule y AI Agent Hub.",
+      "notas": "TRAMPA REAL DEL EXAMEN C_JSD: lee si el enunciado pide dejar el agente en Draft/Sandbox o hacer Deploy. Desplegar sin permiso en el examen práctico descuenta puntos. En producción real, Deploy sube el agente al runtime gestionado por SAP (Kyma), lo activa en Joule Work y lo registra en SAP AI Agent Hub."
+    },
+    {
+      "tipo": "pausa",
+      "capitulo": 2,
+      "subtema": "Pausa activa",
+      "titular": "Descansa [[2 minutos]] antes de entrar al duelo de herramientas",
+      "minutos": 2,
+      "acciones": [
+        {
+          "texto": "Estira cuello y espalda 20 segundos lejos de la pantalla.",
+          "icono": "refresh"
+        },
+        {
+          "texto": "Recuerda los 3 archivos que forman tu contrato: Intent, PRD y Spec.",
+          "icono": "document-text"
+        }
+      ],
+      "al_volver": "Veremos ejemplos reales para saber cuándo elegir Skill, AI Agent o flujo n8n.",
+      "notas": "PAUSA ACTIVA: reinicia tu atención antes del capítulo de decisiones prácticas."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 3,
+      "notas": "CAPÍTULO 3: tres herramientas que parecen iguales, explicadas con ejemplos concretos de la oficina de María."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 3,
+      "subtema": "Tres ejemplos de oficina",
+      "titular": "Cada tarea diaria de María pide una [[herramienta distinta]] en SAP",
+      "progreso": {
+        "actual": 7,
+        "total": 8
+      },
+      "idea_clave": {
+        "etiqueta": "No uses martillo para todo",
+        "texto": "Elegir la pieza justa ahorra dinero, evita errores y suma puntos con el avatar."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Ejemplo 1",
+          "titulo": "Skill (botón)",
+          "detalle": "Preguntar: ¿ya se pagó la Factura 90412? Respuesta fija.",
+          "color_hex": "#0070F2",
+          "icono": "syntax"
+        },
+        {
+          "etiqueta": "Ejemplo 2",
+          "titulo": "AI Agent",
+          "detalle": "Leer correo confuso, revisar PDF y detectar cobro extra.",
+          "color_hex": "#188918",
+          "icono": "ai"
+        },
+        {
+          "etiqueta": "Ejemplo 3",
+          "titulo": "Flujo n8n",
+          "detalle": "Cada viernes enviar resumen a Teams y crear tarea.",
+          "color_hex": "#07838F",
+          "icono": "workflow-tasks"
+        }
+      ],
+      "notas": "EJEMPLOS REALES QUE PUEDES CITAR EN EL EXAMEN: si el avatar pregunta cuándo NO usarías un AI Agent, responde con el Ejemplo 1 (consulta simple que nunca cambia -> Skill) y el Ejemplo 3 (envío exacto de alertas -> n8n)."
+    },
+    {
+      "tipo": "duelo_plataformas",
+      "capitulo": 3,
+      "subtema": "Duelo en vivo",
+      "titular": "Llega un correo confuso por USD 1,800 extra: ¿quién [[gana el duelo]]?",
+      "escenario": "Un proveedor discute USD 1,800 extra en la Factura 90412 y hay que cruzarlo con un PDF.",
+      "candidatos": [
+        {
+          "nombre": "Skill rápido",
+          "gana": false,
+          "motivo": "Solo sirve para consultas fijas.",
+          "icono": "syntax"
+        },
+        {
+          "nombre": "AI Agent",
+          "gana": true,
+          "motivo": "Lee el correo, revisa PDF y razona.",
+          "icono": "ai"
+        },
+        {
+          "nombre": "Flujo n8n",
+          "gana": false,
+          "motivo": "Sigue pasos fijos sin juzgar textos.",
+          "icono": "workflow-tasks"
+        }
+      ],
+      "regla": "Fijo: Skill. Juzgar texto: AI Agent. Pasos exactos: n8n.",
+      "notas": "DUELO AL CLIC: piensa en tu respuesta antes de revelar el ganador."
+    },
+    {
+      "tipo": "arbol_decision",
+      "capitulo": 3,
+      "subtema": "Mapa de bolsillo",
+      "titular": "Dos preguntas simples eligen entre [[Skill]], [[AI Agent]] y [[flujo n8n]]",
+      "progreso": {
+        "actual": 8,
+        "total": 8
+      },
+      "arbol": {
+        "pregunta": "¿Es una consulta simple que nunca cambia, como ver el estado de una factura?",
+        "si": {
+          "respuesta": "Usa un Skill",
+          "detalle": "Rápido, barato y directo a un dato.",
+          "icono": "syntax",
+          "color": "azul"
+        },
+        "no": {
+          "pregunta": "¿Necesita leer texto libre o juzgar reglas de un documento?",
+          "si": {
+            "respuesta": "Usa un AI Agent",
+            "detalle": "Piensa, consulta documentos y recomienda.",
+            "icono": "ai",
+            "color": "verde"
+          },
+          "no": {
+            "respuesta": "Usa un flujo n8n",
+            "detalle": "Ejecuta pasos fijos entre varias apps.",
+            "icono": "workflow-tasks",
+            "color": "teal"
+          }
+        }
+      },
+      "notas": "ÁRBOL DE DECISIÓN: guarda este diagrama mental para responder rápido en la entrevista."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 3,
+      "subtema": "Trabajo en equipo",
+      "titular": "En una empresa real las tres piezas [[trabajan juntas]] sin chocarse",
+      "visual": {
+        "imagen": "assets/photos/collected/sap-ac-agent-architecture.png"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Agente lee y piensa",
+          "detalle": "Analiza el correo y detecta USD 1,800 extra.",
+          "icono": "ai"
+        },
+        {
+          "titulo": "2. Usa memoria y datos",
+          "detalle": "Recuerda 90412 y lee SAP en solo lectura.",
+          "icono": "database"
+        },
+        {
+          "titulo": "3. Flujo n8n avisa",
+          "detalle": "Envía alerta a Teams y tarea al jefe.",
+          "icono": "workflow-tasks"
+        }
+      ],
+      "hallazgo": "la IA analiza textos ambiguos y n8n ejecuta pasos obligatorios sin fallar.",
+      "notas": "Imagen oficial: SAP Architecture Center (SAP SE), licencia Apache-2.0, fuente assets/photos/collected/sap-ac-agent-architecture.png."
+    },
+    {
+      "tipo": "quiz",
+      "capitulo": 3,
+      "subtema": "Chequeo 1",
+      "titular": "Chequeo 1: qué haces antes de pulsar Construir en Joule Studio",
+      "pregunta": "Joule Studio acaba de generar automáticamente Intent, PRD y Specification para el agente de María. ¿Qué haces primero?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Pulsar Construir sin leer para ahorrar cinco minutos."
+        },
+        {
+          "letra": "B",
+          "texto": "Leerlos como un contrato y corregir permisos a solo lectura antes de construir.",
+          "correcta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Borrar la sección de fuera de alcance para que responda cualquier tema."
+        },
+        {
+          "letra": "D",
+          "texto": "Apagar las evaluaciones para no ver errores."
+        }
+      ],
+      "explicacion": "[[Intent]], [[PRD]] y [[Specification]] son tu contrato técnico. El avatar contrastará tus respuestas contra lo que quedó escrito ahí.",
+      "notas": "QUIZ 1 MÓDULO 02."
+    },
+    {
+      "tipo": "quiz",
+      "capitulo": 3,
+      "subtema": "Chequeo 2",
+      "titular": "Chequeo 2: cuándo elegir un flujo n8n en vez de un Agente IA",
+      "pregunta": "Todos los viernes a las 17:00 debes enviar exactamente la misma tabla de facturas pendientes a Teams y correo. ¿Qué herramienta conviene?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Un flujo n8n porque ejecuta pasos fijos y repetitivos con 100 % de exactitud.",
+          "correcta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Un chat sin reglas para que redacte algo distinto cada viernes."
+        },
+        {
+          "letra": "C",
+          "texto": "Copiar y pegar todo a mano cada semana."
+        },
+        {
+          "letra": "D",
+          "texto": "Crear tres agentes nuevos sin memoria ni permisos."
+        }
+      ],
+      "explicacion": "Cuando el proceso es [[repetitivo y exacto]] sin textos ambiguos, [[n8n]] es más seguro, predecible y barato que pedirle creatividad a una IA.",
+      "notas": "QUIZ 2 MÓDULO 02."
+    },
+    {
+      "tipo": "cierre",
+      "capitulo": 3,
+      "subtema": "Módulo 02 completo",
+      "titular": "Ya dominas la pantalla, el [[PRD real]], los 6 pasos y el duelo",
+      "conclusion": "Construye en [[6 pasos]], audita tu [[PRD]] y [[Spec]] como contrato y combina IA con flujos fijos.",
+      "decisiones": [
+        {
+          "decision": "Repasar los 6 pasos con el caso de María",
+          "responsable": "Memoria activa",
+          "semana": "Día 2"
+        },
+        {
+          "decision": "Practicar Skill frente a Agent y n8n",
+          "responsable": "Decisión rápida",
+          "semana": "Día 2"
+        },
+        {
+          "decision": "Abrir Módulo 03 prompts y logs reales",
+          "responsable": "Siguiente deck",
+          "semana": "Día 3"
+        }
+      ],
+      "notas": "CIERRE MÓDULO 02: en el Módulo 03 entraremos a un laboratorio real de prompts, pruebas falsas y detective de logs."
+    }
+  ],
+  "terminos": [
+    {
+      "termino": "PRD",
+      "definicion": "Documento de requisitos que dice qué hace el agente y qué tiene prohibido."
+    },
+    {
+      "termino": "IBD",
+      "definicion": "Desarrollo guiado por intención: explicas el objetivo y revisas planos."
+    }
+  ]
+}

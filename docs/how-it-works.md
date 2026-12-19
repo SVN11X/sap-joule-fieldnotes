@@ -1,0 +1,53 @@
+# How it works
+
+<!-- An AI tool may draft this file from the real code, never from a guess. It stays a draft until the owner confirms it. Update it in the same change that alters the main flow. Paths in backticks must exist: the check reads them. -->
+
+Status: draft.
+
+## From start to finish
+
+```mermaid
+flowchart LR
+    A["content/01..06-*.json"] --> B["scripts/render_all.py"]
+    C["templates/ (sap_pptx_template)"] --> B
+    B --> D["build/*.pptx (SAP Horizon 2026)"]
+    D --> E["ux_lint.py (0 errors / 0 warnings)"]
+```
+
+1. Six numbered JSON module specifications live in `content/` (`content/01-exam-route-and-business-ai.json` through `content/06-avatar-defense-simulator.json`), written in Spanish (`content_language: es`) with official SAP English terminology preserved.
+2. Source citations and APA references live in a single bibliography at `bibliography/references.json`.
+3. `scripts/render_all.py` checks visible text punctuation, compiles each module via the sibling `sap_pptx_template` engine (`SAP_PPTX_TEMPLATE_DIR`), and writes compiled `.pptx` files into `build/` (gitignored).
+4. Immediately after compiling each deck, `scripts/render_all.py` runs `ux_lint.py` from `sap_pptx_template` to enforce layout, contrast, density, acronym footnotes, and animation rules.
+
+## Parts
+
+- `content/`: Zero-knowledge written companion fieldbook (`content/00-guia-completa-desde-cero.md`) plus six numbered JSON deck specifications covering the full `C_JSD` exam blueprint (`content/01-exam-route-and-business-ai.json` to `content/06-avatar-defense-simulator.json`).
+- `bibliography/`: Single APA reference catalog (`bibliography/references.json`) of official SAP Learning, SAP Help Portal, SAP Developer Center, and SAP Community guides.
+- `templates/`: Design-system pointer (`templates/README.md`) documenting the sibling `sap_pptx_template` repository (SAP Horizon Executive 2026, masters `M01`–`M12`, `aprendizaje_sap` mode).
+- `scripts/`: Single-command build and UX-lint runner (`scripts/render_all.py`).
+- `figures/`: Placeholder for custom source figures and exports (`figures/README.md`).
+- `docs/`: Repository intent (`docs/goals.md`), shared terminology (`docs/glossary.md`), assumptions (`docs/assumptions.md`), decisions (`docs/decisions/`), and this guide (`docs/how-it-works.md`).
+
+## Where to start reading
+
+Open `README.md` first for the module index, exam deadlines, and build command, then open `content/01-exam-route-and-business-ai.json` or its compiled deck in `build/`.
+
+## Run it and check it
+
+Build and UX-lint all six PowerPoint decks with one command:
+
+```powershell
+python scripts/render_all.py
+```
+
+Verify repository compliance against SVN11X/standards v1:
+
+```powershell
+python <standard>/scripts/standard.py check .
+```
+
+## Not covered
+
+- Automated GitHub Actions compilation of `.pptx` files (the sibling `sap_pptx_template` repository is resolved locally via `SAP_PPTX_TEMPLATE_DIR`).
+- Automated Spanish spellchecking in CI (perform manual or editor spellcheck before publishing).
+- Interactive hands-on SAP BTP / Joule Studio tenant provisioning (completed directly inside the official SAP Learning Practice System).

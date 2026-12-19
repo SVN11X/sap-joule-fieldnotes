@@ -1,0 +1,784 @@
+{
+  "titulo_presentacion": "Módulo 01: SAP, IA Empresarial, Joule Studio y el Examen Gratis Explicados desde Cero",
+  "modo_uso": "aprendizaje_sap",
+  "organizacion_autora": "",
+  "pie_marca": "Guía completa desde cero | Joule Studio | Módulo 01",
+  "tesis_central": "¿Qué es SAP, cómo funciona un agente IA paso a paso con datos reales y qué reglas ocultas definen tu examen gratuito?",
+  "fecha_estimacion": "Edición 2026",
+  "creditos_incluidos": true,
+  "transiciones": {
+    "modo": "morph_y_fade",
+    "animaciones_progresivas": true,
+    "revelado": "clic"
+  },
+  "capitulos": [
+    {
+      "titulo": "SAP e IA desde Cero",
+      "resumen": "ERP, nube, API, agente e historia real de Joule",
+      "icono": "lightbulb"
+    },
+    {
+      "titulo": "Caso Real de María",
+      "resumen": "Pantalla real, datos JSON y cocina frente a comedor",
+      "icono": "receipt"
+    },
+    {
+      "titulo": "Por Qué No Inventa",
+      "resumen": "Knowledge Graph, confianza y empresa autónoma",
+      "icono": "database"
+    },
+    {
+      "titulo": "El Examen Gratis",
+      "resumen": "Regla 24 h, dos correos y 3 bloques de 8",
+      "icono": "education"
+    }
+  ],
+  "laminas": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Módulo 01 de 06 | Guía Completa desde Cero",
+      "titulo": "De [[cero conocimiento]] a entender SAP y [[Joule Studio]]",
+      "subtitulo": "Conceptos básicos sin jerga, historia real (2023 a 2026), datos reales y reglas del examen.",
+      "notas": "CÓMO USAR ESTA PRESENTACIÓN: ábrela en PowerPoint con F5 (modo Presentación) para ver cada paso al clic y los juegos interactivos. Debajo de cada lámina, aquí en el panel de Notas, tienes la explicación ampliada paso a paso para profundizar sin saturar la pantalla."
+    },
+    {
+      "tipo": "agenda",
+      "titular": "Cuatro bloques cortos construyen tu base desde [[qué es SAP]] hasta el [[examen]]",
+      "notas": "MAPA DE ESTE MÓDULO (26 láminas): Bloque 1 explica ERP, nube, API, chat vs agente e historia 2023-2026. Bloque 2 muestra el caso real de María con datos JSON reales. Bloque 3 explica por qué SAP no inventa datos. Bloque 4 detalla las reglas ocultas del examen gratuito."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 1,
+      "notas": "CAPÍTULO 1: partimos asumiendo CERO conocimiento previo. Explicaremos cada término técnico con un objeto de la vida diaria antes de decir su nombre oficial en inglés."
+    },
+    {
+      "tipo": "mito_realidad",
+      "capitulo": 1,
+      "subtema": "Rompamos mitos",
+      "titular": "Tres ideas falsas frenan a quien empieza [[desde cero]] en SAP",
+      "progreso": {
+        "actual": 1,
+        "total": 8
+      },
+      "frases": [
+        {
+          "frase": "Necesito años programando en SAP para aprobar esta certificación.",
+          "veredicto": "mito",
+          "motivo": "Joule Studio se configura con reglas claras en lenguaje natural."
+        },
+        {
+          "frase": "El examen es solo un cuestionario cerrado en inglés.",
+          "veredicto": "mito",
+          "motivo": "Construyes soluciones reales y conversas con un avatar en español."
+        },
+        {
+          "frase": "Puedo estudiar gratis antes de activar el reloj de 24 horas.",
+          "veredicto": "realidad",
+          "motivo": "El reloj solo arranca cuando te inscribes al entorno práctico."
+        }
+      ],
+      "notas": "POR QUÉ EMPEZAMOS ASÍ: muchas personas se bloquean al ver siglas en inglés. En este curso traducimos todo a español claro y te mostramos el nombre oficial entre paréntesis solo para que lo reconozcas el día del examen."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 1,
+      "subtema": "Qué es SAP y un ERP",
+      "titular": "[[SAP S/4HANA]] es el gran cuaderno digital que controla toda una empresa",
+      "progreso": {
+        "actual": 2,
+        "total": 8
+      },
+      "idea_clave": {
+        "etiqueta": "Sin tecnicismos",
+        "texto": "Un ERP une dinero, compras, bodegas y personal en un solo sistema ordenado."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Dinero",
+          "titulo": "Finanzas",
+          "detalle": "Registra facturas, pagos, impuestos y cierre mensual.",
+          "color_hex": "#0070F2",
+          "icono": "receipt"
+        },
+        {
+          "etiqueta": "Bodega",
+          "titulo": "Compras",
+          "detalle": "Controla contratos, stock disponible y entregas.",
+          "color_hex": "#07838F",
+          "icono": "inventory"
+        },
+        {
+          "etiqueta": "Equipos",
+          "titulo": "Personas",
+          "detalle": "Gestiona roles, sueldos y quién aprueba pagos.",
+          "color_hex": "#5D36FF",
+          "icono": "group"
+        }
+      ],
+      "notas": "EXPLICACIÓN PROFUNDA: SAP nació en Alemania en 1972 y fabrica el software ERP (Planificación de Recursos Empresariales) más usado por grandes compañías. En lugar de tener 50 planillas Excel sueltas, todo vive en SAP S/4HANA: si bodega recibe 100 tornillos, finanzas ve automáticamente que puede pagar la factura correspondiente."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 1,
+      "subtema": "Qué es la nube y una API",
+      "titular": "[[SAP BTP]] es el taller en internet y una [[API]] es el mesero seguro",
+      "progreso": {
+        "actual": 3,
+        "total": 8
+      },
+      "idea_clave": {
+        "etiqueta": "Analogía del restaurante",
+        "texto": "Nadie entra a la cocina a mover ollas: el mesero (API) lleva pedidos y trae platos."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Taller nube",
+          "titulo": "SAP BTP",
+          "detalle": "Crea apps e IA en internet sin tocar el ERP.",
+          "color_hex": "#0070F2",
+          "icono": "cloud"
+        },
+        {
+          "etiqueta": "Mesero seguro",
+          "titulo": "API oficial",
+          "detalle": "Pide datos a SAP con permisos y sin caos.",
+          "color_hex": "#07838F",
+          "icono": "chain-link"
+        },
+        {
+          "etiqueta": "Sobre de datos",
+          "titulo": "Formato JSON",
+          "detalle": "Texto ordenado con factura y monto para apps.",
+          "color_hex": "#5D36FF",
+          "icono": "syntax"
+        }
+      ],
+      "notas": "EXPLICACIÓN PROFUNDA: antes, las empresas modificaban el código interno de SAP y luego actualizar el sistema tomaba meses. Hoy usamos SAP BTP (Business Technology Platform), un taller aparte en la nube que conversa con el ERP solo mediante APIs oficiales (como OData o REST), intercambiando mensajes cortos en formato JSON."
+    },
+    {
+      "tipo": "antes_despues",
+      "capitulo": 1,
+      "subtema": "Chat vs Agente IA",
+      "titular": "Un [[Agente IA]] no solo conversa: consulta sistemas y cumple reglas",
+      "progreso": {
+        "actual": 4,
+        "total": 8
+      },
+      "criterios": [
+        {
+          "criterio": "Acción",
+          "actual": "Chat solo escribe texto suelto",
+          "propuesta": "Agente **consulta** y **verifica**",
+          "delta": "Resuelve",
+          "delta_color": "azul"
+        },
+        {
+          "criterio": "Datos",
+          "actual": "Memoria antigua de internet",
+          "propuesta": "Lee **facturas** y **PDF** reales",
+          "delta": "Datos vivos",
+          "delta_color": "verde"
+        },
+        {
+          "criterio": "Límites",
+          "actual": "Responde cualquier tema",
+          "propuesta": "Tiene **reglas** y **solo lectura**",
+          "delta": "Seguro",
+          "delta_color": "azul"
+        },
+        {
+          "criterio": "Control",
+          "actual": "Sin rastro ni responsable",
+          "propuesta": "Deja **logs** y pide **firma**",
+          "delta": "Auditable",
+          "delta_color": "verde"
+        }
+      ],
+      "notas": "DIFERENCIA FUNDAMENTAL: un modelo de lenguaje (LLM, como ChatGPT) solo predice palabras. Un Agente IA en Joule Studio tiene un objetivo, lee datos reales de tu empresa mediante herramientas autorizadas, respeta políticas escritas y escala a un humano cuando algo supera un límite."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 1,
+      "subtema": "Cuándo nació Joule (2023)",
+      "titular": "En [[septiembre de 2023]] SAP lanzó Joule para evitar cien pantallas",
+      "visual": {
+        "imagen": "assets/photos/collected/sap-ac-reimagined-layers.png"
+      },
+      "pasos": [
+        {
+          "titulo": "1. El problema antes",
+          "detalle": "Abrir diez menús para revisar una factura.",
+          "icono": "history"
+        },
+        {
+          "titulo": "2. Nace Joule (2023)",
+          "detalle": "Asistente creado por la empresa alemana SAP.",
+          "icono": "ai"
+        },
+        {
+          "titulo": "3. Uso real hoy",
+          "detalle": "Pides facturas, compras o vacaciones en español.",
+          "icono": "comment"
+        }
+      ],
+      "hallazgo": "SAP SE es el nombre legal europeo de la empresa SAP (como S.A.).",
+      "notas": "Imagen oficial: SAP Architecture Center (SAP SE), licencia Apache-2.0, fuente assets/photos/collected/sap-ac-reimagined-layers.png. Historia verificada: SAP (fundada en Alemania en 1972, nombre legal SAP SE) lanzó Joule en septiembre de 2023."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 1,
+      "subtema": "Cuándo nació Joule Studio",
+      "titular": "De [[2025]] a [[2026]] nació Joule Studio para crear agentes propios",
+      "visual": {
+        "imagen": "assets/photos/collected/sap-ac-autonomous-enterprise.png"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Año 2025",
+          "detalle": "Primera versión para crear habilidades simples.",
+          "icono": "step"
+        },
+        {
+          "titulo": "2. Mayo 2026",
+          "detalle": "Alianza con n8n para automatizar entre apps.",
+          "icono": "workflow-tasks"
+        },
+        {
+          "titulo": "3. Octubre 2026",
+          "detalle": "Despliegue general de Joule Studio y Joule Work.",
+          "icono": "activate"
+        }
+      ],
+      "hallazgo": "ahora cada empresa diseña agentes propios con sus reglas y límites.",
+      "notas": "Imagen oficial: SAP Architecture Center (SAP SE), licencia Apache-2.0, fuente assets/photos/collected/sap-ac-autonomous-enterprise.png. Cronología verificada: 2025 primera generación, 12 mayo 2026 alianza SAP + n8n en Sapphire, octubre 2026 despliegue general en TechEd."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 2,
+      "notas": "CAPÍTULO 2: dejemos las definiciones y sigamos la historia real de María con una factura concreta de USD 12,500."
+    },
+    {
+      "tipo": "maqueta",
+      "capitulo": 2,
+      "subtema": "Un día real de María",
+      "titular": "Así se ve el escritorio [[Joule Work]] cuando María revisa la Factura 90412",
+      "progreso": {
+        "actual": 5,
+        "total": 8
+      },
+      "ventana": "SAP Joule Work  |  Usuaria: María (Finanzas)",
+      "menu": [
+        "Chat con Agente",
+        "Factura 90412",
+        "Contrato vigente",
+        "Alertas al jefe"
+      ],
+      "paneles": [
+        {
+          "titulo": "1. Pregunta",
+          "icono": "comment",
+          "detalle": "María pide revisar la Factura 90412."
+        },
+        {
+          "titulo": "2. Cruce real",
+          "icono": "receipt",
+          "detalle": "Compara USD 12,500 frente a USD 10,700."
+        },
+        {
+          "titulo": "3. Cláusula PDF",
+          "icono": "document-text",
+          "detalle": "Cita regla 4.2: tope de USD 500."
+        },
+        {
+          "titulo": "4. Escalamiento",
+          "icono": "approvals",
+          "detalle": "Bloquea pago y avisa al supervisor."
+        }
+      ],
+      "notas": "HISTORIA RECURRENTE DE LOS 6 MÓDULOS: María trabaja en Ferretería Industrial del Sur. Llega la Factura 90412 de un proveedor por USD 12,500, pero el contrato firmado era USD 10,700. Hay USD 1,800 extra. A lo largo de los 6 módulos veremos cómo construir, probar, conectar y proteger este caso real."
+    },
+    {
+      "tipo": "hoja_de_ruta",
+      "capitulo": 2,
+      "subtema": "Qué pasa detrás del chat",
+      "titular": "Cuatro pasos muestran qué ocurre detrás al revisar la [[Factura 90412]]",
+      "fases": [
+        {
+          "fase": "1. Pedido",
+          "horizonte": "Joule Work",
+          "entregable": "María pregunta por la **Factura 90412**.",
+          "color": "azul"
+        },
+        {
+          "fase": "2. Consulta",
+          "horizonte": "API lectura",
+          "entregable": "El agente lee el contrato en **SAP S/4HANA**.",
+          "color": "teal"
+        },
+        {
+          "fase": "3. Hallazgo",
+          "horizonte": "Datos JSON",
+          "entregable": "Detecta **USD 1,800 extra** sobre lo pactado.",
+          "color": "indigo"
+        },
+        {
+          "fase": "4. Alerta",
+          "horizonte": "Supervisor",
+          "entregable": "Bloquea pago y pide **firma humana**.",
+          "color": "verde"
+        }
+      ],
+      "notas": "OBSERVA EL FLUJO: María nunca tuvo que abrir tres pantallas antiguas ni copiar números a mano. Sin embargo, el agente tampoco tomó el riesgo de pagar solo: respetó el límite de solo lectura y escaló la decisión al supervisor."
+    },
+    {
+      "tipo": "codigo_paso",
+      "capitulo": 2,
+      "subtema": "Qué recibe el agente",
+      "titular": "Así se ven los [[datos reales JSON]] que SAP entrega al agente de María",
+      "archivo": "respuesta-sap-factura-90412.json",
+      "lineas": [
+        "{",
+        "  \"factura\": \"90412\",",
+        "  \"proveedor\": \"Aceros del Pacifico\",",
+        "  \"monto_cobrado_usd\": 12500,",
+        "  \"monto_contrato_usd\": 10700,",
+        "  \"diferencia_usd\": 1800,",
+        "  \"estado\": \"PENDIENTE_REVISION\"",
+        "}"
+      ],
+      "focos": [
+        {
+          "desde": 2,
+          "hasta": 3,
+          "titulo": "Quién cobra",
+          "detalle": "Identifica número exacto de factura y proveedor real."
+        },
+        {
+          "desde": 4,
+          "hasta": 6,
+          "titulo": "El hallazgo",
+          "detalle": "Muestra USD 1,800 por encima del contrato firmado."
+        },
+        {
+          "desde": 7,
+          "hasta": 7,
+          "titulo": "Estado seguro",
+          "detalle": "Queda pendiente hasta que un humano decida."
+        }
+      ],
+      "notas": "PARA QUIEN NUNCA VIO JSON: un JSON es simplemente una ficha de datos con parejas de etiqueta y valor entre llaves. Cuando decimos que una API o un servidor MCP devuelve datos reales de SAP, el agente recibe exactamente una ficha ordenada como esta en lugar de adivinar."
+    },
+    {
+      "tipo": "prediccion",
+      "capitulo": 2,
+      "subtema": "Adivina antes del clic",
+      "titular": "Piensa en un restaurante: ¿dónde está la [[cocina]] y dónde el [[comedor]]?",
+      "consigna": "Responde en voz alta antes de hacer clic",
+      "opciones": [
+        {
+          "texto": "Joule Work es la cocina donde se programan agentes."
+        },
+        {
+          "texto": "Joule Studio es la cocina y Joule Work el comedor de María.",
+          "correcta": true
+        },
+        {
+          "texto": "María usa Joule Studio cada día para programar reglas."
+        }
+      ],
+      "explicacion": "[[Joule Studio]] es el taller donde diseñas agentes. [[Joule Work]] es donde María los usa a diario.",
+      "notas": "PREGUNTA FIJA DEL BLOQUE 3 ORAL: el avatar pregunta casi siempre cuál es la diferencia entre Joule Studio y Joule Work. Con la analogía de cocina y comedor nunca la olvidarás."
+    },
+    {
+      "tipo": "pausa",
+      "capitulo": 2,
+      "subtema": "Pausa activa",
+      "titular": "Descansa [[2 minutos]] para fijar lo aprendido antes de seguir",
+      "minutos": 2,
+      "acciones": [
+        {
+          "texto": "Ponte de pie, estira los brazos y toma un poco de agua.",
+          "icono": "refresh"
+        },
+        {
+          "texto": "Di en voz alta qué problema encontró el agente en la Factura 90412.",
+          "icono": "discussion"
+        }
+      ],
+      "al_volver": "Veremos por qué la IA de SAP no inventa datos y luego las reglas ocultas del examen gratis.",
+      "notas": "CIENCIA DEL FOCO: para cerebros con TDAH, una pausa física corta cada 10 a 12 láminas multiplica la retención y evita leer en piloto automático."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 3,
+      "notas": "CAPÍTULO 3: cómo logra SAP Business AI que los agentes sean confiables en empresas reales donde un error cuesta dinero."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 3,
+      "subtema": "El mapa de conexiones",
+      "titular": "[[SAP Knowledge Graph]] une datos reales para evitar respuestas inventadas",
+      "progreso": {
+        "actual": 6,
+        "total": 8
+      },
+      "visual": {
+        "imagen": "assets/photos/collected/sap-ac-data-flywheel.png"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Sin mapa",
+          "detalle": "Un chat común adivina tablas y alucina cifras.",
+          "icono": "decline"
+        },
+        {
+          "titulo": "2. Con Knowledge Graph",
+          "detalle": "Une Factura 90412, proveedor y contrato real.",
+          "icono": "combine"
+        },
+        {
+          "titulo": "3. Con políticas PDF",
+          "detalle": "Cita la regla escrita exacta de la empresa.",
+          "icono": "document-text"
+        }
+      ],
+      "hallazgo": "los datos reales conectados alimentan a la IA y regresan decisiones seguras.",
+      "notas": "Imagen oficial: SAP Architecture Center (SAP SE), licencia Apache-2.0, fuente assets/photos/collected/sap-ac-data-flywheel.png. El SAP Knowledge Graph traduce tablas internas crípticas a relaciones reales de negocio."
+    },
+    {
+      "tipo": "flujo_eventos",
+      "capitulo": 3,
+      "subtema": "Los tres pilares en vivo",
+      "titular": "El [[agente central]] une los tres pilares de SAP Business AI al clic",
+      "disposicion": "estrella",
+      "nodos": [
+        {
+          "id": "agente",
+          "titulo": "Agente SAP",
+          "detalle": "Núcleo Business AI",
+          "icono": "ai"
+        },
+        {
+          "id": "relevante",
+          "titulo": "1. Relevante",
+          "detalle": "María en Joule Work",
+          "icono": "employee"
+        },
+        {
+          "id": "confiable",
+          "titulo": "2. Confiable",
+          "detalle": "Contrato y PDF 4.2",
+          "icono": "database"
+        },
+        {
+          "id": "responsable",
+          "titulo": "3. Responsable",
+          "detalle": "Masking y lectura",
+          "icono": "shield"
+        },
+        {
+          "id": "supervisor",
+          "titulo": "4. Supervisor",
+          "detalle": "Firma humana",
+          "icono": "approvals"
+        }
+      ],
+      "eventos": [
+        {
+          "desde": "relevante",
+          "hasta": "agente",
+          "evento": "Relevante",
+          "detalle": "Entiende Factura 90412 real."
+        },
+        {
+          "desde": "agente",
+          "hasta": "confiable",
+          "evento": "Confiable",
+          "detalle": "Cruza USD 10,700 y PDF 4.2."
+        },
+        {
+          "desde": "agente",
+          "hasta": "responsable",
+          "evento": "Responsable",
+          "detalle": "Tacha datos y frena pago."
+        },
+        {
+          "desde": "agente",
+          "hasta": "supervisor",
+          "evento": "Firma",
+          "detalle": "Escala USD 1,800 con prueba."
+        }
+      ],
+      "notas": "DISEÑO UX NATIVO EN POWERPOINT (ESTRELLA CENTRO-SATÉLITES): en vez de 3 bloques genéricos o una imagen densa ilegible, cada clic anima una flecha real, hace pulsar el nodo y escribe el pilar en el registro lateral. Repite estos tres pilares (Relevant, Reliable, Responsible) frente al Avatar IA."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 3,
+      "subtema": "La orquesta completa",
+      "titular": "[[SAP Autonomous Enterprise]] coordina muchos agentes bajo una torre central",
+      "idea_clave": {
+        "etiqueta": "Analogía de la orquesta",
+        "texto": "Cada agente toca un instrumento y SAP AI Agent Hub es el director que evita el caos."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Músicos",
+          "titulo": "Red de agentes",
+          "detalle": "Finanzas, Compras y Bodega trabajan juntos.",
+          "color_hex": "#0070F2",
+          "icono": "collaborate"
+        },
+        {
+          "etiqueta": "Director",
+          "titulo": "AI Agent Hub",
+          "detalle": "Controla catálogo, dueños y riesgo.",
+          "color_hex": "#5D36FF",
+          "icono": "widgets"
+        },
+        {
+          "etiqueta": "Partituras",
+          "titulo": "Estándares",
+          "detalle": "Conecta herramientas y agentes abiertos.",
+          "color_hex": "#07838F",
+          "icono": "chain-link"
+        }
+      ],
+      "notas": "BLOQUE 3 DEL EXAMEN: el concepto SAP Autonomous Enterprise aparece explícitamente en las 8 preguntas conceptuales finales. Explícalo como una empresa donde aplicaciones, datos semánticos y redes de agentes gobernados resuelven procesos de punta a punta con supervisión humana."
+    },
+    {
+      "tipo": "capas",
+      "capitulo": 3,
+      "subtema": "Motor debajo de Joule",
+      "titular": "Cuatro capas reales sostienen a [[Joule Studio]] sin administrar servidores",
+      "etiqueta_contexto": "BLOQUE 3",
+      "contexto_titulo": "El motor invisible de SAP.",
+      "contexto_detalle": "Conecta modelos **IA** con datos privados sin exponer claves.",
+      "capas": [
+        {
+          "titulo": "1. Joule Studio",
+          "icon_type": "category",
+          "icon_id": "sap-digital-assistant",
+          "detalle": "Taller visual donde creas **agentes** y **flujos**."
+        },
+        {
+          "titulo": "2. Generative AI Hub",
+          "icon_type": "core",
+          "icon_id": "sap-ai-core",
+          "detalle": "Orquesta modelos **LLM**, filtros y **Data Masking**."
+        },
+        {
+          "titulo": "3. SAP AI Launchpad",
+          "icon_type": "category",
+          "icon_id": "authorization-management",
+          "detalle": "Consola central para supervisar **despliegues** y **costos**."
+        },
+        {
+          "titulo": "4. SAP HANA Cloud",
+          "icon_type": "category",
+          "icon_id": "document-grounding",
+          "detalle": "Guarda **vectores**, **Knowledge Graph** y memoria."
+        }
+      ],
+      "notas": "PREGUNTA CONCEPTUAL BLOQUE 3: si el avatar pregunta qué corre debajo de Joule Studio, explica que Joule Studio se apoya en SAP AI Core, Generative AI Hub (acceso seguro a modelos y orquestación), SAP AI Launchpad (gestión) y SAP HANA Cloud (vectores, Knowledge Graph y memoria)."
+    },
+    {
+      "tipo": "quiz",
+      "capitulo": 3,
+      "subtema": "Chequeo rápido 1",
+      "titular": "Chequeo rápido: por qué un agente SAP no alucina cifras de contratos",
+      "pregunta": "María pregunta si la Factura 90412 coincide con el contrato. ¿Qué evita que el agente invente un monto falso?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Que el agente adivina el precio promedio buscándolo en internet."
+        },
+        {
+          "letra": "B",
+          "texto": "Que consulta el contrato real vía API autorizada y entiende el contexto con SAP Knowledge Graph.",
+          "correcta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Que María escribe los montos de memoria dentro del chat cada vez."
+        },
+        {
+          "letra": "D",
+          "texto": "Que los chats de inteligencia artificial nunca se equivocan."
+        }
+      ],
+      "explicacion": "Los modelos de lenguaje inventan si no tienen fuente. En SAP el agente lee datos reales por [[API segura]] y relaciones del [[SAP Knowledge Graph]].",
+      "notas": "QUIZ 1 MÓDULO 01: refuerza la idea central del capítulo 3 antes de pasar al examen gratuito."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 4,
+      "notas": "CAPÍTULO 4: todas las reglas reales y trucos de logística del examen gratuito para que no pierdas tu oportunidad."
+    },
+    {
+      "tipo": "kpi_heroe",
+      "capitulo": 4,
+      "subtema": "Reglas del examen gratis",
+      "titular": "Dos fechas y un detalle de [[dos correos]] protegen tu intento gratuito",
+      "progreso": {
+        "actual": 7,
+        "total": 8
+      },
+      "pregunta": "¿Cuándo empieza realmente el reloj de **24 horas** y qué debes revisar **antes** de inscribirte?",
+      "kpis": [
+        {
+          "valor": "31 Dic",
+          "etiqueta": "Pedir cupón 2026",
+          "evidencia": "Exige **2 correos** distintos en SAP Universal ID",
+          "color": "azul"
+        },
+        {
+          "valor": "24 horas",
+          "etiqueta": "Práctica y examen",
+          "evidencia": "Corre solo al abrir el **Practice System**",
+          "color": "teal"
+        },
+        {
+          "valor": "60 %",
+          "etiqueta": "Nota para aprobar",
+          "evidencia": "Rinde antes del **31 ene 2027** en **español**",
+          "color": "verde"
+        }
+      ],
+      "notas": "REGLAS CRÍTICAS VERIFICADAS: 1) Reclama tu cupón en learning.sap.com/joule-studio-certification antes del 31 de diciembre de 2026 y rinde el examen antes del 31 de enero de 2027. 2) Tu SAP Universal ID debe tener DOS correos electrónicos distintos asociados para evitar errores de registro. 3) El reloj de 24 horas NO arranca al pedir el cupón, sino al inscribirte en el Practice System. 4) En esas 24 horas completas la práctica Y el examen de 2 horas."
+    },
+    {
+      "tipo": "antes_despues",
+      "capitulo": 4,
+      "subtema": "Cómo es el examen real",
+      "titular": "El examen cambia test de memoria por [[práctica]] y [[3 bloques de 8 preguntas]]",
+      "criterios": [
+        {
+          "criterio": "Previo",
+          "actual": "Abrir sin estudiar antes",
+          "propuesta": "Estudiar y **checklist técnico**",
+          "delta": "Sin apuro",
+          "delta_color": "verde"
+        },
+        {
+          "criterio": "Práctica",
+          "actual": "Sin acceso a herramientas",
+          "propuesta": "**1 agente** y **1 extensión** real",
+          "delta": "Práctico",
+          "delta_color": "azul"
+        },
+        {
+          "criterio": "Charla 2 h",
+          "actual": "Marcar A, B, C o D",
+          "propuesta": "**3 bloques** de **8 preguntas**",
+          "delta": "En español",
+          "delta_color": "azul"
+        },
+        {
+          "criterio": "Evaluación",
+          "actual": "Recordar nombres de menús",
+          "propuesta": "Mostrar **pantalla** y **criterio**",
+          "delta": "Real",
+          "delta_color": "verde"
+        }
+      ],
+      "notas": "ESTRUCTURA EXACTA DE LAS 24 PREGUNTAS: Bloque 1 (preguntas 1 a 8) sobre tu Ejercicio Práctico 1 (Custom Agent); Bloque 2 (preguntas 9 a 16) sobre tu Ejercicio Práctico 2 (Extensión); Bloque 3 (preguntas 17 a 24) conceptuales sobre SAP Business AI y SAP Autonomous Enterprise sin apuntes."
+    },
+    {
+      "tipo": "repaso",
+      "capitulo": 4,
+      "subtema": "Tarjetas al clic",
+      "titular": "Destapa cada tarjeta y comprueba si ya dominas el [[Módulo 01]]",
+      "progreso": {
+        "actual": 8,
+        "total": 8
+      },
+      "preguntas": [
+        {
+          "etiqueta": "Básicos",
+          "pregunta": "¿Qué es S/4HANA y qué es BTP?",
+          "respuesta": "S/4HANA es el archivo central. BTP es el taller en la nube.",
+          "icono": "cloud",
+          "color": "azul"
+        },
+        {
+          "etiqueta": "Cocina",
+          "pregunta": "¿Diferencia entre Studio y Work?",
+          "respuesta": "Studio crea agentes. Work es donde María los usa.",
+          "icono": "ai",
+          "color": "verde"
+        },
+        {
+          "etiqueta": "Reloj",
+          "pregunta": "¿Cuándo corre el reloj de 24 h?",
+          "respuesta": "Solo al inscribirte al Practice System.",
+          "icono": "alert",
+          "color": "rojo"
+        }
+      ],
+      "notas": "AUTOEVALUACIÓN: si puedes responder estas 4 tarjetas en voz alta sin mirar, tienes la base del Módulo 01 dominada."
+    },
+    {
+      "tipo": "quiz",
+      "capitulo": 4,
+      "subtema": "Reto final",
+      "titular": "Reto final: decisión inteligente hoy antes de abrir el entorno práctico",
+      "pregunta": "Hoy es 17 de diciembre, partes desde cero y quieres usar el intento gratuito sin desperdiciarlo. ¿Qué haces primero?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Inscribirte hoy mismo al Practice System para ver cómo es aunque no hayas estudiado."
+        },
+        {
+          "letra": "B",
+          "texto": "Asociar 2 correos en SAP Universal ID, reclamar el cupón y estudiar los 6 módulos antes de abrir el Practice System.",
+          "correcta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Esperar a enero de 2027 para pedir el cupón gratuito."
+        },
+        {
+          "letra": "D",
+          "texto": "Estudiar solo en inglés porque el examen no existe en español."
+        }
+      ],
+      "explicacion": "El cupón vence el [[31 dic 2026]], pero las [[24 horas]] corren al abrir el Practice System. Además puedes rendir el examen en [[español]] hasta el 31 ene 2027.",
+      "notas": "QUIZ 2 MÓDULO 01: asegura que nadie pierda su intento gratis por desconocer la regla de las 24 horas."
+    },
+    {
+      "tipo": "cierre",
+      "capitulo": 4,
+      "subtema": "Módulo 01 completo",
+      "titular": "Ya entiendes [[SAP desde cero]], el caso de María y las reglas del examen",
+      "conclusion": "Dominas qué es [[SAP]], qué hace [[Joule Studio]] con JSON real y cómo cuidar tus [[24 horas]].",
+      "decisiones": [
+        {
+          "decision": "Dos correos y cupón antes del 31 dic",
+          "responsable": "Cuenta SAP",
+          "semana": "Hoy"
+        },
+        {
+          "decision": "Probar audio y pantalla con checklist",
+          "responsable": "Página examen",
+          "semana": "Día 1"
+        },
+        {
+          "decision": "Abrir Módulo 02 pantalla y 6 pasos",
+          "responsable": "Siguiente deck",
+          "semana": "Día 2"
+        }
+      ],
+      "notas": "CIERRE MÓDULO 01: todas las fuentes oficiales y artículos de SAP Community están citados en formato APA en bibliography/references.json."
+    }
+  ],
+  "terminos": [
+    {
+      "termino": "BTP",
+      "definicion": "Business Technology Platform, el taller en la nube de SAP para crear apps e IA."
+    },
+    {
+      "termino": "LLM",
+      "definicion": "Modelo de lenguaje grande que redacta y razona dentro del entorno seguro SAP."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "style": "APA",
+  "description": "Single bibliography of official SAP Learning, SAP Help Portal, SAP Developer Center, and SAP Community references for the SAP Certified - Joule Studio Developer (C_JSD) certification.",
+  "references": [
+    {
+      "id": "sap-free-joule-studio-faq",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Free Joule Studio Certification FAQs",
+      "source": "SAP Learning Help Center",
+      "url": "https://learning.sap.com/helpcenter/certification-support/free-joule-studio",
+      "apa": "SAP SE. (2026). Free Joule Studio Certification FAQs. SAP Learning Help Center. https://learning.sap.com/helpcenter/certification-support/free-joule-studio"
+    },
+    {
+      "id": "sap-learning-journey-joule-studio",
+      "type": "course",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Developing with Joule Studio [Learning Journey]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/learning-journeys/developing-with-joule-studio",
+      "apa": "SAP SE. (2026). Developing with Joule Studio [Learning Journey]. SAP Learning. https://learning.sap.com/learning-journeys/developing-with-joule-studio"
+    },
+    {
+      "id": "sap-course-introducing-joule-studio",
+      "type": "course",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Introducing Joule Studio [Course]",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio",
+      "apa": "SAP SE. (2026). Introducing Joule Studio [Course]. SAP Learning. https://learning.sap.com/courses/introducing-joule-studio"
+    },
+    {
+      "id": "sap-cert-c-jsd",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "SAP Certified - Joule Studio Developer (C_JSD)",
+      "source": "SAP Learning",
+      "url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer",
+      "apa": "SAP SE. (2026). SAP Certified - Joule Studio Developer (C_JSD). SAP Learning. https://learning.sap.com/certifications/sap-certified-joule-studio-developer"
+    },
+    {
+      "id": "sap-help-joule-studio",
+      "type": "documentation",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Joule Studio Documentation",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/joule-studio",
+      "apa": "SAP SE. (2026). Joule Studio Documentation. SAP Help Portal. https://help.sap.com/docs/joule-studio"
+    },
+    {
+      "id": "sap-developers-joule-studio",
+      "type": "documentation",
+      "author": "SAP SE",
+      "year": 2026,
+      "title": "Joule Studio Concepts and Tutorials",
+      "source": "SAP Developer Center",
+      "url": "https://developers.sap.com/concepts/joule-studio/",
+      "apa": "SAP SE. (2026). Joule Studio Concepts and Tutorials. SAP Developer Center. https://developers.sap.com/concepts/joule-studio/"
+    },
+    {
+      "id": "community-cjsd-complete-guide",
+      "type": "blog-post",
+      "author": "SAP Community Contributors",
+      "year": 2026,
+      "title": "How I Passed the SAP Certified Joule Studio Developer Exam (C_JSD): A Complete Guide",
+      "source": "SAP Community",
+      "url": "https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-i-passed-the-sap-certified-joule-studio-developer-exam-c-jsd-a-complete/ba-p/14523593",
+      "apa": "SAP Community Contributors. (2026). How I Passed the SAP Certified Joule Studio Developer Exam (C_JSD): A Complete Guide. SAP Community. https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-i-passed-the-sap-certified-joule-studio-developer-exam-c-jsd-a-complete/ba-p/14523593"
+    },
+    {
+      "id": "community-cjsd-wish-id-known",
+      "type": "blog-post",
+      "author": "SAP Community Contributors",
+      "year": 2026,
+      "title": "I Passed the SAP Joule Studio Developer Exam: Here's What I Wish I'd Known",
+      "source": "SAP Community",
+      "url": "https://community.sap.com/t5/artificial-intelligence-blogs-posts/i-passed-the-sap-joule-studio-developer-exam-here-s-what-i-wish-i-d-known/ba-p/14517312",
+      "apa": "SAP Community Contributors. (2026). I Passed the SAP Joule Studio Developer Exam: Here's What I Wish I'd Known. SAP Community. https://community.sap.com/t5/artificial-intelligence-blogs-posts/i-passed-the-sap-joule-studio-developer-exam-here-s-what-i-wish-i-d-known/ba-p/14517312"
+    },
+    {
+      "id": "community-cjsd-plan-24h",
+      "type": "blog-post",
+      "author": "SAP Community Contributors",
+      "year": 2026,
+      "title": "Free Joule Studio Certification (C_JSD): How to Claim It and Plan the 24 Hours",
+      "source": "SAP Community",
+      "url": "https://community.sap.com/t5/artificial-intelligence-blogs-posts/free-joule-studio-certification-c-jsd-how-to-claim-it-and-plan-the-24-hours/ba-p/14512015",
+      "apa": "SAP Community Contributors. (2026). Free Joule Studio Certification (C_JSD): How to Claim It and Plan the 24 Hours. SAP Community. https://community.sap.com/t5/artificial-intelligence-blogs-posts/free-joule-studio-certification-c-jsd-how-to-claim-it-and-plan-the-24-hours/ba-p/14512015"
+    },
+    {
+      "id": "zequance-cjsd-guide",
+      "type": "webpage",
+      "author": "Zequance",
+      "year": 2026,
+      "title": "SAP Joule Studio Developer Certification Exam (C_JSD) Guide",
+      "source": "Zequance",
+      "url": "https://zequance.ai/sap-joule-studio-developer-certification-exam/",
+      "apa": "Zequance. (2026). SAP Joule Studio Developer Certification Exam (C_JSD) Guide. https://zequance.ai/sap-joule-studio-developer-certification-exam/"
+    }
+  ]
+}
