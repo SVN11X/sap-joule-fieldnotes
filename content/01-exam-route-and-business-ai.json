@@ -44,7 +44,7 @@
     {
       "tipo": "agenda",
       "titular": "Cuatro bloques cortos construyen tu base desde [[qué es SAP]] hasta el [[examen]]",
-      "notas": "MAPA DE ESTE MÓDULO (29 láminas): Bloque 1 explica ERP, nube, API, chat vs agente e historia 2023-2026. Bloque 2 muestra el caso real de María con datos JSON reales. Bloque 3 explica por qué SAP no inventa datos. Bloque 4 detalla las reglas ocultas del examen gratuito."
+      "notas": "MAPA DE ESTE MÓDULO (32 láminas): Bloque 1 explica ERP, nube, API, chat vs agente e historia 2023-2026. Bloque 2 muestra el caso real de María con datos JSON reales. Bloque 3 explica por qué SAP no inventa datos. Bloque 4 detalla las reglas ocultas del examen gratuito."
     },
     {
       "tipo": "portadilla_capitulo",
@@ -288,7 +288,7 @@
           "detalle": "Taller para **crear** o ampliar agentes."
         }
       ],
-      "notas": "LA FAMILIA JOULE: Joule es la marca general de IA de SAP. Joule Work es el espacio de trabajo del usuario, donde las personas de negocio usan las capacidades de IA en lenguaje natural. Joule Assistants usan contexto de negocio y de rol para coordinar a los Joule Agents y apoyar procesos complejos. Joule Agents realizan tareas especializadas dentro de los flujos de trabajo. Joule Studio es el entorno de desarrollo para crear agentes propios y para extender los agentes entregados por SAP. Diferencia clave para el examen: un Assistant coordina, un Agent ejecuta una tarea especializada. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Introducing Joule Studio https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813"
+      "notas": "LA FAMILIA JOULE: Joule es la marca general de IA de SAP. Joule Work es el espacio de trabajo del usuario, donde las personas de negocio usan las capacidades de IA en lenguaje natural. Joule Assistants usan contexto de negocio y de rol para coordinar a los Joule Agents y apoyar procesos complejos. Joule Agents realizan tareas especializadas dentro de los flujos de trabajo. Joule Studio es el entorno de desarrollo para crear agentes propios y para extender los agentes entregados por SAP. Diferencia clave para el examen: un Assistant coordina, un Agent ejecuta una tarea especializada. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Introducing Joule Studio https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813 DATO OFICIAL DEL DIAGRAMA: Joule Work es \"one place to direct the business\", un espacio independiente para ejecutar flujos de toda la empresa entre sistemas SAP y no SAP. Se conecta con los Joule Assistants, que usan el contexto profundo de rol y proceso para coordinar varios Joule Agents. Los Joule Agents son agentes con experiencia profunda en procesos de negocio. Joule Studio crea agentes propios y extiende los agentes de SAP sin tocar el clean core. SAP aclara que su diagrama mezcla estructura actual y visionaria. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813"
     },
     {
       "tipo": "portadilla_capitulo",
@@ -486,7 +486,7 @@
         }
       ],
       "hallazgo": "los datos reales conectados alimentan a la IA y regresan decisiones seguras.",
-      "notas": "Imagen oficial: SAP Architecture Center (SAP SE), licencia Apache-2.0, fuente assets/photos/collected/sap-ac-data-flywheel.png. El SAP Knowledge Graph traduce tablas internas crípticas a relaciones reales de negocio. CUATRO FUENTES DE CONTEXTO DE NEGOCIO: Landscape insight viene de SAP LeanIX (arquitectura empresarial, aplicaciones y dependencias). Process insight viene de SAP Signavio (rendimiento de procesos, cuellos de botella y oportunidades de mejora). Application context viene del SAP Knowledge Graph y los modelos de dominio de SAP (objetos de negocio, estructuras de datos y relaciones). Best practices vienen de las guías de desarrollo de SAP, los principios de arquitectura y los patrones establecidos. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Introducing Joule Studio https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813"
+      "notas": "Imagen oficial: SAP Architecture Center (SAP SE), licencia Apache-2.0, fuente assets/photos/collected/sap-ac-data-flywheel.png. El SAP Knowledge Graph traduce tablas internas crípticas a relaciones reales de negocio. CUATRO FUENTES DE CONTEXTO DE NEGOCIO: Landscape insight viene de SAP LeanIX (arquitectura empresarial, aplicaciones y dependencias). Process insight viene de SAP Signavio (rendimiento de procesos, cuellos de botella y oportunidades de mejora). Application context viene del SAP Knowledge Graph y los modelos de dominio de SAP (objetos de negocio, estructuras de datos y relaciones). Best practices vienen de las guías de desarrollo de SAP, los principios de arquitectura y los patrones establecidos. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Introducing Joule Studio https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813 CINCO FUENTES DE CONTEXTO (Build with Context), cada una con un verbo: OBSERVE con SAP Business Data Cloud (hechos), CONNECT con SAP Knowledge Graph (significado y relaciones), LOCATE con SAP LeanIX (el panorama de sistemas), ANTICIPATE con SAP RPT-1 (predicciones) y VALIDATE con SAP Signavio (inteligencia de procesos). FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813"
     },
     {
       "tipo": "flujo_eventos",
@@ -552,7 +552,41 @@
           "detalle": "Escala USD 1,800 con prueba."
         }
       ],
-      "notas": "DISEÑO UX NATIVO EN POWERPOINT (ESTRELLA CENTRO-SATÉLITES): cada clic anima una flecha real, hace pulsar el nodo y escribe el pilar en el registro lateral. LOS TRES PILARES OFICIALES DE LA SAP BUSINESS AI PLATFORM: 1) Creation: construir y extender apps de IA. Incluye Joule Studio (entorno unificado para diseñar y construir agentes y flujos de IA) y SAP Integration Suite (conecta la IA entre sistemas). 2) Context and Analysis: la IA necesita datos relevantes y de alta calidad. Un Business Data Fabric, impulsado por SAP Datasphere, une datos de SAP y de terceros para dar contexto a la IA. 3) Governance: SAP AI Core y SAP AI Launchpad gestionan el ciclo de vida de la IA con seguridad, transparencia y cumplimiento. En la historia de María, el nodo Context muestra el contrato y la cláusula PDF 4.2 como datos de contexto y el nodo Governance muestra el freno de pago y las trazas. Repite estos nombres oficiales frente al Avatar IA: Creation, Context and Analysis y Governance. OJO: Relevant, Reliable, Responsible es un lema antiguo de SAP Business AI que este curso no usa. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección What is the SAP Business AI Platform? https://learning.sap.com/courses/introducing-joule-studio/what-is-the-sap-business-ai-platform_a4cb3085-5c53-48fc-8323-9cec86b4a95e"
+      "notas": "DISEÑO UX NATIVO EN POWERPOINT (ESTRELLA CENTRO-SATÉLITES): cada clic anima una flecha real, hace pulsar el nodo y escribe el pilar en el registro lateral. LOS TRES PILARES OFICIALES DE LA SAP BUSINESS AI PLATFORM: 1) Creation: construir y extender apps de IA. Incluye Joule Studio (entorno unificado para diseñar y construir agentes y flujos de IA) y SAP Integration Suite (conecta la IA entre sistemas). 2) Context and Analysis: la IA necesita datos relevantes y de alta calidad. Un Business Data Fabric, impulsado por SAP Datasphere, une datos de SAP y de terceros para dar contexto a la IA. 3) Governance: SAP AI Core y SAP AI Launchpad gestionan el ciclo de vida de la IA con seguridad, transparencia y cumplimiento. En la historia de María, el nodo Context muestra el contrato y la cláusula PDF 4.2 como datos de contexto y el nodo Governance muestra el freno de pago y las trazas. Repite estos nombres oficiales frente al Avatar IA: Creation, Context and Analysis y Governance. OJO: Relevant, Reliable, Responsible es un lema antiguo de SAP Business AI que este curso no usa. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección What is the SAP Business AI Platform? https://learning.sap.com/courses/introducing-joule-studio/what-is-the-sap-business-ai-platform_a4cb3085-5c53-48fc-8323-9cec86b4a95e NOMBRES EN EL DIAGRAMA: el diagrama de la misma lección llama a estos pilares Build, Contextualize & Reason, y Govern. Son los mismos tres pilares con dos juegos de nombres. La lección dice que la plataforma da una experiencia coherente para la IA integrada en SAP S/4HANA, SAP SuccessFactors y otras aplicaciones, y para agentes propios. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/what-is-the-sap-business-ai-platform_a4cb3085-5c53-48fc-8323-9cec86b4a95e"
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 3,
+      "subtema": "Dos nombres, tres pilares",
+      "titular": "El diagrama oficial nombra los tres pilares [[Build]], [[Contextualize & Reason]] y [[Govern]]",
+      "idea_clave": {
+        "etiqueta": "Mismos pilares",
+        "texto": "Creation, Context and Analysis, y Governance son los mismos pilares con otros nombres."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Creation",
+          "titulo": "Build",
+          "detalle": "Joule Studio, n8n, VS Code, Claude Code e Integration Suite.",
+          "color_hex": "#0070F2",
+          "icono": "collaborate"
+        },
+        {
+          "etiqueta": "Context and Analysis",
+          "titulo": "Contextualize & Reason",
+          "detalle": "Knowledge Graph, modelos SAP y no SAP, Business Data Cloud.",
+          "color_hex": "#5D36FF",
+          "icono": "widgets"
+        },
+        {
+          "etiqueta": "Governance",
+          "titulo": "Govern",
+          "detalle": "AI Agent Hub, Value Realization, Runtime e Identity, Access, Security.",
+          "color_hex": "#07838F",
+          "icono": "chain-link"
+        }
+      ],
+      "notas": "DIAGRAMA OFICIAL DE LA LECCIÓN. Build: Joule Studio, herramientas de desarrollo como n8n, Vercel, VS Code, Claude Code y Cursor, y SAP Integration Suite. Contextualize & Reason: SAP Knowledge Graph sobre datos de negocio y conocimiento de procesos e industria, modelos SAP y no SAP (SAP, Anthropic, OpenAI, Mistral, Cohere, Perplexity y más), SAP Business Data Cloud y un Business Data Fabric SAP y no SAP (SAP, Databricks, Microsoft, Google Cloud, Snowflake). Govern: SAP AI Agent Hub, Value Realization, Joule Studio Runtime e Identity, Access, Security. Si el examen usa un juego de nombres, reconoce el otro. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/what-is-the-sap-business-ai-platform_a4cb3085-5c53-48fc-8323-9cec86b4a95e\n\nGLOSARIO DE LA LÁMINA: VS Code: Visual Studio Code, un editor de código."
     },
     {
       "tipo": "tarjetas",
@@ -591,6 +625,40 @@
     {
       "tipo": "tarjetas",
       "capitulo": 3,
+      "subtema": "Tres enfoques de Joule Studio",
+      "titular": "Joule Studio se construye con [[Context]], a tu manera y con [[Confidence]]",
+      "idea_clave": {
+        "etiqueta": "Intent-based development",
+        "texto": "El desarrollo basado en intención atraviesa los tres enfoques."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Contexto",
+          "titulo": "Build with Context",
+          "detalle": "Agentes moldeados por tus datos, procesos y arquitectura.",
+          "color_hex": "#0070F2",
+          "icono": "collaborate"
+        },
+        {
+          "etiqueta": "Herramientas",
+          "titulo": "Build Your Way",
+          "detalle": "Tus herramientas favoritas, low-code o pro-code.",
+          "color_hex": "#5D36FF",
+          "icono": "widgets"
+        },
+        {
+          "etiqueta": "Gobierno",
+          "titulo": "Build with Confidence",
+          "detalle": "Runtime administrado por SAP, observable y seguro.",
+          "color_hex": "#07838F",
+          "icono": "chain-link"
+        }
+      ],
+      "notas": "TRES ENFOQUES OFICIALES DE JOULE STUDIO. Build with Context: soluciones con agentes moldeadas por tus datos, procesos y arquitectura, IA optimizada para tu negocio. Build Your Way: usa tus herramientas preferidas mejoradas con intent-based development, IA que convierte la intención en resultados reales, low-code o pro-code. Build with Confidence: gobierna y ejecuta de forma segura en un runtime administrado por SAP y observable, IA en la que puedes confiar y escalar. En Confidence, el runtime despliega todos los agentes, apps y flujos con identidad, seguridad, cumplimiento y control de nivel empresarial. NVIDIA OpenShell aporta aislamiento seguro y escala. La gobernanza descubre y gobierna todos los agentes, LLM y servidores MCP, mide el desempeño y el valor, y exige una puerta de aprobación para producción según la clasificación de riesgo y un dueño con nombre. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813"
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 3,
       "subtema": "La orquesta completa",
       "titular": "[[SAP Autonomous Enterprise]] coordina muchos agentes bajo una torre central",
       "idea_clave": {
@@ -620,7 +688,7 @@
           "icono": "chain-link"
         }
       ],
-      "notas": "BLOQUE 3 DEL EXAMEN, SEGÚN UN REPORTE DE LA COMUNIDAD (no es información oficial de SAP): un aprobado contó que el tercer bloque de preguntas conceptuales menciona el concepto SAP Autonomous Enterprise. Explícalo como una empresa donde aplicaciones, datos semánticos y redes de agentes gobernados resuelven procesos de punta a punta con supervisión humana."
+      "notas": "BLOQUE 3 DEL EXAMEN, SEGÚN UN REPORTE DE LA COMUNIDAD (no es información oficial de SAP): un aprobado contó que el tercer bloque de preguntas conceptuales menciona el concepto SAP Autonomous Enterprise. Explícalo como una empresa donde aplicaciones, datos semánticos y redes de agentes gobernados resuelven procesos de punta a punta con supervisión humana. DIAGRAMA OFICIAL, CAPA SUPERIOR: Joule va encima de SAP Autonomous Suite, que reúne SAP Autonomous Domains (Finance, Spend, SCM, HCM, CX, Industry AI), Partner Agents y Third-party AI Agents. Se conectan a la plataforma mediante un Agent Gateway. La plataforma ofrece una experiencia coherente para la IA integrada en SAP S/4HANA, SAP SuccessFactors y otras aplicaciones, y para agentes propios. Gestiona varios LLM, orquesta flujos de IA y mantiene una sola fuente de verdad de los datos. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/what-is-the-sap-business-ai-platform_a4cb3085-5c53-48fc-8323-9cec86b4a95e"
     },
     {
       "tipo": "capas",
@@ -687,6 +755,34 @@
       "notas": "QUIZ 1 MÓDULO 01: refuerza la idea central del capítulo 3 antes de pasar al examen gratuito."
     },
     {
+      "tipo": "quiz",
+      "capitulo": 3,
+      "subtema": "Pregunta oficial Unidad 1",
+      "titular": "Pregunta oficial: qué componente de SAP Business AI crea [[agentes]] y flujos",
+      "pregunta": "¿Qué componente de la plataforma SAP Business AI ofrece un entorno de desarrollo unificado para diseñar y construir agentes de IA y flujos de trabajo?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Joule Studio",
+          "correcta": true
+        },
+        {
+          "letra": "B",
+          "texto": "SAP Conversational AI"
+        },
+        {
+          "letra": "C",
+          "texto": "AI Launchpad"
+        },
+        {
+          "letra": "D",
+          "texto": "SAP Build Work Zone"
+        }
+      ],
+      "explicacion": "[[Joule Studio]] es el entorno unificado para diseñar y construir agentes y flujos. Los otros nombres no cumplen ese papel en la plataforma.",
+      "notas": "Es la pregunta oficial del cuestionario de la Unidad 1 del curso AIJ200, traducida al español con los nombres de producto originales. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/big-picture-sap-business-ai-platform_ce7b69d4-5781-44f5-a3b2-b1296cef2491"
+    },
+    {
       "tipo": "portadilla_capitulo",
       "capitulo": 4,
       "notas": "CAPÍTULO 4: todas las reglas reales y trucos de logística del examen gratuito para que no pierdas tu oportunidad."
@@ -695,7 +791,7 @@
       "tipo": "kpi_heroe",
       "capitulo": 4,
       "subtema": "Reglas del examen gratis",
-      "titular": "Tres reglas protegen tu [[único intento]] gratis antes del [[31 de diciembre]]",
+      "titular": "Tres reglas protegen tu [[único intento]] gratis: reclama antes del [[31 de diciembre]]",
       "progreso": {
         "actual": 7,
         "total": 8
@@ -704,8 +800,8 @@
       "kpis": [
         {
           "valor": "31 Dic",
-          "etiqueta": "Cupón y examen",
-          "evidencia": "Fecha segura. Exige **2 correos** en Universal ID",
+          "etiqueta": "Reclamar cupón",
+          "evidencia": "Examen hasta 31 ene 2027. Exige **2 correos**",
           "color": "azul"
         },
         {
@@ -721,7 +817,7 @@
           "color": "verde"
         }
       ],
-      "notas": "REGLAS CRÍTICAS VERIFICADAS EN EL FAQ OFICIAL (learning.sap.com/helpcenter/certification-support/free-joule-studio): 1) Reclama tu cupón antes del 31 de diciembre de 2026. El FAQ da dos fechas para rendir: en una parte dice hasta el 31 de enero de 2027 y en otra que el intento vale hasta el 31 de diciembre de 2026. Lo seguro es rendir antes del 31 de diciembre. 2) Tu SAP Universal ID debe tener DOS correos electrónicos distintos asociados. 3) El reloj de 24 horas NO arranca al pedir el cupón, sino al inscribirte en el Practice System. En esas 24 horas completas la práctica Y el examen de 2 horas. 4) La campaña da un solo intento. Si repruebas, ese intento se pierde."
+      "notas": "REGLAS VERIFICADAS EN FUENTES OFICIALES. 1) Fechas: reclama el cupón gratis antes del 31 de diciembre de 2026 y completa la certificación antes del 31 de enero de 2027. No lo dejes para los últimos días. En la página de campaña, bajo \"More time to get certified\", SAP dice que quien ya reclamó el cupón tiene hasta el 31 de enero de 2027 para rendir. Una respuesta del FAQ antiguo de la campaña todavía dice 31 de diciembre y la página de campaña lo amplía. FUENTE OFICIAL: https://learning.sap.com/joule-studio-certification 2) Pasos: inicia sesión, vincula dos correos a tu SAP Universal ID, acepta los Terms and Conditions, elige Activate para reclamar el cupón y luego Prepare for your exam abre la ruta de aprendizaje. La ruta es muy recomendada, no obligatoria. El ejercicio práctico es un requisito y sin él no puedes aprobar. FUENTE OFICIAL: https://learning.sap.com/certifications/sap-certified-joule-studio-developer 3) El reloj de 24 horas NO arranca al pedir el cupón, sino al inscribirte en el Practice System. Cuando se agotan, ya no puedes rendir el examen. En ese tiempo completas la práctica Y el examen de 2 horas. 4) La campaña da un solo intento. Si repruebas, ese intento se pierde. 5) La ruta Developing with Joule Studio (nivel Intermediate) tiene tres pasos: el curso AIJ200 Introducing Joule Studio (1 h 16 min, Beginner, 4 unidades, 7 lecciones y 4 cuestionarios cortos), el ejercicio Hands-on Practice for Joule Studio Developer y el examen. FUENTE OFICIAL: https://learning.sap.com/learning-journeys/developing-with-joule-studio"
     },
     {
       "tipo": "antes_despues",
@@ -828,8 +924,8 @@
           "texto": "Estudiar solo en inglés porque el examen no existe en español."
         }
       ],
-      "explicacion": "El cupón vence el [[31 dic 2026]], pero las [[24 horas]] corren al abrir el Practice System. Rinde en [[español]] y, por seguridad, antes del 31 dic 2026.",
-      "notas": "QUIZ 2 MÓDULO 01: asegura que nadie pierda su intento gratis por desconocer la regla de las 24 horas."
+      "explicacion": "Reclama el cupón antes del [[31 dic 2026]] y termina el examen antes del 31 ene 2027, sin dejarlo para los últimos días. Las [[24 horas]] corren al abrir el Practice System. Rinde en [[español]].",
+      "notas": "QUIZ 2 MÓDULO 01: asegura que nadie pierda su intento gratis por desconocer la regla de las 24 horas. FECHAS OFICIALES: cupón hasta el 31 de diciembre de 2026 y examen hasta el 31 de enero de 2027. FUENTE OFICIAL: https://learning.sap.com/joule-studio-certification"
     },
     {
       "tipo": "cierre",
