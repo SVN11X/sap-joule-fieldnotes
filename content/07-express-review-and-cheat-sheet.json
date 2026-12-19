@@ -238,14 +238,14 @@
         {
           "etiqueta": "Palanca 2",
           "titulo": "Tools",
-          "detalle": "Añade herramientas. En GA llegan pronto.",
+          "detalle": "Añade herramientas. Aún no está en GA.",
           "color_hex": "#5D36FF",
           "icono": "puzzle"
         },
         {
           "etiqueta": "Palanca 3",
           "titulo": "Hooks",
-          "detalle": "Añade controles. En GA llegan pronto.",
+          "detalle": "Añade controles. Aún no está en GA.",
           "color_hex": "#188918",
           "icono": "shield"
         }

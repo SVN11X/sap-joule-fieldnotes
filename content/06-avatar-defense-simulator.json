@@ -522,7 +522,7 @@
         {
           "etiqueta": "Tu extensión: Palancas",
           "pregunta": "¿Qué cambiaste con Instructions, Tools y Hooks?",
-          "respuesta": "Instructions mis reglas. Tools y Hooks llegan pronto en GA.",
+          "respuesta": "Con Instructions fijé mis reglas. Tools y Hooks aún no están en GA.",
           "icono": "document-text",
           "color": "azul"
         },
