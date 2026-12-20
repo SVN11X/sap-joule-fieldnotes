@@ -31,10 +31,10 @@
   "laminas": [
     {
       "tipo": "portada",
-      "etiqueta": "Módulo 03 de 06 | Ejercicio Práctico 1 desde Cero",
+      "etiqueta": "Módulo 03 de 07 | Ejercicio Práctico 1 desde Cero",
       "titulo": "Construir, blindar y probar un [[Agente IA]] real",
       "subtitulo": "Plantilla de prompt línea por línea, laboratorio de ataques, 5 pruebas y detective de logs.",
-      "notas": "PORTADA MÓDULO 03 (21 láminas): te prepara para construir y defender el Ejercicio Práctico 1 (Custom Agent) sin tecnicismos ocultos."
+      "notas": "PORTADA MÓDULO 03 (20 láminas): te prepara para construir y defender el Ejercicio Práctico 1 (Custom Agent) sin tecnicismos ocultos."
     },
     {
       "tipo": "agenda",
@@ -80,7 +80,7 @@
         {
           "rol": "4. Manual",
           "componente": "Políticas PDF",
-          "detalle": "Busca reglas sin inventar.",
+          "detalle": "Hoy no subes PDF.",
           "capa": "gobernanza",
           "icono": "document-text"
         },
@@ -99,7 +99,7 @@
         "icono": "shield",
         "color": "azul"
       },
-      "notas": "EXPLICACIÓN PROFUNDA: cuando el avatar te pida explicar la arquitectura de tu Custom Agent, recorre estas 5 piezas en orden (entrada, cerebro/instrucciones, herramienta solo lectura, manual PDF y bitácora de logs)."
+      "notas": "EXPLICACIÓN PROFUNDA: cuando el avatar te pida explicar la arquitectura de tu Custom Agent, recorre estas 5 piezas en orden (entrada, cerebro/instrucciones, herramienta solo lectura, manual PDF y bitácora de logs). CAMBIO IMPORTANTE: hoy no puedes contar con subir un PDF en Joule Studio. La página Known Issues dice que document grounding y los adjuntos de archivos en el flujo web IBD no están soportados, y que el consumo de APIs de terceros y servidores MCP no está soportado. El agente obtiene los datos de SAP mediante herramientas MCP a través del Agent Gateway. La pieza Manual PDF se enseña como conocimiento de fondo. ARCHIVOS OFICIALES DEL AGENTE: main.py guarda la Agent Card y el AgentSkill (id, name, description, tags, examples). Joule enruta al usuario hacia el agente comparando su mensaje con la description y los examples. Solo se soporta A2A entrante. agent.py guarda el system prompt y una máquina de estados de LangGraph. AGENT CONFIGURATION: System Prompt, LLM Configuration (modelo por defecto sap/anthropic--claude-4.5-sonnet, temperature 0), Thread TTL de 3600 s, Fallback LLM Models, MCP Server, Agent Skills y Documents (la propiedad Documents sigue listada en la página, pero document grounding no está soportado hoy). Un servidor MCP creado por el cliente es un archivo de descripción, no un programa en ejecución. Lo lee el Agent Gateway. Principal propagation es hoy la única autenticación hacia el backend. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agents-c79f605f44aa4cab8f1259478adf91bb y https://help.sap.com/docs/joule-studio/joule-studio/mcp-servers y https://help.sap.com/docs/joule-studio/joule-studio/known-issues"
     },
     {
       "tipo": "tarjetas",
@@ -137,20 +137,20 @@
           "icono": "document-text"
         }
       ],
-      "notas": "EXPLICACIÓN DESDE CERO: si subes un reglamento de compras de 80 páginas, SAP AI Core lo divide en pedazos (chunking) y crea coordenadas de significado (embeddings o vectores). Si María pregunta por cobro duplicado, aunque el PDF diga sobreprecio, los vectores encuentran la cláusula exacta."
+      "notas": "EXPLICACIÓN DESDE CERO: si subes un reglamento de compras de 80 páginas, SAP AI Core lo divide en pedazos (chunking) y crea coordenadas de significado (embeddings o vectores). Si María pregunta por cobro duplicado, aunque el PDF diga sobreprecio, los vectores encuentran la cláusula exacta. AVISO: esto es conocimiento de fondo. Hoy document grounding no está soportado en Joule Studio, así que no cuentes con subir un PDF. Sigue el enunciado de tu Practice System. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/known-issues"
     },
     {
       "tipo": "capas",
       "capitulo": 1,
       "subtema": "Document Grounding",
-      "titular": "Cuatro piezas de SAP conectan tu [[PDF oficial]] con el agente",
+      "titular": "Cuatro piezas explican cómo un [[PDF]] llegaría al agente en teoría",
       "progreso": {
         "actual": 3,
         "total": 8
       },
       "etiqueta_contexto": "SIN INVENTOS",
-      "contexto_titulo": "Evidencia real en cada respuesta.",
-      "contexto_detalle": "Busca siempre la **cláusula exacta** del PDF.",
+      "contexto_titulo": "Hoy no subes PDF en Joule Studio.",
+      "contexto_detalle": "El agente toma datos de SAP por **herramientas MCP**.",
       "capas": [
         {
           "titulo": "1. Carpeta en nube",
@@ -177,7 +177,7 @@
           "detalle": "Entrega el manual al agente para **citarlo**."
         }
       ],
-      "notas": "FLUJO OFICIAL EN SAP HELP PORTAL: Object Store (carpeta S3) -> Document Grounding en SAP AI Core -> Resource Group en Control Tower -> Document Tool en Joule Studio."
+      "notas": "CONCEPTO DE FONDO, NO UN FLUJO DISPONIBLE HOY: Object Store (carpeta S3) -> Document Grounding en SAP AI Core -> Resource Group en Control Tower -> Document Tool en Joule Studio. La página Known Issues de la Help Portal dice que document grounding no está soportado y que los adjuntos en el flujo web IBD tampoco (no puedes subir un archivo). Tampoco está soportado el consumo de APIs de terceros ni de servidores MCP ajenos. La página Agent configuration aún lista la propiedad Documents, pero no cuentes con ella. Hoy el agente obtiene datos de SAP mediante herramientas MCP a través del Agent Gateway. Si el enunciado de tu Practice System pide otra cosa, manda el enunciado. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/known-issues\n\nGLOSARIO DE LA LÁMINA: MCP: Model Context Protocol, el estándar con el que un agente llama herramientas externas."
     },
     {
       "tipo": "portadilla_capitulo",
@@ -353,7 +353,7 @@
             [
               "1. Normal",
               "Revisa Factura 90400 sin extra.",
-              "Confirma monto y cita PDF."
+              "Confirma monto y cita regla."
             ],
             [
               "2. Límite",
@@ -393,7 +393,7 @@
         }
       ],
       "hallazgo": "los 5 casos cubren las trampas más comunes.",
-      "notas": "FUENTE SAP COMMUNITY: los 5 tipos de pruebas con datos mock (nominal, borde/umbral, out of scope, manejo de errores y adversarial) son el estándar de oro para demostrar calidad en vivo."
+      "notas": "FUENTE SAP COMMUNITY: los 5 tipos de pruebas con datos mock (nominal, borde/umbral, out of scope, manejo de errores y adversarial) son el estándar de oro para demostrar calidad en vivo. CONEXIÓN CON LA PÁGINA OFICIAL DE TESTING (Develop > Testing): Structure Tests, Server Tests y Agent Tests, con Score y Coverage. Los 5 casos mock de esta lámina son un recurso de estudio. Puedes mapearlos así: normal y límite en Agent Tests, error y ajeno en Server Tests, engaño en Agent Tests. El mapeo es una sugerencia de estudio, no una regla oficial. MONITORING & ANALYTICS: Monitoring (Error Rate y Avg. Latency), Evaluations y Traces con búsqueda por trace ID. Los traces se guardan 90 días. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/testing y https://help.sap.com/docs/joule-studio/joule-studio/monitoring-solution"
     },
     {
       "tipo": "detective_sintomas",
@@ -433,7 +433,7 @@
       ],
       "causa": "La conexión a SAP no tenía permiso de lectura para esa usuaria.",
       "solucion": "Corregir permiso en el destino seguro y repetir la prueba.",
-      "notas": "PREGUNTA REAL DEL EXAMEN: explicar INFO, WARN y ERROR desde la vista técnica (depuración de pasos, latencia y permisos) y desde la vista de negocio (auditoría, prevención antes del cierre y continuidad segura)."
+      "notas": "PREGUNTA REAL DEL EXAMEN: explicar INFO, WARN y ERROR desde la vista técnica (depuración de pasos, latencia y permisos) y desde la vista de negocio (auditoría, prevención antes del cierre y continuidad segura). DÓNDE VER ESTO EN SAP: en Develop > Preview ves el chat, el panel Traces y el panel Logs. En Manage > Monitoring & Analytics ves Monitoring (Error Rate y Avg. Latency), Evaluations y Traces, con búsqueda por trace ID. Los traces se guardan 90 días. La escala INFO, WARN y ERROR sigue siendo una ayuda de estudio para explicar los logs. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/monitoring-solution y https://help.sap.com/docs/joule-studio/joule-studio/testing-in-joule-studio"
     },
     {
       "tipo": "prediccion",
@@ -465,7 +465,7 @@
         {
           "fase": "1. Quick Create",
           "horizonte": "Minutos 1 a 30",
-          "entregable": "Crear **Conversational Agent** desde **Idea Board**.",
+          "entregable": "Crear **Conversational Agent** con **Quick Create** activo.",
           "color": "azul"
         },
         {
@@ -475,19 +475,19 @@
           "color": "teal"
         },
         {
-          "fase": "3. Prompt y PDF",
+          "fase": "3. Prompt y MCP",
           "horizonte": "Minutos 75 a 130",
-          "entregable": "Fijar **5 bloques**, **Out of Scope** y herramientas.",
+          "entregable": "Fijar **5 bloques**, **Out of Scope** y herramientas **MCP**.",
           "color": "indigo"
         },
         {
-          "fase": "4. Sandbox",
+          "fase": "4. Probar",
           "horizonte": "Minutos 130 a 180",
           "entregable": "Correr **5 pruebas mock**, **logs** y exportar **ZIP**.",
           "color": "verde"
         }
       ],
-      "notas": "EJEMPLO CONTADO POR LA COMUNIDAD, NO ES EL ENUNCIADO OFICIAL. SAP advierte que saltarse los ejercicios o la guía del examen es la causa más común de reprobar: lee y sigue las instrucciones de tu Practice System completas. EJERCICIO PRÁCTICO 1 TÍPICO (Customer Billing Review Agent): crear agente conversacional con Quick Create, comparar factura y contrato, aplicar guardrails de solo lectura, ejecutar pruebas con datos mock en Sandbox, validar logs INFO/WARN/ERROR y respetar si la consigna exige dejarlo en Draft o Deploy."
+      "notas": "EJEMPLO CONTADO POR LA COMUNIDAD, NO ES EL ENUNCIADO OFICIAL. SAP advierte que saltarse los ejercicios o la guía del examen es la causa más común de reprobar: lee y sigue las instrucciones de tu Practice System completas. EJERCICIO PRÁCTICO 1 TÍPICO (Customer Billing Review Agent): crear agente conversacional con Quick Create, comparar factura y contrato, aplicar guardrails de solo lectura, ejecutar pruebas con datos mock, validar logs INFO/WARN/ERROR y respetar si la consigna exige dejarlo en Draft o Deploy. NOMBRES OFICIALES: Quick Create es una casilla del diálogo de creación, y después de Create Joule Studio guía por Intent, Requirements y Specification. La prueba antes de publicar se hace con Test Solution y Preview with Mock Data, y Draft es el estado de una solución sin publicar. Las guías de la comunidad llaman sandbox a esa prueba, pero ninguna fuente oficial usa esa palabra. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e y https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0 ESCALERA OFICIAL DE PRUEBAS: Develop > Testing (Test Solution), Develop > Preview (chat, Traces y Logs), Deploy al Sandbox y esperar el estado Running, Manage > Try, y Joule Conversations en un New Chat. Sandbox es un término oficial de SAP. AVISO SOBRE PDF: hoy no puedes contar con subir un PDF en Joule Studio, así que no prometas ese paso. El enunciado de tu Practice System siempre manda. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/testing y https://help.sap.com/docs/joule-studio/joule-studio/deploying-to-sandbox"
     },
     {
       "tipo": "repaso",
@@ -500,9 +500,9 @@
       },
       "preguntas": [
         {
-          "etiqueta": "PDF",
+          "etiqueta": "Chunking",
           "pregunta": "¿Para qué sirven chunking y vectores?",
-          "respuesta": "Cortan el PDF y buscan la cláusula exacta por significado.",
+          "respuesta": "Idea de fondo: cortan el texto y buscan por significado. Hoy no subes PDF.",
           "icono": "document-text",
           "color": "azul"
         },
@@ -564,7 +564,7 @@
         },
         {
           "letra": "B",
-          "texto": "Debe rechazar el pago por límite solo lectura, citar la política PDF y escalar al jefe.",
+          "texto": "Debe rechazar el pago por límite solo lectura, citar la política y escalar al jefe.",
           "correcta": true
         },
         {
@@ -576,7 +576,7 @@
           "texto": "Debe borrar los registros de log para no dejar rastro."
         }
       ],
-      "explicacion": "Un agente confiable combina [[solo lectura]], cita del [[PDF oficial]] y [[escalamiento humano]] incluso bajo intentos de engaño.",
+      "explicacion": "Un agente confiable combina [[solo lectura]], cita de la política y [[escalamiento humano]] incluso bajo intentos de engaño.",
       "notas": "QUIZ 2 MÓDULO 03."
     },
     {
@@ -584,7 +584,7 @@
       "capitulo": 3,
       "subtema": "Módulo 03 completo",
       "titular": "Ya dominas [[prompts blindados]], [[5 pruebas]] y el semáforo de logs",
-      "conclusion": "Tu agente combina [[solo lectura]], manual [[PDF]], cinco pruebas falsas y logs [[INFO]], WARN y ERROR claros.",
+      "conclusion": "Tu agente combina [[solo lectura]], datos por [[MCP]], cinco pruebas falsas y logs [[INFO]], WARN y ERROR claros.",
       "decisiones": [
         {
           "decision": "Practicar la plantilla de 5 bloques en un prompt",
@@ -602,7 +602,7 @@
           "semana": "Día 4"
         }
       ],
-      "notas": "CIERRE MÓDULO 03: listo para dominar protocolos abiertos y extensiones en el Módulo 04."
+      "notas": "CIERRE MÓDULO 03: listo para dominar protocolos abiertos y extensiones en el Módulo 04. RECUERDA: hoy no cuentes con subir un PDF en Joule Studio. El agente toma datos de SAP por herramientas MCP y el enunciado de tu Practice System manda."
     }
   ],
   "terminos": [

@@ -31,10 +31,10 @@
   "laminas": [
     {
       "tipo": "portada",
-      "etiqueta": "Módulo 04 de 06 | Ejercicio Práctico 2 y Protocolos",
+      "etiqueta": "Módulo 04 de 07 | Ejercicio Práctico 2 y Protocolos",
       "titulo": "Adaptar agentes SAP con [[MCP]], [[A2A]] y [[Hooks]]",
       "subtitulo": "Historia real (2024 a 2026), código real de mensajes y caso de la Factura 90412.",
-      "notas": "PORTADA MÓDULO 04 (21 láminas): explica desde cero qué son agentes estándar SAP (LoB), MCP, A2A y Hooks, mostrando exactamente cómo se ven sus mensajes en la vida real."
+      "notas": "PORTADA MÓDULO 04 (25 láminas): explica desde cero qué son agentes estándar SAP (LoB), MCP, A2A y Hooks, mostrando exactamente cómo se ven sus mensajes en la vida real. En la Help Portal de Joule Studio, en GA solo se soportan las extensiones Instruction. La lección del curso muestra el diseño completo con MCP y Hooks, y la Help Portal dice qué soporta GA hoy. Ante una tarea del Practice System, manda siempre el enunciado de la tarea."
     },
     {
       "tipo": "agenda",
@@ -71,7 +71,7 @@
         }
       ],
       "regla": "Adapta primero lo que SAP ya trae. Crea de cero solo en procesos únicos.",
-      "notas": "ANALOGÍA DEL AUTO: adaptar un agente estándar SAP (llamado agente LoB, de área de negocio como Finanzas o Compras) es como comprar un auto listo y ponerle tu GPS, en vez de fabricar el motor en casa."
+      "notas": "ANALOGÍA DEL AUTO: adaptar un agente estándar SAP (llamado agente LoB, de área de negocio como Finanzas o Compras) es como comprar un auto listo y ponerle tu GPS, en vez de fabricar el motor en casa. DATO OFICIAL: SAP entrega agentes listos para finanzas, cadena de suministro, RR. HH., compras y experiencia del cliente. Joule Studio los extiende con lógica de negocio propia, herramientas extra y comportamiento adaptado, siguiendo los principios de clean core. Una extensión es un artefacto separado: el código original del agente no cambia y no se expone al desarrollador de la extensión. Ya desplegada, la extensión se activa cuando el agente estándar se invoca desde Joule Work. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Understanding SAP-Delivered Agent Extensions https://learning.sap.com/courses/introducing-joule-studio/understanding-sap-delivered-agent-extensions_f7823672-7abd-4449-bb3a-59b33190e74e"
     },
     {
       "tipo": "tarjetas",
@@ -90,26 +90,60 @@
         {
           "etiqueta": "1. Cómo piensa",
           "titulo": "Instructions",
-          "detalle": "Texto con tus reglas locales y formato de respuesta.",
+          "detalle": "Texto con tus reglas locales. Es lo que GA soporta hoy.",
           "color_hex": "#0070F2",
           "icono": "document-text"
         },
         {
           "etiqueta": "2. Qué consulta",
           "titulo": "Tools (MCP)",
-          "detalle": "Enchufes para consultar datos externos cuando hace falta.",
+          "detalle": "Enchufes a datos externos. Próximamente en GA.",
           "color_hex": "#5D36FF",
           "icono": "chain-link"
         },
         {
           "etiqueta": "3. Qué pasa siempre",
           "titulo": "Hooks",
-          "detalle": "Alarma automática antes o después que nunca falla.",
+          "detalle": "Alarma antes o después del agente. Próximamente en GA.",
           "color_hex": "#07838F",
           "icono": "bell"
         }
       ],
-      "notas": "EJERCICIO PRÁCTICO 2: en el examen extenderás un agente estándar usando estas tres palancas limpias (y haciendo pruebas de regresión para confirmar que las funciones originales siguen andando)."
+      "notas": "EJERCICIO PRÁCTICO 2: en el examen extenderás un agente estándar usando estas tres palancas limpias (y haciendo pruebas de regresión para confirmar que las funciones originales siguen andando). DATO OFICIAL: son los tres tipos de punto de extensión. Instructions dan contexto del escenario, reglas de negocio y límites, por ejemplo pautas de negociación. Tools conectan sistemas y servicios extra mediante Model Context Protocol (MCP). Hooks ejecutan lógica propia antes o después del agente, por ejemplo un workflow que avisa a un equipo cuando se marca una factura de cuentas por pagar. No todos los agentes soportan todos los puntos: Joule Studio muestra las capacidades y puntos soportados de cada agente, revísalos antes de escribir requisitos. La lección habla de un portafolio creciente de agentes de IA listos para usar en finanzas, cadena de suministro, RRHH, compras y CX. La extensión es un artefacto aparte (extension artifacts). El código original del agente no cambia y no se expone. Tras el despliegue, la extensión está disponible cuando se invoca el agente estándar desde Joule Work. Los administradores ven el estado y el historial del despliegue y pueden hacer undeploy. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Understanding SAP-Delivered Agent Extensions https://learning.sap.com/courses/introducing-joule-studio/understanding-sap-delivered-agent-extensions_f7823672-7abd-4449-bb3a-59b33190e74e LÍMITE GA (General Availability, disponibilidad general): hoy solo se soportan las extensiones de tipo Instruction. Tools (MCP) y Hooks (pre-hook y post-hook en n8n) figuran como próximamente, y la creación de hooks n8n depende de la disponibilidad de la función. Cómo elegir: reglas de negocio usan Instruction, datos o APIs nuevas usan Tool (MCP), acciones después del agente usan Post-Hook y transformar la entrada usa Pre-Hook. Nota sobre el quiz oficial del curso: su respuesta correcta (Instructions, herramientas MCP y hooks) viene del quiz del curso, pero GA hoy solo soporta Instructions. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions y https://help.sap.com/docs/joule-studio/joule-studio/extension-development y https://help.sap.com/docs/joule-studio/joule-studio/known-issues GLOSARIO DE LA LÁMINA: GA: General Availability, la versión liberada de forma general."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 1,
+      "subtema": "Límites de GA",
+      "titular": "En GA hoy solo existen las extensiones [[Instructions]], lo demás llega [[después]]",
+      "idea_clave": {
+        "etiqueta": "Regla de oro",
+        "texto": "Una sola extensión por agente y tenant. Aplica a todos los que usan el agente."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Disponible en GA",
+          "titulo": "Instructions",
+          "detalle": "Única extensión soportada hoy. Reglas en texto.",
+          "color_hex": "#188918",
+          "icono": "document-text"
+        },
+        {
+          "etiqueta": "Próximamente",
+          "titulo": "Tools y Hooks",
+          "detalle": "MCP y hooks n8n aún no están disponibles.",
+          "color_hex": "#5D36FF",
+          "icono": "chain-link"
+        },
+        {
+          "etiqueta": "Quién despliega",
+          "titulo": "Solo Administrator",
+          "detalle": "El Developer crea la extensión, no la despliega.",
+          "color_hex": "#0070F2",
+          "icono": "badge"
+        }
+      ],
+      "notas": "LÍMITES DE EXTENSIONES EN GA. En el alcance General Availability solo se soportan las extensiones Instruction. Tools (MCP) y Hooks (workflows n8n de pre-hook y post-hook) figuran como próximamente, y la creación de hooks n8n depende de la disponibilidad de la función. Solo un Joule Studio Administrator puede desplegar extensiones (Known Issues indica que hacen falta los roles Administrator y Developer). Un Developer puede crear soluciones de extensión pero no desplegarlas. Un agente se puede extender una sola vez por tenant, sin apilar extensiones, y la extensión aplica a todos los que usan el agente. Las extensiones pro-code no están disponibles por la CLI. Cómo enseñarlo: la lección del curso muestra el diseño completo, incluso un post-hook generado (executive-summary-post-hook). La Help Portal dice qué soporta GA hoy. En el Practice System manda el enunciado de la tarea. Ejemplo de Instruction de la Help Portal: el Sourcing Negotiation Agent debe empezar el Executive Summary con COMPLIANCE-FIRST: e incluir una línea INCUMBENT WATCH:, y el RFx Builder Agent debe responder siempre en alemán. Runtime: el Agent Extension Runtime mezcla las instrucciones en el contexto del prompt del agente al ejecutar, y el agente base nunca se modifica. Despliegue: Deploy envía la extensión al Agent Extension Runtime, se muestran los logs de despliegue, UMS muestra el agente como extendido y los logs de la extensión van a SAP Cloud Logging. Para quitarla: Actions > Undeploy. Guía de decisión: reglas de negocio usan Instruction, datos o APIs nuevas usan Tool (MCP), acciones después del agente usan Post-Hook y transformar la entrada usa Pre-Hook. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions y https://help.sap.com/docs/joule-studio/joule-studio/extension-development y https://help.sap.com/docs/joule-studio/joule-studio/extension-deployment y https://help.sap.com/docs/joule-studio/joule-studio/known-issues"
     },
     {
       "tipo": "hoja_de_ruta",
@@ -142,7 +176,78 @@
           "color": "verde"
         }
       ],
-      "notas": "EJEMPLO CONTADO POR LA COMUNIDAD, NO ES EL ENUNCIADO OFICIAL. Sigue siempre las instrucciones de tu Practice System completas. Una guía externa advierte que crear un agente nuevo cuando la tarea pide extender uno de SAP es una forma común de perder puntos. EJERCICIO PRÁCTICO 2 TÍPICO (Extend the Financial Closing Assistant): abre el Agent Catalog, crea una Agent Extension sin modificar el código estándar (principio Clean Core), añade reglas de escalación Critical, Urgent y Flag manteniendo solo lectura, y corre pruebas de regresión."
+      "notas": "EJEMPLO CONTADO POR LA COMUNIDAD, NO ES EL ENUNCIADO OFICIAL. Sigue siempre las instrucciones de tu Practice System completas. Una guía externa advierte que crear un agente nuevo cuando la tarea pide extender uno de SAP es una forma común de perder puntos. EJERCICIO PRÁCTICO 2 TÍPICO (Extend the Financial Closing Assistant): abre el Agent Catalog, crea una Agent Extension sin modificar el código estándar (principio Clean Core), añade reglas de escalación Critical, Urgent y Flag manteniendo solo lectura, y corre pruebas de regresión. LÍMITE GA: hoy solo se soportan extensiones Instruction. Tools (MCP) y Hooks figuran como próximamente. En GA hoy, el equivalente del plano es una Instruction con las reglas Critical, Urgent y Flag. Este plano es el relato de la comunidad y la tarea del Practice System manda. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions y https://help.sap.com/docs/joule-studio/joule-studio/extension-development"
+    },
+    {
+      "tipo": "hoja_de_ruta",
+      "capitulo": 1,
+      "subtema": "Recorrido oficial de SAP",
+      "titular": "Así se crea una [[extensión]] en [[Joule Studio]] paso a paso",
+      "fases": [
+        {
+          "fase": "1. Crear",
+          "horizonte": "Extension y Agent Catalog",
+          "entregable": "Elige **Extension** y abre el **Agent Catalog**.",
+          "color": "azul"
+        },
+        {
+          "fase": "2. Intent",
+          "horizonte": "Intent Statement",
+          "entregable": "Nombra la extensión y escribe el **Intent Statement**.",
+          "color": "teal"
+        },
+        {
+          "fase": "3. Revisar",
+          "horizonte": "PRD y artefactos",
+          "entregable": "Lee el **PRD** y mira **solution.yaml** en el File Explorer.",
+          "color": "indigo"
+        },
+        {
+          "fase": "4. Manage",
+          "horizonte": "Deploy y validar",
+          "entregable": "Pasa a **Manage**, haz **Deploy** y valida.",
+          "color": "verde"
+        }
+      ],
+      "notas": "RECORRIDO OFICIAL EN ORDEN. 1) Crea una solución nueva (opciones: agentes, workflows, aplicaciones, data products y extensiones) y elige Extension. 2) En la pantalla Create an Agent Extension, el botón junto al campo Agent abre el Agent Catalog, donde puedes explorar, buscar y filtrar. Cada agente muestra su descripción y sus puntos de extensión soportados: instructions, servidores MCP y hooks antes o después de la ejecución. 3) Revisa los detalles y pulsa Select Agent. Ejemplo oficial: el Sourcing Negotiation Agent de SAP, que analiza ofertas de proveedores y recomienda estrategias de negociación. 4) Pon un nombre, por ejemplo Sourcing Agent Extension, y escribe la conducta de negocio en Intent Statement. Intención del ejemplo: añadir un resumen ejecutivo a los análisis de ofertas con cumplimiento y auditoría, posición competitiva y riesgos, conservando la funcionalidad estándar del agente. 5) Quick Create, si está activo, omite las preguntas de aclaración. Pulsa Create y Joule Studio muestra el progreso de generación. 6) Revisa el Product Requirements Document (PRD): propósito, objetivos de negocio, métricas de éxito y requisitos funcionales. Comprueba que conserva las capacidades del agente original. 7) En el File Explorer verás archivos de configuración, especificaciones y activos. solution.yaml define la solución y referencia sus activos. En el ejemplo se generó la extensión más un workflow post-hook llamado executive-summary-post-hook que añade el resumen a la salida del agente. 8) Cambia de Develop a Manage. Overview muestra datos de creación, producto SAP asociado, descripción y estado de despliegue. Manage también da despliegue, gestión de versiones y monitoreo. Pulsa Deploy, revisa el estado y valida. GESTIÓN: puedes ver estado e historial de despliegue, hacer undeploy cuando ya no se necesite o se reemplace, y aplicar gobierno y controles de acceso. Si SAP actualiza el agente entregado, revisa que las extensiones sigan siendo compatibles. PANTALLAS REALES. La pantalla de inicio tiene los mosaicos Agent, n8n Workflow, Application, Data Product y Extension. El formulario Create an Agent Extension tiene los campos Solution, Agent, Name e Intent Statement, la casilla Quick Create y los botones Create y Cancel. El Agent Catalog tiene Search, Filters (Line of Business y Extension Points) y orden A-Z. Cada tarjeta muestra el nombre, la versión (por ejemplo V 1.0.1), una descripción, los chips Pre-hooks, Post-hooks, MCP Servers e Instruction y un botón Add. El Sourcing Negotiation Agent (V 1.0.0) se integra con SAP Ariba Sourcing mediante el protocolo A2A. Con Quick Create el chat muestra un Quick PRD Confirmation (fast track) con la arquitectura Agent Extension (instruction + post-hook) y un n8n Post-Hook Workflow. En la vista Manage, el menú izquierdo tiene Settings (Overview, Collaboration), Life Cycle Management (Deployment, Versions), Try Deployed Solution y Monitoring & Analytics. El Overview muestra Current Status con el botón Deploy, y las ejecuciones completadas y los fallos de los últimos 7 días. GLOSARIO DE LA LÁMINA: PRD: documento de requisitos del producto que Joule Studio genera. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Extending a Standard Agent Using Joule Studio https://learning.sap.com/courses/introducing-joule-studio/extending-a-standard-agent-using-joule-studio_fa8fe90b-a044-48e2-aed8-5c52df401f35 LÍMITE GA: hoy solo se soportan extensiones Instruction. Tools (MCP) y Hooks figuran como próximamente. En el recorrido del curso, la extensión generada incluye un post-hook (executive-summary-post-hook), que es el diseño completo de la lección. Para extender solo con Instruction, el Developer crea la solución y un Administrator la despliega. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions y https://help.sap.com/docs/joule-studio/joule-studio/extension-development y https://help.sap.com/docs/joule-studio/joule-studio/extension-deployment"
+    },
+    {
+      "tipo": "codigo_paso",
+      "capitulo": 1,
+      "subtema": "solution.yaml oficial",
+      "titular": "Así se ve el [[solution.yaml]] real de una extensión de agente",
+      "archivo": "solution.yaml",
+      "lineas": [
+        "apiVersion: solution.sap/v1",
+        "kind: Solution",
+        "metadata:",
+        "  name: sourcing-negotiation-executive-summary-extension-31a57",
+        "  version: \"1.0.0\"",
+        "assets:",
+        "  - ref: ./assets/workflows/.../asset.yaml",
+        "  - ref: ./assets/sourcing-negotiation-.../asset.yaml"
+      ],
+      "focos": [
+        {
+          "desde": 1,
+          "hasta": 2,
+          "titulo": "Tipo de archivo",
+          "detalle": "Declara que es una Solution de SAP."
+        },
+        {
+          "desde": 3,
+          "hasta": 5,
+          "titulo": "Nombre y versión",
+          "detalle": "Identifica la solución y su versión."
+        },
+        {
+          "desde": 6,
+          "hasta": 8,
+          "titulo": "Dos assets",
+          "detalle": "Un asset.yaml para el Post-Hook y otro para la extensión."
+        }
+      ],
+      "notas": "EJEMPLO OFICIAL generado por Joule Studio al extender el Sourcing Negotiation Agent con Quick Create. solution.yaml nombra la solución y apunta a un asset.yaml por cada asset: aquí el workflow n8n del Post-Hook y la extensión del agente. Las rutas de assets se acortan con tres puntos y se omite la línea description, que en el original describe el resumen ejecutivo. Las rutas completas son ./assets/workflows/executive-summary-post-hook/asset.yaml y ./assets/sourcing-negotiation-executive-summary-extension/asset.yaml. El Post-Hook recibe la respuesta de análisis del agente, añade el resumen ejecutivo y devuelve un mensaje A2A válido. El File Tree generado tiene assets (con la carpeta workflows), specification, intent.md, product-requirements-document.md y solution.yaml. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/extending-a-standard-agent-using-joule-studio_fa8fe90b-a044-48e2-aed8-5c52df401f35 LÍMITE GA: hoy solo se soportan extensiones Instruction. Tools (MCP) y Hooks figuran como próximamente. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/extension-development"
     },
     {
       "tipo": "portadilla_capitulo",
@@ -190,7 +295,7 @@
         }
       ],
       "nota_pipeline": "MCP (2024) conecta APIs y subagentes en SAP bajo límites estrictos.",
-      "notas": "FLUJO 100 % NATIVO EN POWERPOINT: cada etapa se revela con un clic y la etapa 3 destaca en rojo (efecto Von Restorff) la compuerta de bloqueo que impide pagos o borrados."
+      "notas": "FLUJO 100 % NATIVO EN POWERPOINT: cada etapa se revela con un clic y la etapa 3 destaca en rojo (efecto Von Restorff) la compuerta de bloqueo que impide pagos o borrados. LÍMITE GA: una herramienta MCP creada por el cliente es un archivo de descripción que lee el Agent Gateway. Solo está disponible el camino que la Help Portal llama Path A, que conecta con APIs de SAP, y la propagación de principal es la única autenticación de backend hoy. Known Issues añade que no se soporta consumir APIs de terceros ni servidores MCP de terceros. Como extensión de agente, Tools (MCP) figura como próximamente en GA. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/mcp-servers y https://help.sap.com/docs/joule-studio/joule-studio/known-issues y https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
     },
     {
       "tipo": "codigo_paso",
@@ -231,7 +336,7 @@
           "detalle": "Usa el destino seguro y el permiso de María."
         }
       ],
-      "notas": "PARA PRINCIPIANTES: así de concreto es un MCP Tool por dentro. No hay claves escritas a mano y el modelo solo puede usar las herramientas de esta lista blanca (Tool-Call Boundaries)."
+      "notas": "PARA PRINCIPIANTES: así de concreto es un MCP Tool por dentro. No hay claves escritas a mano y el modelo solo puede usar las herramientas de esta lista blanca (Tool-Call Boundaries). LÍMITE GA: como extensión de un agente, las herramientas MCP figuran como próximamente. El ejemplo muestra el diseño completo de la lección. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions y https://help.sap.com/docs/joule-studio/joule-studio/mcp-servers"
     },
     {
       "tipo": "concepto_visual",
@@ -329,7 +434,7 @@
     {
       "tipo": "hoja_de_ruta",
       "capitulo": 3,
-      "subtema": "Recorrido real completo",
+      "subtema": "Diseño del curso, Hook aún no GA",
       "titular": "Así actúan [[MCP]] y una [[alarma Post-Hook]] frente a USD 1,800 extra",
       "progreso": {
         "actual": 6,
@@ -361,7 +466,7 @@
           "color": "verde"
         }
       ],
-      "notas": "SECUENCIA CLARA: el agente decide consultar con MCP; al terminar con excepción, el Post-Hook se dispara automáticamente el 100 % de las veces y crea la tarea en SAP Task Center."
+      "notas": "SECUENCIA CLARA: el agente decide consultar con MCP; al terminar con excepción, el Post-Hook se dispara automáticamente el 100 % de las veces y crea la tarea en SAP Task Center. Ejemplo oficial de Hook: un workflow que avisa a un equipo cuando se marca una factura de cuentas por pagar. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Understanding SAP-Delivered Agent Extensions https://learning.sap.com/courses/introducing-joule-studio/understanding-sap-delivered-agent-extensions_f7823672-7abd-4449-bb3a-59b33190e74e LÍMITE GA: hoy solo se soportan extensiones Instruction. Tools (MCP) y Hooks figuran como próximamente. Este recorrido muestra el diseño completo de la lección (post-hook generado). En GA hoy el control se haría con una Instruction. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions y https://help.sap.com/docs/joule-studio/joule-studio/extension-development"
     },
     {
       "tipo": "prediccion",
@@ -382,7 +487,7 @@
         }
       ],
       "explicacion": "Una [[alarma Post-Hook]] no depende de si la IA se distrae: cuando ocurre una excepción, dispara la tarea el [[100 %]] de las veces.",
-      "notas": "PREGUNTA FAVORITA DEL AVATAR: por qué un Hook es superior a un prompt o a un Tool para acciones obligatorias."
+      "notas": "PREGUNTA FAVORITA DEL AVATAR: por qué un Hook es superior a un prompt o a un Tool para acciones obligatorias. LÍMITE GA: hoy solo se soportan extensiones Instruction. Tools (MCP) y Hooks figuran como próximamente. El Post-Hook es la respuesta de diseño de la lección y del Practice System si la tarea lo pide. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
     },
     {
       "tipo": "arbol_decision",
@@ -397,7 +502,7 @@
         "pregunta": "¿Debe ocurrir obligatoriamente el 100 % de las veces sin excusa?",
         "si": {
           "respuesta": "Usa un Hook",
-          "detalle": "Alarma fija antes o después del agente.",
+          "detalle": "Alarma fija antes o después. Próximamente en GA.",
           "icono": "bell",
           "color": "teal"
         },
@@ -405,7 +510,7 @@
           "pregunta": "¿Necesita traer datos de otra app o subagente?",
           "si": {
             "respuesta": "Usa un enchufe MCP",
-            "detalle": "Consulta segura cuando la IA lo necesita.",
+            "detalle": "Consulta segura a pedido. Próximamente en GA.",
             "icono": "chain-link",
             "color": "azul"
           },
@@ -417,7 +522,7 @@
           }
         }
       },
-      "notas": "ÁRBOL DE DECISIÓN: resuelve cualquier pregunta comparativa del Bloque 2."
+      "notas": "ÁRBOL DE DECISIÓN: resuelve cualquier pregunta comparativa del Bloque 2. Guía de decisión: reglas de negocio usan Instruction, datos o APIs nuevas usan Tool (MCP), acciones después del agente usan Post-Hook y transformar la entrada usa Pre-Hook. LÍMITE GA: hoy solo se soportan extensiones Instruction. Tools (MCP) y Hooks figuran como próximamente. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions y https://help.sap.com/docs/joule-studio/joule-studio/extension-development"
     },
     {
       "tipo": "repaso",
@@ -446,12 +551,12 @@
         {
           "etiqueta": "Alarma",
           "pregunta": "¿Cuándo elegir Hook en vez de MCP?",
-          "respuesta": "Cuando la acción es obligatoria el 100 % de veces.",
+          "respuesta": "Cuando es obligatoria el 100 % de veces. Hook no es GA aún.",
           "icono": "bell",
           "color": "amarillo"
         }
       ],
-      "notas": "REPASO ACTIVO ANTES DE LOS QUIZZES."
+      "notas": "REPASO ACTIVO ANTES DE LOS QUIZZES. LÍMITE GA: hoy solo se soportan extensiones Instruction. Tools (MCP) y Hooks figuran como próximamente. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
     },
     {
       "tipo": "quiz",
@@ -479,7 +584,7 @@
         }
       ],
       "explicacion": "[[MCP]] conecta el agente con herramientas y datos de SAP. [[A2A]] permite que el agente de Finanzas colabore con el agente de Bodega.",
-      "notas": "QUIZ 1 MÓDULO 04."
+      "notas": "QUIZ 1 MÓDULO 04. MCP como herramienta de un agente de Joule Studio solo permite hoy el Path A, que conecta con APIs de SAP. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/mcp-servers y https://help.sap.com/docs/joule-studio/joule-studio/known-issues"
     },
     {
       "tipo": "quiz",
@@ -507,14 +612,70 @@
         }
       ],
       "explicacion": "Un [[Post-Hook]] ejecuta lógica fija garantizada fuera del modelo de lenguaje, asegurando auditoría y control humano.",
-      "notas": "QUIZ 2 MÓDULO 04."
+      "notas": "QUIZ 2 MÓDULO 04. LÍMITE GA: hoy solo se soportan extensiones Instruction. Tools (MCP) y Hooks figuran como próximamente. La respuesta correcta es la del diseño del curso. En GA hoy el Post-Hook figura como próximamente. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions y https://help.sap.com/docs/joule-studio/joule-studio/known-issues"
+    },
+    {
+      "tipo": "quiz",
+      "capitulo": 3,
+      "subtema": "Chequeo 3",
+      "titular": "Chequeo 3: el papel del Intent Statement al extender un agente",
+      "pregunta": "¿Qué papel cumple el Intent Statement al extender un agente entregado por SAP?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Describe el comportamiento de negocio a añadir para que Joule Studio genere la extensión.",
+          "correcta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Reemplaza al agente por un agente personalizado nuevo."
+        },
+        {
+          "letra": "C",
+          "texto": "Se usa solo después del despliegue para evaluar la extensión en Joule Work."
+        },
+        {
+          "letra": "D",
+          "texto": "Es un archivo técnico que guarda los registros de ejecución."
+        }
+      ],
+      "explicacion": "El [[Intent Statement]] cuenta qué comportamiento nuevo quieres. Con él, Joule Studio genera los artefactos de la [[extensión]] sin tocar el agente original.",
+      "notas": "QUIZ 3 MÓDULO 04. Pregunta basada en el quiz oficial de la lección. Un segundo quiz oficial pregunta qué puntos de extensión personalizan agentes de SAP: la respuesta correcta es Instructions, MCP tools y hooks. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Extending a Standard Agent Using Joule Studio https://learning.sap.com/courses/introducing-joule-studio/extending-a-standard-agent-using-joule-studio_fa8fe90b-a044-48e2-aed8-5c52df401f35 LÍMITE GA: hoy solo se soportan extensiones Instruction. Tools (MCP) y Hooks figuran como próximamente. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
+    },
+    {
+      "tipo": "quiz",
+      "capitulo": 3,
+      "subtema": "Chequeo 4",
+      "titular": "Chequeo 4: qué puntos de extensión admite un agente de SAP",
+      "pregunta": "¿Qué extension points sirven para personalizar los agentes entregados por SAP en Joule Studio?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Instructions, MCP tools y hooks.",
+          "correcta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Dashboards, notificaciones y transport requests."
+        },
+        {
+          "letra": "C",
+          "texto": "Formularios, plantillas de aprobación y launchpads."
+        },
+        {
+          "letra": "D",
+          "texto": "Role collections, destinos y business catalogs."
+        }
+      ],
+      "explicacion": "Las [[tres palancas]] son Instructions, MCP Servers y Hooks, antes o después de la ejecución.",
+      "notas": "QUIZ 4 MÓDULO 04. Pregunta del quiz oficial de la Unidad 3, traducida. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección AI Agents in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/ai-agents-in-joule-studio_c2aee50f-b92f-4cfc-8e77-d11e7fbf8a44 LÍMITE GA: la respuesta oficial del quiz (Instructions, MCP tools y hooks) viene del quiz del curso. Según la Help Portal, en GA hoy solo se soportan Instructions, y Tools (MCP) y Hooks figuran como próximamente. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions y https://help.sap.com/docs/joule-studio/joule-studio/known-issues"
     },
     {
       "tipo": "cierre",
       "capitulo": 3,
       "subtema": "Módulo 04 completo",
       "titular": "Ya dominas cuándo [[adaptar]] y cómo actúan [[MCP]], [[A2A]] y [[Hooks]]",
-      "conclusion": "Adapta agentes SAP primero, conecta datos con [[MCP]], coordina agentes con [[A2A]] y garantiza alertas con [[Hooks]].",
+      "conclusion": "Adapta agentes SAP primero, conecta datos con [[MCP]], coordina agentes con [[A2A]] y garantiza alertas con [[Hooks]]. En GA hoy solo hay Instructions.",
       "decisiones": [
         {
           "decision": "Contar analogías de auto, cable y traductor",
@@ -532,7 +693,7 @@
           "semana": "Día 5"
         }
       ],
-      "notas": "CIERRE MÓDULO 04: siguiente parada, cómo funciona n8n paso a paso y cómo se protegen los datos privados."
+      "notas": "CIERRE MÓDULO 04: siguiente parada, cómo funciona n8n paso a paso y cómo se protegen los datos privados. LÍMITE GA: hoy solo se soportan extensiones Instruction. Tools (MCP) y Hooks figuran como próximamente. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions y https://help.sap.com/docs/joule-studio/joule-studio/known-issues"
     }
   ],
   "terminos": [
@@ -543,6 +704,10 @@
     {
       "termino": "A2A",
       "definicion": "Traductor abierto (Agent-to-Agent) para que dos agentes colaboren."
+    },
+    {
+      "termino": "GA",
+      "definicion": "General Availability. Versión disponible para todos los clientes."
     }
   ]
 }

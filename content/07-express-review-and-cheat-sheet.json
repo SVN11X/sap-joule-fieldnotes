@@ -68,11 +68,11 @@
         {
           "valor": "1 intento",
           "etiqueta": "Gratis",
-          "evidencia": "Rinde antes del **31 dic 2026**",
+          "evidencia": "Cupón hasta **31 dic 2026**. Examen hasta **31 ene 2027**",
           "color": "teal"
         }
       ],
-      "notas": "FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/free-joule-studio . En las 24 h haces las prácticas Y el examen. La FAQ menciona 31 de diciembre de 2026 y también 31 de enero de 2027. Consejo seguro: rinde antes del 31 de diciembre de 2026. Si repruebas, el intento gratis se agota."
+      "notas": "FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/free-joule-studio . En las 24 h haces las prácticas Y el examen. PLAZOS: según la página de campaña (https://learning.sap.com/joule-studio-certification) reclama el cupón gratis hasta el 31 de diciembre de 2026 y completa la certificación hasta el 31 de enero de 2027. En More time to get certified, quien ya reclamó el cupón tiene hasta el 31 de enero de 2027 para rendir. Una respuesta de la FAQ gratis antigua aún dice 31 de diciembre y la página de campaña la extiende. No lo dejes para los últimos días. FUENTE OFICIAL: https://learning.sap.com/joule-studio-certification . Si repruebas, el intento gratis se agota y no puedes inscribirte otra vez. Desde el 1 de enero de 2027 puedes comprar un intento, y el intento gratis fallido no cuenta para tu límite de intentos pagados. Si apruebas, la insignia digital y el certificado aparecen en la sección Certification de tu perfil de SAP Learning. SIN CORREO: la FAQ de la campaña no envía correo de confirmación, la confirmación aparece en la página de inscripción. No necesitas subaccount personal de BTP ni suscripción a Joule Studio. Son dos actividades obligatorias: los ejercicios del Practice System y el examen por escenarios."
     },
     {
       "tipo": "hoja_de_ruta",
@@ -105,7 +105,41 @@
           "color": "verde"
         }
       ],
-      "notas": "SAP advierte: Complete all practice exercises and read the exam guidance in full before taking your exam. This is the single most common reason learners don't pass. Las tareas del examen reflejan lo que practicas en el sistema. Un avatar IA te pide mostrar los agentes que construiste y responde preguntas. Puede pedir compartir pantalla con el botón Share your screen junto a Start."
+      "notas": "SAP advierte: Complete all practice exercises and read the exam guidance in full before taking your exam. This is the single most common reason learners don't pass. Las tareas del examen reflejan lo que practicas en el sistema. Un avatar IA te pide mostrar los agentes que construiste y responde preguntas. Puede pedir compartir pantalla con el botón Share your screen junto a Start. RED DE EMPRESA: si el roleplay no carga, usa Wi-Fi de casa o datos móviles, o pide a TI permitir *.yoodli.ai y storage.googleapis.com. Fuente: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs"
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 2,
+      "subtema": "Día del examen",
+      "titular": "Tres reglas del [[día del examen]] que no debes olvidar",
+      "idea_clave": {
+        "etiqueta": "Cuenta atrás",
+        "texto": "Al pulsar **Start the Certification Exam** el reloj ya corre."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Entrar",
+          "titulo": "Micrófono sí",
+          "detalle": "Micrófono obligatorio, cámara opcional. Acepta cookies.",
+          "color_hex": "#0070F2",
+          "icono": "simulate"
+        },
+        {
+          "etiqueta": "Reloj",
+          "titulo": "Pausa no frena",
+          "detalle": "Pausar congela al avatar, no el reloj del examen.",
+          "color_hex": "#5D36FF",
+          "icono": "shield"
+        },
+        {
+          "etiqueta": "Enviar",
+          "titulo": "Save and view analysis",
+          "detalle": "Mira tu nota. Si aprobaste, envía.",
+          "color_hex": "#188918",
+          "icono": "accept"
+        }
+      ],
+      "notas": "FUENTE OFICIAL: FAQ de evaluación por escenarios https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs . Se inicia desde la página de certificación con Go to Certification Exam o desde el learning journey con Open. Entras con tu SAP Universal ID, sin otro registro. El menú Language está abajo a la izquierda de la vista previa del video. Si el avatar sale en otro idioma, reinicia por completo el navegador, deja el inglés como primer idioma preferido del navegador y borra la caché. Si sigue igual, crea un caso. Ayuda durante el examen: crea un caso con Service Category Scenario Based Assessment. PUNTAJE: la IA analiza la intención semántica, no palabras clave. Cada objetivo recibe de 1 (Insufficient) a 5 (Excellent). Explica con tus palabras y los términos oficiales. REINTENTO: la FAQ general dice que si repruebas y aún queda tiempo puedes reintentar de inmediato como un solo intento. La FAQ de la campaña gratuita dice que el intento fallido se consume. Confirma con soporte de SAP antes de confiar en el reintento. LIBRO ABIERTO: puedes usar SAP Help Portal, SAP Joule for Consultants y otras herramientas y recursos, como en un proyecto real. FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs"
     },
     {
       "tipo": "portadilla_capitulo",
@@ -143,7 +177,7 @@
           "color": "verde"
         }
       ],
-      "notas": "FUENTE OFICIAL: curso Introducing Joule Studio, lección Building Solutions with Joule Studio https://learning.sap.com/courses/introducing-joule-studio/building-solutions-with-joule-studio_d455289e-dc61-4a60-9a3e-a15b735130eb . Las seis etapas: Business Intent, PRD, Specification, Solution, Testing, Deployment."
+      "notas": "FUENTE OFICIAL: curso Introducing Joule Studio, lecciones Creating an AI Agent with Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e y Creating n8n Workflows in Joule Studio https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0 . Las seis etapas: Business Intent, PRD, Specification, Solution, Testing, Deployment. En el Idea Board de n8n se llaman Intent, Requirement, Specification, Solution, Testing, Deployment."
     },
     {
       "tipo": "antes_despues",
@@ -204,19 +238,19 @@
         {
           "etiqueta": "Palanca 2",
           "titulo": "Tools",
-          "detalle": "Añade las herramientas que puede usar.",
+          "detalle": "Añade herramientas. Aún no está en GA.",
           "color_hex": "#5D36FF",
           "icono": "puzzle"
         },
         {
           "etiqueta": "Palanca 3",
           "titulo": "Hooks",
-          "detalle": "Añade controles antes o después de actuar.",
+          "detalle": "Añade controles. Aún no está en GA.",
           "color_hex": "#188918",
           "icono": "shield"
         }
       ],
-      "notas": "Fuente: módulo 04 de este repositorio. Según una guía externa (no oficial, https://www.erpqna.com/sap-joule-studio-certification-c-jsd-build-then-defend/), crear un agente nuevo por defecto en vez de extender uno entregado por SAP es una forma común de perder puntos."
+      "notas": "Fuente: módulo 04 de este repositorio. Según una guía externa (no oficial, https://www.erpqna.com/sap-joule-studio-certification-c-jsd-build-then-defend/), crear un agente nuevo por defecto en vez de extender uno entregado por SAP es una forma común de perder puntos. LÍMITE GA: en el alcance de GA (General Availability) solo se admiten extensiones de tipo Instructions. Tools y Hooks llegan pronto y solo un administrador despliega una extensión. Si el avatar pregunta, explica el diseño y lo que GA soporta hoy. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
     },
     {
       "tipo": "tarjetas",
@@ -342,7 +376,7 @@
           "icono": "shield"
         }
       ],
-      "notas": "Fórmula del módulo 06. Ejemplo con María: C, evitar pagar USD 1,800 de más. A, extendí el agente SAP con una herramienta y un Hook. G, solo lectura y firma humana."
+      "notas": "Fórmula del módulo 06. Ejemplo con María: C, evitar pagar USD 1,800 de más. A, extendí el agente SAP con una herramienta y un Hook. G, solo lectura y firma humana. LÍMITE GA: en el alcance de GA (General Availability) solo se admiten extensiones de tipo Instructions. Tools y Hooks llegan pronto y solo un administrador despliega una extensión. Si el avatar pregunta, explica el diseño y lo que GA soporta hoy. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
     },
     {
       "tipo": "concepto_visual",
@@ -363,7 +397,11 @@
           "filas": [
             [
               "Reglas",
-              "24 h, 60 %, 1 intento, antes del 31 dic. Lee todo."
+              "24 h, 60 %, 1 intento. Cupón 31 dic, examen 31 ene. Lee todo."
+            ],
+            [
+              "Examen",
+              "Micrófono sí. La pausa no frena el reloj. Save and view analysis."
             ],
             [
               "Etapas",
@@ -375,7 +413,7 @@
             ],
             [
               "Extender",
-              "Instructions, Tools y Hooks antes de crear."
+              "Instructions hoy en GA. Tools y Hooks pronto."
             ],
             [
               "Conectar",
@@ -399,7 +437,7 @@
         }
       ],
       "hallazgo": "respondes en tres frases cortas.",
-      "notas": "Imprime esta lámina. Resume todo el repaso en una página."
+      "notas": "Imprime esta lámina. Resume todo el repaso en una página. Fila Examen: FAQ oficial https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs LÍMITE GA: en el alcance de GA (General Availability) solo se admiten extensiones de tipo Instructions. Tools y Hooks llegan pronto y solo un administrador despliega una extensión. Si el avatar pregunta, explica el diseño y lo que GA soporta hoy. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
     },
     {
       "tipo": "repaso",
@@ -449,7 +487,7 @@
         },
         {
           "letra": "C",
-          "texto": "Pedir el cupón antes de diciembre."
+          "texto": "Dejar el examen para el último día."
         },
         {
           "letra": "D",
@@ -477,12 +515,12 @@
           "semana": "En las 24 h"
         },
         {
-          "decision": "Ensaya C-A-G en voz alta y rinde antes del 31 dic",
+          "decision": "Ensaya C-A-G en voz alta y rinde antes del 31 ene",
           "responsable": "Tú",
           "semana": "Examen"
         }
       ],
-      "notas": "Alternativa sin IA: video grabado (.mp4, menos de 1,000 MB, pantalla y audio), solo en inglés, revisado por personas, resultado en hasta 20 días hábiles. El roleplay con IA está disponible en español. Requisito previo: SAP Universal ID con dos correos distintos."
+      "notas": "Alternativa sin IA: video grabado (.mp4, menos de 1,000 MB, pantalla y audio), solo en inglés, revisado por personas, resultado en hasta 20 días hábiles. Cómo grabar: en Mac con Shift + Command + 5, en Windows con Microsoft Clipchamp. Si pesa más de 1,000 MB, exporta de nuevo en 720p. Haz una grabación corta de prueba y no esperes al final del plazo para subir. FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/free-joule-studio El roleplay con IA está disponible en español. Requisito previo: SAP Universal ID con dos correos distintos."
     }
   ],
   "terminos": [
@@ -505,6 +543,10 @@
     {
       "termino": "LeanIX",
       "definicion": "SAP LeanIX da contexto del paisaje de sistemas para validar soluciones."
+    },
+    {
+      "termino": "GA",
+      "definicion": "General Availability. Versión disponible para todos los clientes."
     }
   ]
 }
