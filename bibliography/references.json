@@ -615,6 +615,56 @@
       "source": "SAP Learning",
       "url": "https://learning.sap.com/courses/exploring-sap-business-ai-platform-architecture/exploring-the-govern-pillar-of-sap-business-ai-platform_bf774289-5b2b-4f21-8be6-3b72e0f919d0",
       "apa": "SAP SE. (2026). Exploring the Govern Pillar of SAP Business AI Platform [Lesson in Exploring SAP Business AI Platform Architecture]. SAP Learning. https://learning.sap.com/courses/exploring-sap-business-ai-platform-architecture/exploring-the-govern-pillar-of-sap-business-ai-platform_bf774289-5b2b-4f21-8be6-3b72e0f919d0"
+    },
+    {
+      "id": "sap-learning-cjsd-announcement",
+      "type": "blog-post",
+      "author": "DianaRoesner",
+      "year": 2026,
+      "title": "Introducing Joule Studio Certification: Build real-world AI Skills. Practice. Prove What You Can Do.",
+      "source": "SAP Community, SAP Learning Blog",
+      "url": "https://community.sap.com/t5/sap-learning-blog-posts/introducing-joule-studio-certification-build-real-world-ai-skills-practice/ba-p/14511559",
+      "apa": "DianaRoesner. (2026). Introducing Joule Studio Certification: Build real-world AI Skills. Practice. Prove What You Can Do. [Blog post]. SAP Community, SAP Learning Blog. https://community.sap.com/t5/sap-learning-blog-posts/introducing-joule-studio-certification-build-real-world-ai-skills-practice/ba-p/14511559"
+    },
+    {
+      "id": "community-qa-agent-catalog-task-3",
+      "type": "forum-post",
+      "author": "NgEQPL",
+      "year": 2026,
+      "title": "Certification Joule Studio - Practice System - Agent Catalog Not Loading - Task 3 Blocked",
+      "source": "SAP Community, SAP Learning Q&A",
+      "url": "https://community.sap.com/t5/sap-learning-q-a/certification-joule-studio-practice-system-agent-catalog-not-loading-task-3/qaq-p/14540586",
+      "apa": "NgEQPL. (2026). Certification Joule Studio - Practice System - Agent Catalog Not Loading - Task 3 Blocked [Online forum post]. SAP Community, SAP Learning Q&A. https://community.sap.com/t5/sap-learning-q-a/certification-joule-studio-practice-system-agent-catalog-not-loading-task-3/qaq-p/14540586"
+    },
+    {
+      "id": "community-qa-missing-develop-icon",
+      "type": "forum-post",
+      "author": "Kowsalya_C-08",
+      "year": 2026,
+      "title": "Missing </> (Develop) Icon in Joule Work – C_JSD Practice System (Case 5000486089)",
+      "source": "SAP Community, SAP Learning Q&A",
+      "url": "https://community.sap.com/t5/sap-learning-q-a/missing-lt-gt-develop-icon-in-joule-work-c-jsd-practice-system-case/qaq-p/14544444",
+      "apa": "Kowsalya_C-08. (2026). Missing </> (Develop) Icon in Joule Work – C_JSD Practice System (Case 5000486089) [Online forum post]. SAP Community, SAP Learning Q&A. https://community.sap.com/t5/sap-learning-q-a/missing-lt-gt-develop-icon-in-joule-work-c-jsd-practice-system-case/qaq-p/14544444"
+    },
+    {
+      "id": "community-qa-another-certification",
+      "type": "forum-post",
+      "author": "bellabella",
+      "year": 2026,
+      "title": "Cannot start certification exam: \"Another Certification in progress\" error",
+      "source": "SAP Community, SAP Learning Q&A",
+      "url": "https://community.sap.com/t5/sap-learning-q-a/cannot-start-certification-exam-quot-another-certification-in-progress-quot/qaq-p/14541729",
+      "apa": "bellabella. (2026). Cannot start certification exam: \"Another Certification in progress\" error [Online forum post]. SAP Community, SAP Learning Q&A. https://community.sap.com/t5/sap-learning-q-a/cannot-start-certification-exam-quot-another-certification-in-progress-quot/qaq-p/14541729"
+    },
+    {
+      "id": "community-qa-roleplay-error",
+      "type": "forum-post",
+      "author": "Usc1",
+      "year": 2026,
+      "title": "Unable to access SAP C_JSD Certification Exam – AI Avatar Roleplay Technical Error-24H end today",
+      "source": "SAP Community, Technology Q&A",
+      "url": "https://community.sap.com/t5/technology-q-a/unable-to-access-sap-c-jsd-certification-exam-ai-avatar-roleplay-technical/qaq-p/14540782",
+      "apa": "Usc1. (2026). Unable to access SAP C_JSD Certification Exam – AI Avatar Roleplay Technical Error-24H end today [Online forum post]. SAP Community, Technology Q&A. https://community.sap.com/t5/technology-q-a/unable-to-access-sap-c-jsd-certification-exam-ai-avatar-roleplay-technical/qaq-p/14540782"
     }
   ]
 }

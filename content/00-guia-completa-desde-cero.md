@@ -58,6 +58,7 @@ Esta guía acompaña a las **7 presentaciones interactivas** en `decks/*.pptx`. 
    - **Bloque 2 (preguntas 9 a 16):** Tu Ejercicio Práctico 2 (Extensión de agente estándar SAP: Instructions, MCP Tools, Hooks, n8n y SAP Task Center. En la versión GA solo están disponibles las Instructions).
    - **Bloque 3 (preguntas 17 a 24):** Conceptos sobre **SAP Business AI**, **SAP Autonomous Enterprise**, **SAP AI Agent Hub**, **A2A**, **MCP**, **read-only**, **logs** y **human-in-the-loop**.
 16. **Si apruebas:** el resultado del examen por escenario suele aparecer apenas lo envías. La **insignia digital** y el **certificado** aparecen en la sección **Certification** de tu perfil de SAP Learning, y puedes verificar y compartir la insignia. La certificación vale como cualquier otra de SAP y la conservas cuando termina la campaña. Desde su paso al portafolio comercial se aplican las reglas de **Stay Certified**, el programa de SAP para mantener vigente una certificación.
+17. **Qué evalúa, según el anuncio oficial de SAP Learning:** cuatro áreas. **Intent-based development** (convertir una idea de negocio en un agente desplegable con lenguaje natural), **crear y extender agentes** (propios o de una línea de negocio), **contexto de negocio** (anclar el agente en datos y procesos de SAP) y **despliegue y ciclo de vida** (gestionar, probar y desplegar agentes y skills).
 
 ## 4. El flujo oficial de 6 etapas y los 5 tipos de pruebas mock
 
