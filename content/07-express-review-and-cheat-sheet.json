@@ -89,7 +89,7 @@
         {
           "fase": "2. Agente",
           "horizonte": "Si lo pide",
-          "entregable": "Crea tu **agente propio**.",
+          "entregable": "Crea tu **agente** y pruébalo con mock.",
           "color": "teal"
         },
         {
@@ -105,7 +105,7 @@
           "color": "verde"
         }
       ],
-      "notas": "SAP advierte: Complete all practice exercises and read the exam guidance in full before taking your exam. This is the single most common reason learners don't pass. Las tareas del examen reflejan lo que practicas en el sistema. Un avatar IA te pide mostrar los agentes que construiste y responde preguntas. Puede pedir compartir pantalla con el botón Share your screen junto a Start. RED DE EMPRESA: si el roleplay no carga, usa Wi-Fi de casa o datos móviles, o pide a TI permitir *.yoodli.ai y storage.googleapis.com. Fuente: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs CUÁNDO EMPEZAR: abre el Practice System de lunes a miércoles. El soporte atiende solo de lunes a viernes, y en diciembre de 2026 quienes tuvieron una falla en fin de semana esperaron unos 2 días. Fuente de la comunidad: https://community.sap.com/t5/sap-learning-q-a/certification-joule-studio-practice-system-agent-catalog-not-loading-task-3/qaq-p/14540586"
+      "notas": "SAP advierte: Complete all practice exercises and read the exam guidance in full before taking your exam. This is the single most common reason learners don't pass. Las tareas del examen reflejan lo que practicas en el sistema. Un avatar IA te pide mostrar los agentes que construiste y responde preguntas. Puede pedir compartir pantalla con el botón Share your screen junto a Start. RED DE EMPRESA: si el roleplay no carga, usa Wi-Fi de casa o datos móviles, o pide a TI permitir *.yoodli.ai y storage.googleapis.com. Fuente: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs CUÁNDO EMPEZAR: abre el Practice System de lunes a miércoles. El soporte atiende solo de lunes a viernes, y en diciembre de 2026 quienes tuvieron una falla en fin de semana esperaron unos 2 días. Fuente de la comunidad: https://community.sap.com/t5/sap-learning-q-a/certification-joule-studio-practice-system-agent-catalog-not-loading-task-3/qaq-p/14540586 NO DESPLIEGUES SI NO TE LO PIDEN: dos personas que aprobaron en 2026 coinciden. El examen corre tu agente con datos mock, así que construye, prueba y para ahí. Una de ellas desplegó por iniciativa propia y perdió horas con errores de permisos de IAS (el servicio de inicio de sesión de SAP) que el examen no mide. Fuentes de la comunidad: https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-i-passed-the-sap-certified-joule-studio-developer-exam-c-jsd-a-complete/ba-p/14523593 y https://community.sap.com/t5/artificial-intelligence-blogs-posts/i-passed-the-sap-joule-studio-developer-exam-here-s-what-i-wish-i-d-known/ba-p/14517312"
     },
     {
       "tipo": "tarjetas",
