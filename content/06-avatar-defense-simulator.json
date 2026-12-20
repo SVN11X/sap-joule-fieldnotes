@@ -290,6 +290,40 @@
     {
       "tipo": "tarjetas",
       "capitulo": 1,
+      "subtema": "Plan B en el Practice System",
+      "titular": "Si el [[Practice System]] se traba, abre un caso y sigue",
+      "idea_clave": {
+        "etiqueta": "Antes de entrar",
+        "texto": "Ten a mano el **SAP Learning Help Center** y empieza un **día hábil**."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "1. Task 3 bloqueada",
+          "titulo": "Failed to load agents",
+          "detalle": "Abre un caso y pide a Joule la extensión por chat.",
+          "color_hex": "#0070F2",
+          "icono": "puzzle"
+        },
+        {
+          "etiqueta": "2. Sin Develop",
+          "titulo": "Error 403",
+          "detalle": "Te falta el rol de desarrollador. Abre un caso enseguida.",
+          "color_hex": "#5D36FF",
+          "icono": "shield"
+        },
+        {
+          "etiqueta": "3. Examen trabado",
+          "titulo": "Roleplay sin cargar",
+          "detalle": "Abre un caso con la categoría Scenario Based Assessment.",
+          "color_hex": "#188918",
+          "icono": "refresh"
+        }
+      ],
+      "notas": "PLAN B CONTADO POR LA COMUNIDAD (SAP Learning Q&A, diciembre de 2026). No es una regla oficial. TASK 3: el Practice System pide abrir el Agent Catalog y extender el Financial Closing Assistant. Si el catálogo muestra Failed to load agents, o Joule responde con un error 502 al buscar agentes extensibles, abre un caso de inmediato. Algunas personas avanzaron escribiendo en la caja de texto del diálogo New que querían extender el Financial Closing Assistant, y Joule armó los archivos sin el catálogo. A otras Joule se negó, y nadie confirmó si el examen acepta una extensión hecha así. En ese hilo Joule anunció los archivos extension.yaml y asset.yaml. SIN DEVELOP: si falta el ícono Develop en Joule Work y la ruta de construcción responde 403, a tu usuario de práctica le falta el role collection de desarrollador y solo soporte puede asignarlo. OTRO EXAMEN EN CURSO: si al iniciar el examen aparece Another certification in progress, abre un caso. Una persona contó que soporte lo resolvió. ROLEPLAY: si al elegir el avatar aparece An error occurred, abre un caso con la categoría Scenario Based Assessment. Fuentes de la comunidad: https://community.sap.com/t5/sap-learning-q-a/certification-joule-studio-practice-system-agent-catalog-not-loading-task-3/qaq-p/14540586 https://community.sap.com/t5/sap-learning-q-a/missing-lt-gt-develop-icon-in-joule-work-c-jsd-practice-system-case/qaq-p/14544444 https://community.sap.com/t5/sap-learning-q-a/cannot-start-certification-exam-quot-another-certification-in-progress-quot/qaq-p/14541729 https://community.sap.com/t5/technology-q-a/unable-to-access-sap-c-jsd-certification-exam-ai-avatar-roleplay-technical/qaq-p/14540782"
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 1,
       "subtema": "Después del examen",
       "titular": "Si apruebas recibes tu [[insignia]], si repruebas activas el [[plan B]]",
       "idea_clave": {
