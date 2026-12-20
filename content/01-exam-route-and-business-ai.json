@@ -279,16 +279,16 @@
           "titulo": "3. Joule Agents",
           "icon_type": "category",
           "icon_id": "authorization-management",
-          "detalle": "Hacen tareas **especializadas** del flujo."
+          "detalle": "Un **LoB Agent** de SAP hace tareas de un área."
         },
         {
           "titulo": "4. Joule Studio",
           "icon_type": "category",
           "icon_id": "document-grounding",
-          "detalle": "Taller para **crear** o ampliar agentes."
+          "detalle": "Taller para crear un **Custom Agent** o ampliar otros."
         }
       ],
-      "notas": "LA FAMILIA JOULE: Joule es la marca general de IA de SAP. Joule Work es el espacio de trabajo del usuario, donde las personas de negocio usan las capacidades de IA en lenguaje natural. Joule Assistants usan contexto de negocio y de rol para coordinar a los Joule Agents y apoyar procesos complejos. Joule Agents realizan tareas especializadas dentro de los flujos de trabajo. Joule Studio es el entorno de desarrollo para crear agentes propios y para extender los agentes entregados por SAP. Diferencia clave para el examen: un Assistant coordina, un Agent ejecuta una tarea especializada. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Introducing Joule Studio https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813 DATO OFICIAL DEL DIAGRAMA: Joule Work es \"one place to direct the business\", un espacio independiente para ejecutar flujos de toda la empresa entre sistemas SAP y no SAP. Se conecta con los Joule Assistants, que usan el contexto profundo de rol y proceso para coordinar varios Joule Agents. Los Joule Agents son agentes con experiencia profunda en procesos de negocio. Joule Studio crea agentes propios y extiende los agentes de SAP sin tocar el clean core. SAP aclara que su diagrama mezcla estructura actual y visionaria. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813"
+      "notas": "LA FAMILIA JOULE: Joule es la marca general de IA de SAP. Joule Work es el espacio de trabajo del usuario, donde las personas de negocio usan las capacidades de IA en lenguaje natural. Joule Assistants usan contexto de negocio y de rol para coordinar a los Joule Agents y apoyar procesos complejos. Joule Agents realizan tareas especializadas dentro de los flujos de trabajo. Joule Studio es el entorno de desarrollo para crear agentes propios y para extender los agentes entregados por SAP. Diferencia clave para el examen: un Assistant coordina, un Agent ejecuta una tarea especializada. FUENTE OFICIAL: SAP Learning, curso Introducing Joule Studio, lección Introducing Joule Studio https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813 DATO OFICIAL DEL DIAGRAMA: Joule Work es \"one place to direct the business\", un espacio independiente para ejecutar flujos de toda la empresa entre sistemas SAP y no SAP. Se conecta con los Joule Assistants, que usan el contexto profundo de rol y proceso para coordinar varios Joule Agents. Los Joule Agents son agentes con experiencia profunda en procesos de negocio. Joule Studio crea agentes propios y extiende los agentes de SAP sin tocar el clean core. SAP aclara que su diagrama mezcla estructura actual y visionaria. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813 TIPOS DE AGENTE SEGÚN EL GLOSARIO DE LA AYUDA DE SAP: un Custom Agent se construye desde cero en Joule Studio para un reto que ningún agente de SAP cubre. Un LoB Agent (Line of Business) lo entrega SAP para un área de negocio, por ejemplo el AP Invoice Agent. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/key-concepts"
     },
     {
       "tipo": "portadilla_capitulo",
@@ -586,7 +586,7 @@
           "icono": "chain-link"
         }
       ],
-      "notas": "DIAGRAMA OFICIAL DE LA LECCIÓN. Build: Joule Studio, herramientas de desarrollo como n8n, Vercel, VS Code, Claude Code y Cursor, y SAP Integration Suite. Contextualize & Reason: SAP Knowledge Graph sobre datos de negocio y conocimiento de procesos e industria, modelos SAP y no SAP (SAP, Anthropic, OpenAI, Mistral, Cohere, Perplexity y más), SAP Business Data Cloud y un Business Data Fabric SAP y no SAP (SAP, Databricks, Microsoft, Google Cloud, Snowflake). Govern: SAP AI Agent Hub, Value Realization, Joule Studio Runtime e Identity, Access, Security. Si el examen usa un juego de nombres, reconoce el otro. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/what-is-the-sap-business-ai-platform_a4cb3085-5c53-48fc-8323-9cec86b4a95e\n\nGLOSARIO DE LA LÁMINA: VS Code: Visual Studio Code, un editor de código."
+      "notas": "DIAGRAMA OFICIAL DE LA LECCIÓN. Build: Joule Studio, herramientas de desarrollo como n8n, Vercel, VS Code, Claude Code y Cursor, y SAP Integration Suite. Contextualize & Reason: SAP Knowledge Graph sobre datos de negocio y conocimiento de procesos e industria, modelos SAP y no SAP (SAP, Anthropic, OpenAI, Mistral, Cohere, Perplexity y más), SAP Business Data Cloud y un Business Data Fabric SAP y no SAP (SAP, Databricks, Microsoft, Google Cloud, Snowflake). Govern: SAP AI Agent Hub, Value Realization, Joule Studio Runtime e Identity, Access, Security. Si el examen usa un juego de nombres, reconoce el otro. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/what-is-the-sap-business-ai-platform_a4cb3085-5c53-48fc-8323-9cec86b4a95e DETALLE DEL PILAR GOVERN (lección Exploring the Govern Pillar): sus componentes son SAP AI Agent Hub, Joule Studio Runtime, SAP Signavio (para medir el valor logrado) y SAP Cloud Identity Services. Fases del ciclo de vida de un agente: Plan & Build, Discover & Provision, Observe & Analyze, Secure & Govern, Optimize & Decommission. El caso Autonomous Anarchy at OmniGoods Retail muestra cuatro áreas ignoradas: repositorio de agentes, runtime, observabilidad y gobierno de agentes. FUENTE OFICIAL: https://learning.sap.com/courses/exploring-sap-business-ai-platform-architecture/exploring-the-govern-pillar-of-sap-business-ai-platform_bf774289-5b2b-4f21-8be6-3b72e0f919d0\n\nGLOSARIO DE LA LÁMINA: VS Code: Visual Studio Code, un editor de código."
     },
     {
       "tipo": "tarjetas",
@@ -683,12 +683,12 @@
         {
           "etiqueta": "Partituras",
           "titulo": "Estándares",
-          "detalle": "Conecta herramientas y agentes abiertos.",
+          "detalle": "MCP conecta herramientas y A2A conecta agentes.",
           "color_hex": "#07838F",
           "icono": "chain-link"
         }
       ],
-      "notas": "BLOQUE 3 DEL EXAMEN, SEGÚN UN REPORTE DE LA COMUNIDAD (no es información oficial de SAP): un aprobado contó que el tercer bloque de preguntas conceptuales menciona el concepto SAP Autonomous Enterprise. Explícalo como una empresa donde aplicaciones, datos semánticos y redes de agentes gobernados resuelven procesos de punta a punta con supervisión humana. DIAGRAMA OFICIAL, CAPA SUPERIOR: Joule va encima de SAP Autonomous Suite, que reúne SAP Autonomous Domains (Finance, Spend, SCM, HCM, CX, Industry AI), Partner Agents y Third-party AI Agents. Se conectan a la plataforma mediante un Agent Gateway. La plataforma ofrece una experiencia coherente para la IA integrada en SAP S/4HANA, SAP SuccessFactors y otras aplicaciones, y para agentes propios. Gestiona varios LLM, orquesta flujos de IA y mantiene una sola fuente de verdad de los datos. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/what-is-the-sap-business-ai-platform_a4cb3085-5c53-48fc-8323-9cec86b4a95e"
+      "notas": "BLOQUE 3 DEL EXAMEN, SEGÚN UN REPORTE DE LA COMUNIDAD (no es información oficial de SAP): un aprobado contó que el tercer bloque de preguntas conceptuales menciona el concepto SAP Autonomous Enterprise. Explícalo como una empresa donde aplicaciones, datos semánticos y redes de agentes gobernados resuelven procesos de punta a punta con supervisión humana. DIAGRAMA OFICIAL, CAPA SUPERIOR: Joule va encima de SAP Autonomous Suite, que reúne SAP Autonomous Domains (Finance, Spend, SCM, HCM, CX, Industry AI), Partner Agents y Third-party AI Agents. Se conectan a la plataforma mediante un Agent Gateway. La plataforma ofrece una experiencia coherente para la IA integrada en SAP S/4HANA, SAP SuccessFactors y otras aplicaciones, y para agentes propios. Gestiona varios LLM, orquesta flujos de IA y mantiene una sola fuente de verdad de los datos. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/what-is-the-sap-business-ai-platform_a4cb3085-5c53-48fc-8323-9cec86b4a95e CONCEPTOS QUE PUEDEN PREGUNTAR. SAP AI Agent Hub forma parte de SAP LeanIX y es un registro independiente del proveedor para agentes de IA, LLMs y servidores MCP. Funciones: AI Registry, Evaluation & Verification, Identity & Access Control (solo los servidores MCP verificados se pueden llamar en flujos de producción), Observability, Agent Mining y Organization Chart & Skill Mapping (con SAP SuccessFactors). Con SAP Signavio recomienda agentes para procesos. FUENTE OFICIAL: https://learning.sap.com/courses/boosting-ai-driven-business-transformation-with-joule-agents/managing-ai-agents-using-ai-agent-hub MCP VS A2A: MCP lo desarrolló Anthropic y da a un agente acceso a herramientas y datos. A2A es un protocolo abierto desarrollado por Google Cloud con SAP y permite que varios agentes se comuniquen, coordinen y deleguen. En A2A hay un agente cliente y un agente remoto, con cuatro capacidades: Capability Discovery (cada agente publica un Agent Card en JSON), Task Management (tareas con ciclo de vida, el resultado se llama artifact), Collaboration and Messaging y User Experience Negotiation. Joule es el orquestador central. Las peticiones de agentes externos entran por el Agent Hub y los agentes SAP nunca se exponen directamente, es el patrón Agent-to-Orchestrator (A2O). FUENTE OFICIAL: https://learning.sap.com/courses/boosting-ai-driven-business-transformation-with-joule-agents/enabling-interoperability-for-ai-agents"
     },
     {
       "tipo": "capas",
@@ -721,10 +721,10 @@
           "titulo": "4. SAP HANA Cloud",
           "icon_type": "category",
           "icon_id": "document-grounding",
-          "detalle": "Guarda **vectores**, **Knowledge Graph** y memoria."
+          "detalle": "Guarda **vectores** y datos del **Knowledge Graph**."
         }
       ],
-      "notas": "PREGUNTA CONCEPTUAL BLOQUE 3: si el avatar pregunta qué corre debajo de Joule Studio, explica que Joule Studio se apoya en SAP AI Core, Generative AI Hub (acceso seguro a modelos y orquestación), SAP AI Launchpad (gestión) y SAP HANA Cloud (vectores, Knowledge Graph y memoria)."
+      "notas": "PREGUNTA CONCEPTUAL BLOQUE 3: si el avatar pregunta qué corre debajo de Joule Studio, explica que Joule Studio se apoya en SAP AI Core, Generative AI Hub (acceso seguro a modelos y orquestación), SAP AI Launchpad (gestión) y SAP HANA Cloud (vectores y datos del Knowledge Graph como base de datos de la plataforma). CORRECCIÓN DE MEMORIA: la memoria de los agentes de Joule Studio no vive en SAP HANA Cloud. Según la Ayuda de SAP, el estado de la conversación se guarda en la memoria del proceso, un reinicio la borra, en esta versión no hay persistencia en un almacén externo y Known Issues dice que la memoria es limitada. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-memory"
     },
     {
       "tipo": "quiz",
@@ -961,6 +961,22 @@
     {
       "termino": "LLM",
       "definicion": "Modelo de lenguaje grande que redacta y razona dentro del entorno seguro SAP."
+    },
+    {
+      "termino": "Custom Agent",
+      "definicion": "Agente que construyes desde cero en Joule Studio para un reto que ningún agente de SAP cubre."
+    },
+    {
+      "termino": "LoB Agent",
+      "definicion": "Agente que SAP entrega para un área de negocio, por ejemplo el AP Invoice Agent."
+    },
+    {
+      "termino": "MCP",
+      "definicion": "Model Context Protocol, creado por Anthropic, da a un agente acceso a herramientas y datos."
+    },
+    {
+      "termino": "A2A",
+      "definicion": "Agent-to-Agent, protocolo abierto para que varios agentes se comuniquen, coordinen y deleguen."
     }
   ]
 }
