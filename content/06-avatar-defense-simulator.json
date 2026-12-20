@@ -101,7 +101,7 @@
         {
           "etiqueta": "3. Estado exacto",
           "titulo": "Draft o Deploy",
-          "detalle": "Si la tarea no pide Deploy, prueba con mock y déjalo en Draft.",
+          "detalle": "Si no piden Deploy, déjalo en Draft.",
           "color_hex": "#188918",
           "icono": "accept"
         }
