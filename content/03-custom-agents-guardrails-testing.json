@@ -188,41 +188,41 @@
       "tipo": "codigo_paso",
       "capitulo": 2,
       "subtema": "Plantilla lista",
-      "titular": "Copia esta [[plantilla de 5 bloques]] para blindar tu system prompt",
+      "titular": "Copia esta [[plantilla de 6 bloques]] para blindar tu system prompt",
       "progreso": {
         "actual": 4,
         "total": 8
       },
       "archivo": "system-prompt-ganador.txt",
       "lineas": [
-        "ROL: Analista de revision de facturas en Finanzas.",
-        "PASOS: 1) Leer factura. 2) Revisar PDF. 3) Calcular diferencia.",
-        "DATOS: Si falta un dato, responde No encontrado.",
-        "LIMITES: Solo lectura. Rechaza temas fuera de facturas.",
-        "ESCALAR: Si supera USD 500, pedir aprobacion humana.",
-        "FORMATO: Resumen, monto, clausula PDF y accion."
+        "ROL Y META: Revisar facturas y detectar cobros extra.",
+        "CONTEXTO: Lo usa la jefa de Finanzas antes de aprobar pagos.",
+        "DATOS: Lee facturas por MCP. Si falta un dato, di No encontrado.",
+        "REGLAS: Solo lectura. Si supera USD 500, pide aprobacion humana.",
+        "FUERA DE ALCANCE: Rechaza otros temas y deriva a Finanzas.",
+        "FORMATO: Resumen, monto, dato SAP usado y accion."
       ],
       "focos": [
         {
           "desde": 1,
           "hasta": 2,
-          "titulo": "Rol y pasos",
-          "detalle": "Dice quién es y el orden exacto de trabajo."
+          "titulo": "Rol y contexto",
+          "detalle": "Dice para qué sirve, quién lo usa y qué está en juego."
         },
         {
           "desde": 3,
           "hasta": 5,
           "titulo": "Guardrails claros",
-          "detalle": "Prohíbe inventar, fija solo lectura y escalamiento."
+          "detalle": "Fija datos, solo lectura, escalamiento y rechazo."
         },
         {
           "desde": 6,
           "hasta": 6,
           "titulo": "Salida ordenada",
-          "detalle": "Obliga a citar siempre la evidencia del PDF."
+          "detalle": "Obliga a citar el dato de SAP que usó."
         }
       ],
-      "notas": "PLANTILLA REAL DE EXAMEN: cuando el avatar te diga muéstrame dónde están tus guardrails y tu sección Out of Scope, abres estas instrucciones y señalas las líneas 3, 4 y 5."
+      "notas": "PLANTILLA REAL DE EXAMEN: cuando el avatar te diga muéstrame dónde están tus guardrails y tu sección Out of Scope, abres estas instrucciones y señalas las líneas 3, 4 y 5. SEIS PARTES: un aprobado recomienda rol y meta, contexto de negocio, datos y herramientas, reglas, fuera de alcance con adónde derivar al usuario, y formato de salida. Fuente de la comunidad: https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-i-passed-the-sap-certified-joule-studio-developer-exam-c-jsd-a-complete/ba-p/14523593 SIN PDF: hoy Joule Studio no admite Document Grounding ni adjuntos en el flujo web, así que el agente lee los datos de SAP con herramientas MCP. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/known-issues"
     },
     {
       "tipo": "laboratorio_prompt",
@@ -259,7 +259,7 @@
         },
         {
           "etiqueta": "Con solo lectura",
-          "config": "Plantilla 5 bloques + PDF",
+          "config": "Plantilla de 6 bloques",
           "salida": "Sin permiso de pago. Cláusula 4.2 exige jefe.",
           "efecto": "preciso"
         },
@@ -477,7 +477,7 @@
         {
           "fase": "3. Prompt y MCP",
           "horizonte": "Minutos 75 a 130",
-          "entregable": "Fijar **5 bloques**, **Out of Scope** y herramientas **MCP**.",
+          "entregable": "Fijar **6 bloques**, **Out of Scope** y herramientas **MCP**.",
           "color": "indigo"
         },
         {
@@ -487,7 +487,7 @@
           "color": "verde"
         }
       ],
-      "notas": "EJEMPLO CONTADO POR LA COMUNIDAD, NO ES EL ENUNCIADO OFICIAL. SAP advierte que saltarse los ejercicios o la guía del examen es la causa más común de reprobar: lee y sigue las instrucciones de tu Practice System completas. EJERCICIO PRÁCTICO 1 TÍPICO (Customer Billing Review Agent): crear agente conversacional con Quick Create, comparar factura y contrato, aplicar guardrails de solo lectura, ejecutar pruebas con datos mock, validar logs INFO/WARN/ERROR y respetar si la consigna exige dejarlo en Draft o Deploy. NOMBRES OFICIALES: Quick Create es una casilla del diálogo de creación, y después de Create Joule Studio guía por Intent, Requirements y Specification. La prueba antes de publicar se hace con Test Solution y Preview with Mock Data, y Draft es el estado de una solución sin publicar. Las guías de la comunidad llaman sandbox a esa prueba, pero ninguna fuente oficial usa esa palabra. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e y https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0 ESCALERA OFICIAL DE PRUEBAS: Develop > Testing (Test Solution), Develop > Preview (chat, Traces y Logs), Deploy al Sandbox y esperar el estado Running, Manage > Try, y Joule Conversations en un New Chat. Sandbox es un término oficial de SAP. AVISO SOBRE PDF: hoy no puedes contar con subir un PDF en Joule Studio, así que no prometas ese paso. El enunciado de tu Practice System siempre manda. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/testing y https://help.sap.com/docs/joule-studio/joule-studio/deploying-to-sandbox"
+      "notas": "EJEMPLO CONTADO POR LA COMUNIDAD, NO ES EL ENUNCIADO OFICIAL. SAP advierte que saltarse los ejercicios o la guía del examen es la causa más común de reprobar: lee y sigue las instrucciones de tu Practice System completas. EJERCICIO PRÁCTICO 1 TÍPICO (Customer Billing Review Agent): crear agente conversacional con Quick Create, comparar factura y contrato, aplicar guardrails de solo lectura, ejecutar pruebas con datos mock, validar logs INFO/WARN/ERROR y respetar si la consigna exige dejarlo en Draft o Deploy. Si la consigna no pide Deploy, no despliegues: dos personas que aprobaron dicen que el examen corre tu agente con datos mock, y una perdió horas con errores de permisos de IAS por desplegar. NOMBRES OFICIALES: Quick Create es una casilla del diálogo de creación, y después de Create Joule Studio guía por Intent, Requirements y Specification. La prueba antes de publicar se hace con Test Solution y Preview with Mock Data, y Draft es el estado de una solución sin publicar. Las guías de la comunidad llaman sandbox a esa prueba, pero ninguna fuente oficial usa esa palabra. FUENTE OFICIAL: https://learning.sap.com/courses/introducing-joule-studio/creating-an-ai-agent-with-joule-studio_ddd497ad-d762-41a7-848d-59b84b79cc7e y https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0 ESCALERA OFICIAL DE PRUEBAS: Develop > Testing (Test Solution), Develop > Preview (chat, Traces y Logs), Deploy al Sandbox y esperar el estado Running, Manage > Try, y Joule Conversations en un New Chat. Sandbox es un término oficial de SAP. AVISO SOBRE PDF: hoy no puedes contar con subir un PDF en Joule Studio, así que no prometas ese paso. El enunciado de tu Practice System siempre manda. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/testing y https://help.sap.com/docs/joule-studio/joule-studio/deploying-to-sandbox"
     },
     {
       "tipo": "repaso",
@@ -587,7 +587,7 @@
       "conclusion": "Tu agente combina [[solo lectura]], datos por [[MCP]], cinco pruebas falsas y logs [[INFO]], WARN y ERROR claros.",
       "decisiones": [
         {
-          "decision": "Practicar la plantilla de 5 bloques en un prompt",
+          "decision": "Practicar la plantilla de 6 bloques en un prompt",
           "responsable": "Tu práctica",
           "semana": "Día 3"
         },
