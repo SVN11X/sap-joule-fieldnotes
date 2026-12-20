@@ -391,12 +391,12 @@
         {
           "etiqueta": "15 segundos",
           "titulo": "G: Guardrails",
-          "detalle": "Lo blindé con solo lectura, PDF y firma humana.",
+          "detalle": "Lo blindé con solo lectura, Out of Scope y firma humana.",
           "color_hex": "#188918",
           "icono": "shield"
         }
       ],
-      "notas": "PRACTICA EN VOZ ALTA: 45 segundos bastan para dar una respuesta de puntaje perfecto sin divagar. LÍMITE GA: en el alcance de GA (General Availability) solo se admiten extensiones de tipo Instructions. Tools y Hooks llegan pronto y solo un administrador despliega una extensión. Si el avatar pregunta, explica el diseño y lo que GA soporta hoy. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
+      "notas": "PRACTICA EN VOZ ALTA: 45 segundos bastan para dar una respuesta de puntaje perfecto sin divagar. LÍMITE GA: en el alcance de GA (General Availability) solo se admiten extensiones de tipo Instructions. Tools y Hooks llegan pronto y solo un administrador despliega una extensión. Si el avatar pregunta, explica el diseño y lo que GA soporta hoy. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions CONSEJOS DE QUIENES APROBARON (comunidad, 2026): 1) El avatar espera que hagas preguntas aclaratorias cuando el intent o los requisitos son vagos, como haría un buen desarrollador ante un pedido de negocio poco claro. 2) Antes de explicar algo, ábrelo en pantalla, señala la línea y léela. 3) Elige un idioma y no lo cambies en toda la sesión, tampoco en lo que escribes al agente durante la demo. 4) Di en voz alta los números, umbrales e IDs para que nada se malinterprete. 5) Si tu construcción tiene un punto débil, nómbralo tú primero, di por qué pasó y qué harías para arreglarlo. Fuentes de la comunidad: https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-i-passed-the-sap-certified-joule-studio-developer-exam-c-jsd-a-complete/ba-p/14523593 y https://community.sap.com/t5/artificial-intelligence-blogs-posts/i-passed-the-sap-joule-studio-developer-exam-here-s-what-i-wish-i-d-known/ba-p/14517312"
     },
     {
       "tipo": "duelo_plataformas",
