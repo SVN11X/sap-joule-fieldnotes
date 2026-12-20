@@ -368,7 +368,41 @@
           "detalle": "Facturas o datos privados exigen **firma humana** y control."
         }
       ],
-      "notas": "EJEMPLO REAL: el agente de Factura 90412 toca información financiera y proveedores, así que cae en riesgo medio-alto y exige supervisión humana y trazabilidad."
+      "notas": "EJEMPLO REAL: el agente de Factura 90412 toca información financiera y proveedores, así que cae en riesgo medio-alto y exige supervisión humana y trazabilidad. NIVEL DE AUTONOMÍA SEGÚN EL RIESGO (relato de un aprobado): con riesgo bajo el agente actúa y las personas miran los resultados. Con riesgo medio el agente recomienda y una persona aprueba. Con riesgo alto, como pagos o decisiones reguladas, la persona decide y el agente solo analiza. Ten claro en qué nivel está tu agente y por qué. Fuente de la comunidad: https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-i-passed-the-sap-certified-joule-studio-developer-exam-c-jsd-a-complete/ba-p/14523593"
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 2,
+      "subtema": "Quién responde por qué",
+      "titular": "Tres [[responsables]] gobiernan cada agente",
+      "idea_clave": {
+        "etiqueta": "Para el avatar",
+        "texto": "Tú decides **cómo** se cumple, no qué puede hacer."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "1. SAP",
+          "titulo": "Plataforma",
+          "detalle": "Mantiene seguridad, agentes estándar y sus guardrails.",
+          "color_hex": "#0070F2",
+          "icono": "shield"
+        },
+        {
+          "etiqueta": "2. Tú",
+          "titulo": "Desarrollador",
+          "detalle": "Construye y prueba extensiones y guardrails.",
+          "color_hex": "#07838F",
+          "icono": "puzzle"
+        },
+        {
+          "etiqueta": "3. Negocio",
+          "titulo": "Dueño de negocio",
+          "detalle": "Decide alcance y autonomía. Responde por el resultado.",
+          "color_hex": "#E76500",
+          "icono": "approvals"
+        }
+      ],
+      "notas": "QUIÉN RESPONDE POR QUÉ (relato de un aprobado, que dice que los examinadores lo preguntan a fondo). SAP es dueño de la plataforma, la seguridad y los agentes estándar, y mantiene sus guardrails. Tú no los sobrescribes. Tú, como desarrollador, construyes los agentes propios y las extensiones, diseñas y pruebas los guardrails, y planeas qué pasa cuando SAP actualiza el agente base. El dueño de negocio decide qué puede hacer el agente, aprueba su nivel de autonomía y responde por sus decisiones en producción. SAP AI Agent Hub guarda el inventario con el dueño, el alcance y el monitoreo de cada agente. Fuente de la comunidad: https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-i-passed-the-sap-certified-joule-studio-developer-exam-c-jsd-a-complete/ba-p/14523593"
     },
     {
       "tipo": "pausa",
