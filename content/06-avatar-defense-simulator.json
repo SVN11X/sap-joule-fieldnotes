@@ -220,7 +220,7 @@
       "tipo": "hoja_de_ruta",
       "capitulo": 1,
       "subtema": "Reloj en bloques cortos",
-      "titular": "Divide tus [[24 horas]] en cuatro tramos con pausas y sueño real",
+      "titular": "Abre tus [[24 horas]] un día hábil y divídelas en cuatro tramos",
       "progreso": {
         "actual": 3,
         "total": 8
@@ -251,7 +251,7 @@
           "color": "verde"
         }
       ],
-      "notas": "TRABAJA EN BLOQUES DE 45 MINUTOS: descansa 10 minutos entre bloques, exporta tu respaldo ZIP al terminar cada práctica y deja siempre 2 horas de colchón antes de la hora 24. PLAZOS: según la página de campaña (https://learning.sap.com/joule-studio-certification) reclama el cupón gratis hasta el 31 de diciembre de 2026 y completa la certificación hasta el 31 de enero de 2027. En More time to get certified, quien ya reclamó el cupón tiene hasta el 31 de enero de 2027 para rendir. Una respuesta de la FAQ gratis antigua aún dice 31 de diciembre y la página de campaña la extiende. No lo dejes para los últimos días. FUENTE OFICIAL: https://learning.sap.com/joule-studio-certification LÍMITE GA: en el alcance de GA (General Availability) solo se admiten extensiones de tipo Instructions. Tools y Hooks llegan pronto y solo un administrador despliega una extensión. Si el avatar pregunta, explica el diseño y lo que GA soporta hoy. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
+      "notas": "CUÁNDO EMPEZAR: abre el Practice System un día hábil, de lunes a miércoles. El soporte de SAP Learning atiende de lunes a viernes. Entre el 11 y el 14 de diciembre de 2026 el Agent Catalog falló, y quienes estaban en fin de semana esperaron unos 2 días por una respuesta. Una moderadora de SAP confirmó que lo arreglaron el lunes. Fuente de la comunidad: https://community.sap.com/t5/sap-learning-q-a/certification-joule-studio-practice-system-agent-catalog-not-loading-task-3/qaq-p/14540586 TRABAJA EN BLOQUES DE 45 MINUTOS: descansa 10 minutos entre bloques, exporta tu respaldo ZIP al terminar cada práctica y deja siempre 2 horas de colchón antes de la hora 24. PLAZOS: según la página de campaña (https://learning.sap.com/joule-studio-certification) reclama el cupón gratis hasta el 31 de diciembre de 2026 y completa la certificación hasta el 31 de enero de 2027. En More time to get certified, quien ya reclamó el cupón tiene hasta el 31 de enero de 2027 para rendir. Una respuesta de la FAQ gratis antigua aún dice 31 de diciembre y la página de campaña la extiende. No lo dejes para los últimos días. FUENTE OFICIAL: https://learning.sap.com/joule-studio-certification LÍMITE GA: en el alcance de GA (General Availability) solo se admiten extensiones de tipo Instructions. Tools y Hooks llegan pronto y solo un administrador despliega una extensión. Si el avatar pregunta, explica el diseño y lo que GA soporta hoy. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
     },
     {
       "tipo": "tarjetas",
