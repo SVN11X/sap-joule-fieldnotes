@@ -713,7 +713,7 @@
   "terminos": [
     {
       "termino": "ZIP",
-      "definicion": "Copia de seguridad exportada para rescatar tu agente en 2 minutos."
+      "definicion": "Copia comprimida de tu proyecto. Sirve para recuperarlo si el entorno de prueba falla."
     },
     {
       "termino": "MCP",
