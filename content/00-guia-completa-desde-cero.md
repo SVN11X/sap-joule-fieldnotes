@@ -7,7 +7,9 @@ Esta guía acompaña a las **7 presentaciones interactivas** en `decks/*.pptx`. 
 | Palabra en el examen | Qué significa en palabras simples | Ejemplo real con María (Finanzas) |
 | :--- | :--- | :--- |
 | **SAP S/4HANA** | El gran cuaderno digital (ERP) donde las empresas guardan ventas, facturas, bodegas y pagos. | Aquí vive la **Factura #90412** por **USD 12,500** y el contrato firmado por **USD 10,700**. |
-| **SAP BTP** | El taller seguro en internet (la nube de SAP) donde creas herramientas nuevas sin dañar el cuaderno principal. | Aquí vive Joule Studio y las conexiones seguras a S/4HANA. |
+| **SAP HANA** | La base de datos donde S/4HANA guarda su información. Es rápida porque trabaja sobre todo en la memoria RAM. **SAP HANA Cloud** es esa base de datos como servicio en la nube, dentro de BTP. | María no la ve. Cuando abre la Factura 90412 en S/4HANA, el dato sale de HANA. |
+| **SAP BTP** (*Business Technology Platform*) | El taller seguro en internet (la plataforma en la nube de SAP) donde creas apps, integraciones y agentes sin dañar el cuaderno principal. | Aquí vive Joule Studio y las conexiones seguras a S/4HANA. |
+| **PRD** (*Product Requirements Document*) | El documento que fija qué hace el agente, qué tiene prohibido y cuándo avisa. Ojo: en otros proyectos SAP, PRD suele ser el **sistema de producción**, el que la empresa usa a diario. | "Comparar factura y contrato, solo lectura, avisar al jefe si la diferencia supera USD 500". |
 | **API (OData / REST)** | El mesero oficial que lleva peticiones entre programas sin dejar que nadie entre a desordenar la cocina. | Lleva la pregunta "¿cuánto dice el contrato de la 90412?" y vuelve con el dato exacto. |
 | **JSON** | Una ficha de texto ordenada con etiquetas y valores que entienden todas las apps. | `{"factura": "90412", "diferencia_usd": 1800, "estado": "PENDIENTE_REVISION"}`. |
 | **Joule (2023)** | El chat asistente oficial de SAP, lanzado en **septiembre de 2023**. | Evita abrir diez pantallas antiguas para consultar un pedido o pedir vacaciones. |
