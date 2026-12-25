@@ -90,7 +90,7 @@
         {
           "etiqueta": "1. Cómo piensa",
           "titulo": "Instructions",
-          "detalle": "Texto con tus reglas locales. Disponible hoy (GA).",
+          "detalle": "Reglas en texto. En GA (General Availability): úsalo hoy.",
           "color_hex": "#0070F2",
           "icono": "document-text"
         },
@@ -114,8 +114,8 @@
     {
       "tipo": "tarjetas",
       "capitulo": 1,
-      "subtema": "Límites de GA",
-      "titular": "Hoy solo puedes extender con [[Instructions]], lo demás llega [[después]]",
+      "subtema": "GA (General Availability)",
+      "titular": "[[GA]] es lo ya liberado para todos: hoy, solo [[Instructions]]",
       "idea_clave": {
         "etiqueta": "Regla de oro",
         "texto": "Una sola extensión por agente y tenant. Aplica a todos los que usan el agente."
@@ -143,7 +143,7 @@
           "icono": "badge"
         }
       ],
-      "notas": "LÍMITES DE EXTENSIONES EN GA. En el alcance General Availability solo se soportan las extensiones Instruction. Tools (MCP) y Hooks (workflows n8n de pre-hook y post-hook) figuran como próximamente, y la creación de hooks n8n depende de la disponibilidad de la función. Solo un Joule Studio Administrator puede desplegar extensiones (Known Issues indica que hacen falta los roles Administrator y Developer). Un Developer puede crear soluciones de extensión pero no desplegarlas. Un agente se puede extender una sola vez por tenant, sin apilar extensiones, y la extensión aplica a todos los que usan el agente. Las extensiones pro-code no están disponibles por la CLI. Cómo enseñarlo: la lección del curso muestra el diseño completo, incluso un post-hook generado (executive-summary-post-hook). La Help Portal dice qué soporta GA hoy. En el Practice System manda el enunciado de la tarea. Ejemplo de Instruction de la Help Portal: el Sourcing Negotiation Agent debe empezar el Executive Summary con COMPLIANCE-FIRST: e incluir una línea INCUMBENT WATCH:, y el RFx Builder Agent debe responder siempre en alemán. Runtime: el Agent Extension Runtime mezcla las instrucciones en el contexto del prompt del agente al ejecutar, y el agente base nunca se modifica. Despliegue: Deploy envía la extensión al Agent Extension Runtime, se muestran los logs de despliegue, UMS muestra el agente como extendido y los logs de la extensión van a SAP Cloud Logging. Para quitarla: Actions > Undeploy. Guía de decisión: reglas de negocio usan Instruction, datos o APIs nuevas usan Tool (MCP), acciones después del agente usan Post-Hook y transformar la entrada usa Pre-Hook. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions y https://help.sap.com/docs/joule-studio/joule-studio/extension-development y https://help.sap.com/docs/joule-studio/joule-studio/extension-deployment y https://help.sap.com/docs/joule-studio/joule-studio/known-issues"
+      "notas": "QUÉ ES GA: General Availability, disponibilidad general. Es la etapa en que SAP libera una función para que todos los clientes la usen. ANALOGÍA DEL RESTAURANTE: GA es el plato que ya está en la carta. Próximamente (coming soon) es el plato anunciado que la cocina todavía no sirve. LÍMITES DE EXTENSIONES EN GA. En el alcance General Availability solo se soportan las extensiones Instruction. Tools (MCP) y Hooks (workflows n8n de pre-hook y post-hook) figuran como próximamente, y la creación de hooks n8n depende de la disponibilidad de la función. Solo un Joule Studio Administrator puede desplegar extensiones (Known Issues indica que hacen falta los roles Administrator y Developer). Un Developer puede crear soluciones de extensión pero no desplegarlas. Un agente se puede extender una sola vez por tenant, sin apilar extensiones, y la extensión aplica a todos los que usan el agente. Las extensiones pro-code no están disponibles por la CLI. Cómo enseñarlo: la lección del curso muestra el diseño completo, incluso un post-hook generado (executive-summary-post-hook). La Help Portal dice qué soporta GA hoy. En el Practice System manda el enunciado de la tarea. Ejemplo de Instruction de la Help Portal: el Sourcing Negotiation Agent debe empezar el Executive Summary con COMPLIANCE-FIRST: e incluir una línea INCUMBENT WATCH:, y el RFx Builder Agent debe responder siempre en alemán. Runtime: el Agent Extension Runtime mezcla las instrucciones en el contexto del prompt del agente al ejecutar, y el agente base nunca se modifica. Despliegue: Deploy envía la extensión al Agent Extension Runtime, se muestran los logs de despliegue, UMS muestra el agente como extendido y los logs de la extensión van a SAP Cloud Logging. Para quitarla: Actions > Undeploy. Guía de decisión: reglas de negocio usan Instruction, datos o APIs nuevas usan Tool (MCP), acciones después del agente usan Post-Hook y transformar la entrada usa Pre-Hook. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions y https://help.sap.com/docs/joule-studio/joule-studio/extension-development y https://help.sap.com/docs/joule-studio/joule-studio/extension-deployment y https://help.sap.com/docs/joule-studio/joule-studio/known-issues"
     },
     {
       "tipo": "hoja_de_ruta",
