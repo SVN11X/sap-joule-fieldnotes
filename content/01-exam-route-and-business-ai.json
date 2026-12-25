@@ -175,7 +175,7 @@
         {
           "criterio": "Datos",
           "actual": "Memoria antigua de internet",
-          "propuesta": "Lee **facturas** y **PDF** reales",
+          "propuesta": "Lee **facturas** y **contratos** reales",
           "delta": "Datos vivos",
           "delta_color": "verde"
         },
@@ -323,7 +323,7 @@
           "detalle": "Compara USD 12,500 frente a USD 10,700."
         },
         {
-          "titulo": "3. Cláusula PDF",
+          "titulo": "3. Regla del contrato",
           "icono": "document-text",
           "detalle": "Cita regla 4.2: tope de USD 500."
         },
@@ -476,7 +476,7 @@
         },
         {
           "titulo": "3. Knowledge Graph",
-          "detalle": "Une Factura 90412, proveedor, contrato y regla PDF.",
+          "detalle": "Une Factura 90412, proveedor, contrato y regla de pago.",
           "icono": "combine"
         },
         {
@@ -801,7 +801,7 @@
         {
           "valor": "31 Dic",
           "etiqueta": "Reclamar cupón",
-          "evidencia": "Exige **2 correos**. Confirma con SAP si rindes hasta el **31 ene**",
+          "evidencia": "Exige **2 correos**. Pregunta a SAP si puedes rendir en **enero**",
           "color": "azul"
         },
         {
@@ -904,7 +904,7 @@
       "capitulo": 4,
       "subtema": "Reto final",
       "titular": "Reto final: decisión inteligente hoy antes de abrir el entorno práctico",
-      "pregunta": "Hoy es 17 de diciembre, partes desde cero y quieres usar el intento gratuito sin desperdiciarlo. ¿Qué haces primero?",
+      "pregunta": "Partes desde cero en diciembre y quieres usar el intento gratuito sin desperdiciarlo. ¿Qué haces primero?",
       "alternativas": [
         {
           "letra": "A",
@@ -924,7 +924,7 @@
           "texto": "Estudiar solo en inglés porque el examen no existe en español."
         }
       ],
-      "explicacion": "Reclama el cupón antes del [[31 dic 2026]] y termina el examen antes del 31 ene 2027, sin dejarlo para los últimos días. Las [[24 horas]] corren al abrir el Practice System. Rinde en [[español]].",
+      "explicacion": "Reclama el cupón antes del [[31 dic 2026]] y pregunta a SAP hasta qué día puedes rendir. Las [[24 horas]] corren al abrir el Practice System. Rinde en [[español]].",
       "notas": "QUIZ 2 MÓDULO 01: asegura que nadie pierda su intento gratis por desconocer la regla de las 24 horas. FECHAS OFICIALES: cupón hasta el 31 de diciembre de 2026 y examen hasta el 31 de enero de 2027, plazo que conviene confirmar con soporte de SAP porque la FAQ de la campaña da dos fechas. FUENTE OFICIAL: https://learning.sap.com/joule-studio-certification"
     },
     {

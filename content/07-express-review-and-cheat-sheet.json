@@ -68,7 +68,7 @@
         {
           "valor": "1 intento",
           "etiqueta": "Gratis",
-          "evidencia": "Cupón hasta **31 dic**. Confirma con SAP si rindes hasta **31 ene**",
+          "evidencia": "Cupón hasta **31 dic**. Pregunta a SAP si puedes rendir en **enero**",
           "color": "teal"
         }
       ],
@@ -89,7 +89,7 @@
         {
           "fase": "2. Agente",
           "horizonte": "Si lo pide",
-          "entregable": "Crea tu **agente**, pruébalo y guarda tu **prompt**.",
+          "entregable": "Crea y prueba tu **agente**. Guarda tu **prompt**: pueden pedirlo.",
           "color": "teal"
         },
         {
@@ -155,25 +155,25 @@
         {
           "fase": "1 y 2",
           "horizonte": "Intención",
-          "entregable": "**Business Intent** y **PRD**.",
+          "entregable": "**Business Intent** (problema) y **PRD** (requisitos).",
           "color": "azul"
         },
         {
           "fase": "3",
           "horizonte": "Plano",
-          "entregable": "**Specification**.",
+          "entregable": "**Specification**: el plano técnico.",
           "color": "teal"
         },
         {
           "fase": "4",
           "horizonte": "Construcción",
-          "entregable": "**Solution**.",
+          "entregable": "**Solution**: el agente armado.",
           "color": "indigo"
         },
         {
           "fase": "5 y 6",
           "horizonte": "Cierre",
-          "entregable": "**Testing** y **Deployment**.",
+          "entregable": "**Testing** (probar) y **Deployment** (publicar).",
           "color": "verde"
         }
       ],
@@ -231,21 +231,21 @@
         {
           "etiqueta": "Palanca 1",
           "titulo": "Instructions",
-          "detalle": "Cambia lo que el agente debe hacer.",
+          "detalle": "Reglas en texto. Disponible hoy (GA).",
           "color_hex": "#0070F2",
           "icono": "document-text"
         },
         {
           "etiqueta": "Palanca 2",
           "titulo": "Tools",
-          "detalle": "Añade herramientas. Aún no está en GA.",
+          "detalle": "Añade herramientas. Todavía no disponible.",
           "color_hex": "#5D36FF",
           "icono": "puzzle"
         },
         {
           "etiqueta": "Palanca 3",
           "titulo": "Hooks",
-          "detalle": "Añade controles. Aún no está en GA.",
+          "detalle": "Añade alarmas fijas. Todavía no disponible.",
           "color_hex": "#188918",
           "icono": "shield"
         }
@@ -397,7 +397,7 @@
           "filas": [
             [
               "Reglas",
-              "24 h, 60 %, 1 intento. Cupón 31 dic, examen 31 ene. Lee todo."
+              "24 h, 60 %, 1 intento. Cupón 31 dic. Plazo del examen: confírmalo con SAP."
             ],
             [
               "Examen",
@@ -413,7 +413,7 @@
             ],
             [
               "Extender",
-              "Instructions hoy en GA. Tools y Hooks pronto."
+              "Instructions hoy. Tools y Hooks todavía no."
             ],
             [
               "Conectar",
@@ -498,6 +498,39 @@
       "notas": "FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/free-joule-studio"
     },
     {
+      "tipo": "hoja_de_ruta",
+      "capitulo": 3,
+      "subtema": "Plan corto",
+      "titular": "Si tienes poco tiempo, usa este [[plan de 4 días]]",
+      "fases": [
+        {
+          "fase": "Día 1",
+          "horizonte": "Reglas",
+          "entregable": "Pide el **cupón** y estudia el **Módulo 07**.",
+          "color": "azul"
+        },
+        {
+          "fase": "Día 2",
+          "horizonte": "Tu agente",
+          "entregable": "Estudia los **Módulos 02 y 03**.",
+          "color": "teal"
+        },
+        {
+          "fase": "Día 3",
+          "horizonte": "Tu extensión",
+          "entregable": "Estudia el **04** y ensaya con el **06**.",
+          "color": "indigo"
+        },
+        {
+          "fase": "Día 4",
+          "horizonte": "Lunes a miércoles",
+          "entregable": "Abre el **Practice System** y rinde.",
+          "color": "verde"
+        }
+      ],
+      "notas": "PLAN CORTO: sirve si SAP no te confirma que puedes rendir en enero. Es una propuesta de estudio, no una regla oficial. Los Módulos 01 y 05 quedan como repaso si te sobra tiempo, porque la mayoría de las preguntas que cuenta la comunidad son sobre lo que construyes. El día 4 debe caer entre lunes y miércoles, porque el soporte de SAP Learning atiende solo de lunes a viernes. Al abrir el Practice System empiezan las 24 horas, y ahí caben las prácticas y el examen de 2 horas. Si puedes elegir, usa el plan de 7 días del Módulo 06."
+    },
+    {
       "tipo": "cierre",
       "capitulo": 3,
       "subtema": "Siguiente paso",
@@ -515,7 +548,7 @@
           "semana": "En las 24 h"
         },
         {
-          "decision": "Ensaya C-A-G en voz alta y rinde antes del 31 ene",
+          "decision": "Ensaya C-A-G en voz alta y rinde en el plazo que confirme SAP",
           "responsable": "Tú",
           "semana": "Examen"
         }

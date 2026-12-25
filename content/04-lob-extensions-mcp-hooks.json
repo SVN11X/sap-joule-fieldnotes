@@ -90,21 +90,21 @@
         {
           "etiqueta": "1. Cómo piensa",
           "titulo": "Instructions",
-          "detalle": "Texto con tus reglas locales. Es lo que GA soporta hoy.",
+          "detalle": "Texto con tus reglas locales. Disponible hoy (GA).",
           "color_hex": "#0070F2",
           "icono": "document-text"
         },
         {
           "etiqueta": "2. Qué consulta",
           "titulo": "Tools (MCP)",
-          "detalle": "Enchufes a datos externos. Próximamente en GA.",
+          "detalle": "Enchufes a datos externos. Todavía no disponible.",
           "color_hex": "#5D36FF",
           "icono": "chain-link"
         },
         {
           "etiqueta": "3. Qué pasa siempre",
           "titulo": "Hooks",
-          "detalle": "Alarma antes o después del agente. Próximamente en GA.",
+          "detalle": "Alarma antes o después del agente. Todavía no disponible.",
           "color_hex": "#07838F",
           "icono": "bell"
         }
@@ -115,14 +115,14 @@
       "tipo": "tarjetas",
       "capitulo": 1,
       "subtema": "Límites de GA",
-      "titular": "En GA hoy solo existen las extensiones [[Instructions]], lo demás llega [[después]]",
+      "titular": "Hoy solo puedes extender con [[Instructions]], lo demás llega [[después]]",
       "idea_clave": {
         "etiqueta": "Regla de oro",
         "texto": "Una sola extensión por agente y tenant. Aplica a todos los que usan el agente."
       },
       "tarjetas": [
         {
-          "etiqueta": "Disponible en GA",
+          "etiqueta": "Disponible hoy (GA)",
           "titulo": "Instructions",
           "detalle": "Única extensión soportada hoy. Reglas en texto.",
           "color_hex": "#188918",
@@ -535,7 +535,7 @@
       },
       "preguntas": [
         {
-          "etiqueta": "Auto y mapa",
+          "etiqueta": "Adaptar",
           "pregunta": "¿Por qué adaptar antes que crear?",
           "respuesta": "Heredas mejoras de SAP y mantienes menos código.",
           "icono": "puzzle",
@@ -611,7 +611,7 @@
           "texto": "Dar permiso de pago automático para no molestar al jefe."
         }
       ],
-      "explicacion": "Un [[Post-Hook]] ejecuta lógica fija garantizada fuera del modelo de lenguaje, asegurando auditoría y control humano.",
+      "explicacion": "Un [[Post-Hook]] ejecuta lógica fija garantizada fuera del modelo de lenguaje, asegurando auditoría y control humano. Hoy aún no está disponible para extender agentes SAP.",
       "notas": "QUIZ 2 MÓDULO 04. LÍMITE GA: hoy solo se soportan extensiones Instruction. Tools (MCP) y Hooks figuran como próximamente. La respuesta correcta es la del diseño del curso. En GA hoy el Post-Hook figura como próximamente. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions y https://help.sap.com/docs/joule-studio/joule-studio/known-issues"
     },
     {
@@ -678,7 +678,7 @@
       "conclusion": "Adapta agentes SAP primero, conecta datos con [[MCP]], coordina agentes con [[A2A]] y garantiza alertas con [[Hooks]]. En GA hoy solo hay Instructions.",
       "decisiones": [
         {
-          "decision": "Contar analogías de auto, cable y traductor",
+          "decision": "Explicar MCP y A2A con tus palabras",
           "responsable": "Ensayo oral",
           "semana": "Día 4"
         },

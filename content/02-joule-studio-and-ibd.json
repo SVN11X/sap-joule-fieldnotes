@@ -76,7 +76,7 @@
         {
           "titulo": "Enchufes y memoria",
           "icono": "chain-link",
-          "detalle": "Conectas SAP, archivos PDF y memoria."
+          "detalle": "Conectas datos de SAP, herramientas y memoria."
         },
         {
           "titulo": "Simulador de prueba",
@@ -106,7 +106,7 @@
         {
           "criterio": "Planos",
           "actual": "Se quedan viejos en Word",
-          "propuesta": "Genera **Intent**, **PRD** y **Spec**",
+          "propuesta": "**Intent** (idea), **PRD** (requisitos) y **Spec** (plano)",
           "delta": "Planos vivos",
           "delta_color": "verde"
         },
@@ -530,7 +530,7 @@
         {
           "etiqueta": "Ejemplo 2",
           "titulo": "AI Agent",
-          "detalle": "Leer correo confuso, revisar PDF y detectar cobro extra.",
+          "detalle": "Leer correo confuso, revisar contrato y detectar cobro extra.",
           "color_hex": "#188918",
           "icono": "ai"
         },
@@ -549,7 +549,7 @@
       "capitulo": 3,
       "subtema": "Duelo en vivo",
       "titular": "Llega un correo confuso por USD 1,800 extra: ¿quién [[gana el duelo]]?",
-      "escenario": "Un proveedor discute USD 1,800 extra en la Factura 90412 y hay que cruzarlo con un PDF.",
+      "escenario": "Un proveedor discute USD 1,800 extra en la Factura 90412 y hay que cruzarlo con el contrato.",
       "candidatos": [
         {
           "nombre": "Skill rápido",
@@ -560,7 +560,7 @@
         {
           "nombre": "AI Agent",
           "gana": true,
-          "motivo": "Lee el correo, revisa PDF y razona.",
+          "motivo": "Lee el correo, revisa el contrato y razona.",
           "icono": "ai"
         },
         {
