@@ -34,7 +34,7 @@
       "etiqueta": "Módulo 02 de 07 | Entender la Herramienta desde Cero",
       "titulo": "Construir paso a paso en [[Joule Studio]] con casos reales",
       "subtitulo": "Maqueta de pantalla, PRD real línea por línea, Memoria, Evaluaciones y duelo de herramientas.",
-      "notas": "PORTADA MÓDULO 02 (28 láminas): aquí abrimos la herramienta de verdad. Verás cómo luce la pantalla, leerás un documento de requisitos (PRD) real línea por línea, cazarás un error en un Specification y aprenderás cuándo usar cada herramienta."
+      "notas": "PORTADA MÓDULO 02 (29 láminas): aquí abrimos la herramienta de verdad. Verás cómo luce la pantalla, leerás un documento de requisitos (PRD) real línea por línea, cazarás un error en un Specification y aprenderás cuándo usar cada herramienta."
     },
     {
       "tipo": "agenda",
@@ -133,6 +133,40 @@
       "tipo": "portadilla_capitulo",
       "capitulo": 2,
       "notas": "CAPÍTULO 2: recorremos los 6 pasos oficiales de SAP Help Portal y SAP Community usando el caso real de María."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 2,
+      "subtema": "Qué es un PRD",
+      "titular": "Un [[PRD]] es el documento que dice qué debe hacer tu agente",
+      "idea_clave": {
+        "etiqueta": "Dos significados",
+        "texto": "En Joule Studio, PRD es un documento. En otros proyectos SAP, PRD suele ser el sistema de producción."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Alcance",
+          "titulo": "Qué hace",
+          "detalle": "Compara la factura de María con su contrato.",
+          "color_hex": "#0070F2",
+          "icono": "accept"
+        },
+        {
+          "etiqueta": "Fuera de alcance",
+          "titulo": "Qué no hace",
+          "detalle": "No paga facturas ni responde sobre sueldos.",
+          "color_hex": "#07838F",
+          "icono": "decline"
+        },
+        {
+          "etiqueta": "Escalamiento",
+          "titulo": "Cuándo avisa",
+          "detalle": "Si la diferencia supera USD 500, avisa al jefe.",
+          "color_hex": "#5D36FF",
+          "icono": "comment"
+        }
+      ],
+      "notas": "EXPLICACIÓN PROFUNDA: PRD significa Product Requirements Document, documento de requisitos del producto. Es un texto, no un sistema ni una pantalla de SAP. Joule Studio lo genera a partir de tu intención, tú lo revisas y de ahí sale el Specification, que es el plano técnico. El archivo se llama product-requirements-document.md. CUIDADO CON LA SIGLA: en los proyectos SAP también se habla de los sistemas DEV (desarrollo), QAS (calidad o pruebas) y PRD (producción, el que la empresa usa a diario). Si alguien dice que algo ya está en PRD, casi siempre habla de producción. FUENTE OFICIAL de DEV, QAS y PRD: https://help.sap.com/docs/latest/4a368c163b08418890a406d413933ba7/63a30a4ac00811d2851c0000e8a57770.html"
     },
     {
       "tipo": "hoja_de_ruta",
@@ -805,7 +839,7 @@
   "terminos": [
     {
       "termino": "PRD",
-      "definicion": "Documento de requisitos que dice qué hace el agente y qué tiene prohibido."
+      "definicion": "Product Requirements Document. Documento que fija qué hace el agente, qué tiene prohibido y cuándo avisa."
     },
     {
       "termino": "IBD",

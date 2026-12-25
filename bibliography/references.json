@@ -665,6 +665,26 @@
       "source": "SAP Community, Technology Q&A",
       "url": "https://community.sap.com/t5/technology-q-a/unable-to-access-sap-c-jsd-certification-exam-ai-avatar-roleplay-technical/qaq-p/14540782",
       "apa": "Usc1. (2026). Unable to access SAP C_JSD Certification Exam – AI Avatar Roleplay Technical Error-24H end today [Online forum post]. SAP Community, Technology Q&A. https://community.sap.com/t5/technology-q-a/unable-to-access-sap-c-jsd-certification-exam-ai-avatar-roleplay-technical/qaq-p/14540782"
+    },
+    {
+      "id": "sap-what-is-hana",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": "n.d.",
+      "title": "What is SAP HANA?",
+      "source": "SAP",
+      "url": "https://www.sap.com/products/data-cloud/hana/what-is-sap-hana.html",
+      "apa": "SAP SE. (n.d.). What is SAP HANA? SAP. https://www.sap.com/products/data-cloud/hana/what-is-sap-hana.html"
+    },
+    {
+      "id": "sap-help-system-landscape",
+      "type": "webpage",
+      "author": "SAP SE",
+      "year": "n.d.",
+      "title": "System Landscape",
+      "source": "SAP Help Portal",
+      "url": "https://help.sap.com/docs/latest/4a368c163b08418890a406d413933ba7/63a30a4ac00811d2851c0000e8a57770.html",
+      "apa": "SAP SE. (n.d.). System Landscape. SAP Help Portal. https://help.sap.com/docs/latest/4a368c163b08418890a406d413933ba7/63a30a4ac00811d2851c0000e8a57770.html"
     }
   ]
 }

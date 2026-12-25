@@ -559,7 +559,7 @@
   "terminos": [
     {
       "termino": "PRD",
-      "definicion": "Documento de requisitos del producto. Fija reglas y límites del agente."
+      "definicion": "Product Requirements Document. Documento que fija qué hace el agente, qué tiene prohibido y cuándo avisa."
     },
     {
       "termino": "MCP",

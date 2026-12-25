@@ -44,7 +44,7 @@
     {
       "tipo": "agenda",
       "titular": "Cuatro bloques cortos construyen tu base desde [[qué es SAP]] hasta el [[examen]]",
-      "notas": "MAPA DE ESTE MÓDULO (32 láminas): Bloque 1 explica ERP, nube, API, chat vs agente e historia 2023-2026. Bloque 2 muestra el caso real de María con datos JSON reales. Bloque 3 explica por qué SAP no inventa datos. Bloque 4 detalla las reglas ocultas del examen gratuito."
+      "notas": "MAPA DE ESTE MÓDULO (33 láminas): Bloque 1 explica ERP, nube, API, chat vs agente e historia 2023-2026. Bloque 2 muestra el caso real de María con datos JSON reales. Bloque 3 explica por qué SAP no inventa datos. Bloque 4 detalla las reglas ocultas del examen gratuito."
     },
     {
       "tipo": "portadilla_capitulo",
@@ -134,7 +134,7 @@
         {
           "etiqueta": "Taller nube",
           "titulo": "SAP BTP",
-          "detalle": "Crea apps e IA en internet sin tocar el ERP.",
+          "detalle": "Business Technology Platform: crea apps e IA sin tocar el ERP.",
           "color_hex": "#0070F2",
           "icono": "cloud"
         },
@@ -154,6 +154,40 @@
         }
       ],
       "notas": "EXPLICACIÓN PROFUNDA: antes, las empresas modificaban el código interno de SAP y luego actualizar el sistema tomaba meses. Hoy usamos SAP BTP (Business Technology Platform), un taller aparte en la nube que conversa con el ERP solo mediante APIs oficiales (como OData o REST), intercambiando mensajes cortos en formato JSON."
+    },
+    {
+      "tipo": "tarjetas",
+      "capitulo": 1,
+      "subtema": "Tres nombres parecidos",
+      "titular": "[[S/4HANA]], [[HANA]] y [[BTP]] son un programa, una base de datos y una plataforma",
+      "idea_clave": {
+        "etiqueta": "No los confundas",
+        "texto": "SAP HANA Cloud es la base de datos HANA ofrecida como servicio en la nube, dentro de BTP."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Programa",
+          "titulo": "SAP S/4HANA",
+          "detalle": "El ERP donde María ve facturas, compras y pagos.",
+          "color_hex": "#0070F2",
+          "icono": "receipt"
+        },
+        {
+          "etiqueta": "Base de datos",
+          "titulo": "SAP HANA",
+          "detalle": "Guarda y busca los datos de S/4HANA muy rápido.",
+          "color_hex": "#07838F",
+          "icono": "database"
+        },
+        {
+          "etiqueta": "Plataforma",
+          "titulo": "SAP BTP",
+          "detalle": "La nube donde Joule Studio crea el agente de María.",
+          "color_hex": "#5D36FF",
+          "icono": "cloud"
+        }
+      ],
+      "notas": "EXPLICACIÓN PROFUNDA: los nombres se parecen, pero son tres cosas distintas. 1) SAP S/4HANA es el ERP, el programa que usa la empresa cada día. 2) SAP HANA es la base de datos donde S/4HANA guarda su información. Es rápida porque trabaja sobre todo en la memoria RAM y usa el disco para no perder datos si se corta la luz. 3) SAP BTP (Business Technology Platform) es la plataforma en la nube donde se crean apps, integraciones y agentes sin modificar el ERP. EJEMPLO CON MARÍA: el agente creado en Joule Studio, sobre BTP, pide la Factura 90412 a S/4HANA mediante una API, y S/4HANA la busca en HANA. SAP HANA Cloud es la misma familia de base de datos como servicio en la nube y vuelve a aparecer en la lámina del motor debajo de Joule. FUENTE OFICIAL: https://www.sap.com/products/data-cloud/hana/what-is-sap-hana.html"
     },
     {
       "tipo": "antes_despues",
@@ -956,7 +990,11 @@
   "terminos": [
     {
       "termino": "BTP",
-      "definicion": "Business Technology Platform, el taller en la nube de SAP para crear apps e IA."
+      "definicion": "Business Technology Platform, la plataforma en la nube de SAP para crear apps, integraciones y agentes."
+    },
+    {
+      "termino": "SAP HANA",
+      "definicion": "Base de datos de SAP que trabaja sobre todo en memoria RAM. S/4HANA guarda ahí sus datos."
     },
     {
       "termino": "LLM",
