@@ -137,36 +137,36 @@
     {
       "tipo": "tarjetas",
       "capitulo": 2,
-      "subtema": "Qué es un PRD",
-      "titular": "Un [[PRD]] es el documento que dice qué debe hacer tu agente",
+      "subtema": "Intent, PRD y Specification",
+      "titular": "[[Intent]] es el porqué, [[PRD]] es el qué y [[Specification]] es el cómo",
       "idea_clave": {
         "etiqueta": "Dos significados",
         "texto": "En Joule Studio, PRD es un documento. En otros proyectos SAP, PRD suele ser el sistema de producción."
       },
       "tarjetas": [
         {
-          "etiqueta": "Alcance",
-          "titulo": "Qué hace",
-          "detalle": "Compara la factura de María con su contrato.",
+          "etiqueta": "El porqué",
+          "titulo": "Intent",
+          "detalle": "El problema: María quiere detectar cobros extra antes de pagar.",
           "color_hex": "#0070F2",
+          "icono": "comment"
+        },
+        {
+          "etiqueta": "El qué",
+          "titulo": "PRD",
+          "detalle": "Las reglas: comparar con el contrato, no pagar y avisar sobre USD 500.",
+          "color_hex": "#07838F",
           "icono": "accept"
         },
         {
-          "etiqueta": "Fuera de alcance",
-          "titulo": "Qué no hace",
-          "detalle": "No paga facturas ni responde sobre sueldos.",
-          "color_hex": "#07838F",
-          "icono": "decline"
-        },
-        {
-          "etiqueta": "Escalamiento",
-          "titulo": "Cuándo avisa",
-          "detalle": "Si la diferencia supera USD 500, avisa al jefe.",
+          "etiqueta": "El cómo",
+          "titulo": "Specification",
+          "detalle": "El plano: leer S/4HANA por API, en solo lectura, y restar montos.",
           "color_hex": "#5D36FF",
-          "icono": "comment"
+          "icono": "syntax"
         }
       ],
-      "notas": "EXPLICACIÓN PROFUNDA: PRD significa Product Requirements Document, documento de requisitos del producto. Es un texto, no un sistema ni una pantalla de SAP. Joule Studio lo genera a partir de tu intención, tú lo revisas y de ahí sale el Specification, que es el plano técnico. El archivo se llama product-requirements-document.md. CUIDADO CON LA SIGLA: en los proyectos SAP también se habla de los sistemas DEV (desarrollo), QAS (calidad o pruebas) y PRD (producción, el que la empresa usa a diario). Si alguien dice que algo ya está en PRD, casi siempre habla de producción. FUENTE OFICIAL de DEV, QAS y PRD: https://help.sap.com/docs/latest/4a368c163b08418890a406d413933ba7/63a30a4ac00811d2851c0000e8a57770.html"
+      "notas": "EXPLICACIÓN PROFUNDA: son tres documentos y cada uno sale del anterior. 1) Intent (intención): el problema y el resultado que buscas, escrito con tus palabras. Joule Studio lo ordena en intent.md. 2) PRD (Product Requirements Document, documento de requisitos del producto): qué hace el agente, qué tiene prohibido y cuándo avisa. Es un texto, no un sistema. El archivo se llama product-requirements-document.md. 3) Specification (especificación): el plano técnico con datos, herramientas y permisos. El archivo se llama specification.md. Revísalo antes de construir: si dice que el agente puede pagar facturas, corrígelo a solo lectura. ANALOGÍA DE LA CASA: Intent es necesito una casa para cuatro personas, PRD es tres dormitorios y sin piscina, y Specification es el plano del arquitecto con medidas. RESPUESTA PARA EL AVATAR: el Intent es el porqué, el PRD es el qué y la Specification es el cómo. CUIDADO CON LA SIGLA: en los proyectos SAP también se habla de los sistemas DEV (desarrollo), QAS (calidad o pruebas) y PRD (producción, el que la empresa usa a diario). Si alguien dice que algo ya está en PRD, casi siempre habla de producción. FUENTE OFICIAL de DEV, QAS y PRD: https://help.sap.com/docs/latest/4a368c163b08418890a406d413933ba7/63a30a4ac00811d2851c0000e8a57770.html"
     },
     {
       "tipo": "hoja_de_ruta",
@@ -838,8 +838,16 @@
   ],
   "terminos": [
     {
+      "termino": "Intent",
+      "definicion": "El problema y el resultado que buscas, escrito con tus palabras. Es el punto de partida."
+    },
+    {
       "termino": "PRD",
       "definicion": "Product Requirements Document. Documento que fija qué hace el agente, qué tiene prohibido y cuándo avisa."
+    },
+    {
+      "termino": "Specification",
+      "definicion": "Plano técnico que dice cómo se construye el agente: datos, herramientas y permisos."
     },
     {
       "termino": "IBD",
