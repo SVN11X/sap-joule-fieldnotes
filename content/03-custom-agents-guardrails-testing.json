@@ -34,7 +34,7 @@
       "etiqueta": "Módulo 03 de 07 | Ejercicio Práctico 1 desde Cero",
       "titulo": "Construir, blindar y probar un [[Agente IA]] real",
       "subtitulo": "Plantilla de prompt línea por línea, laboratorio de ataques, 5 pruebas y detective de logs.",
-      "notas": "PORTADA MÓDULO 03 (20 láminas): te prepara para construir y defender el Ejercicio Práctico 1 (Custom Agent) sin tecnicismos ocultos."
+      "notas": "PORTADA MÓDULO 03 (21 láminas): te prepara para construir y defender el Ejercicio Práctico 1 (Custom Agent) sin tecnicismos ocultos."
     },
     {
       "tipo": "agenda",
@@ -436,25 +436,59 @@
       "notas": "PREGUNTA REAL DEL EXAMEN: explicar INFO, WARN y ERROR desde la vista técnica (depuración de pasos, latencia y permisos) y desde la vista de negocio (auditoría, prevención antes del cierre y continuidad segura). DÓNDE VER ESTO EN SAP: en Develop > Preview ves el chat, el panel Traces y el panel Logs. En Manage > Monitoring & Analytics ves Monitoring (Error Rate y Avg. Latency), Evaluations y Traces, con búsqueda por trace ID. Los traces se guardan 90 días. La escala INFO, WARN y ERROR sigue siendo una ayuda de estudio para explicar los logs. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/monitoring-solution y https://help.sap.com/docs/joule-studio/joule-studio/testing-in-joule-studio"
     },
     {
+      "tipo": "tarjetas",
+      "capitulo": 3,
+      "subtema": "Palabras antes del rescate",
+      "titular": "Un [[puerto ocupado]] frena la prueba aunque tu agente esté bien hecho",
+      "idea_clave": {
+        "etiqueta": "Analogía del banco",
+        "texto": "Cada programa atiende en una ventanilla. Si otra prueba quedó ahí, la nueva no puede abrir."
+      },
+      "tarjetas": [
+        {
+          "etiqueta": "Dónde pruebas",
+          "titulo": "Entorno de prueba",
+          "detalle": "Ejecuta tu agente con datos falsos antes de publicarlo.",
+          "color_hex": "#0070F2",
+          "icono": "laptop"
+        },
+        {
+          "etiqueta": "Qué se traba",
+          "titulo": "Puerto",
+          "detalle": "Número por donde un programa se comunica. Lo usa uno a la vez.",
+          "color_hex": "#07838F",
+          "icono": "chain-link"
+        },
+        {
+          "etiqueta": "Qué te protege",
+          "titulo": "Respaldo ZIP",
+          "detalle": "Copia comprimida de tu proyecto para cargarla otra vez.",
+          "color_hex": "#5D36FF",
+          "icono": "document-text"
+        }
+      ],
+      "notas": "EXPLICACIÓN DESDE CERO: el entorno de prueba es el lugar donde corres tu agente con datos mock (falsos). Un puerto es un número que identifica por dónde se comunica un programa dentro de un computador. Está ocupado cuando otro programa ya lo usa, por ejemplo una prueba anterior que quedó abierta. El problema está en el entorno, no en tu agente, así que no hace falta rehacerlo. Exportar es descargar una copia del proyecto e importar es volver a cargarla."
+    },
+    {
       "tipo": "prediccion",
       "capitulo": 3,
       "subtema": "Truco de rescate",
       "titular": "Si el entorno de prueba se traba por un puerto ocupado, ¿qué haces?",
-      "consigna": "Elige la salida más rápida antes del clic",
+      "consigna": "Elige la salida más segura antes del clic",
       "opciones": [
         {
           "texto": "Empezar todo tu agente desde cero."
         },
         {
-          "texto": "Exportar tu agente en ZIP, borrar el dañado y re-importarlo.",
+          "texto": "Guardar una copia, detener la prueba y ejecutarla otra vez.",
           "correcta": true
         },
         {
           "texto": "Cerrar la ventana y esperar que pase solo."
         }
       ],
-      "explicacion": "Guarda un [[respaldo ZIP]] tras cada avance y re-impórtalo limpio en 2 minutos si algo se traba.",
-      "notas": "PLAN B DE SUPERVIVENCIA: durante las 24 horas no siempre tienes acceso a consola para matar procesos bloqueados; exportar y re-importar el ZIP te salva."
+      "explicacion": "El problema es el entorno, no tu agente. Si sigue igual, importa el [[respaldo ZIP]] como proyecto nuevo.",
+      "notas": "ORDEN SEGURO: 1) Guarda una copia, si tu entorno permite exportar. 2) Detén la prueba, recarga la página y ejecútala de nuevo. 3) Si sigue igual, importa la copia como proyecto nuevo y pruébala. 4) No borres el original hasta que la copia funcione. 5) Si nada resulta, abre un caso de soporte con capturas y la hora del error. CONSEJO PRÁCTICO, NO PROCEDIMIENTO OFICIAL: no encontramos una fuente de SAP que describa este arreglo. Si tu Practice System indica otra cosa, sigue esa indicación."
     },
     {
       "tipo": "hoja_de_ruta",
@@ -515,8 +549,8 @@
         },
         {
           "etiqueta": "Rescate",
-          "pregunta": "¿Qué haces si falla un puerto local?",
-          "respuesta": "Exportas el ZIP, borras la copia trabada y re-importas.",
+          "pregunta": "¿Qué haces si un puerto está ocupado?",
+          "respuesta": "Guardas copia, detienes y repites. No borres el original.",
           "icono": "restart",
           "color": "verde"
         }
@@ -608,7 +642,7 @@
   "terminos": [
     {
       "termino": "ZIP",
-      "definicion": "Copia de seguridad comprimida para rescatar tu agente en 2 minutos."
+      "definicion": "Copia comprimida de tu proyecto. Sirve para recuperarlo si el entorno de prueba falla."
     },
     {
       "termino": "INFO",
