@@ -103,7 +103,7 @@
         {
           "titulo": "2. Regla fija",
           "icono": "decision",
-          "detalle": "Revisa si el cobro supera USD 1,000."
+          "detalle": "Revisa si el cobro supera USD 500."
         },
         {
           "titulo": "3. Mensaje Teams",
@@ -174,7 +174,7 @@
         {
           "fase": "2. Evalúa regla",
           "horizonte": "Nodo IF",
-          "entregable": "Confirma que supera el tope de **USD 1,000**.",
+          "entregable": "Confirma que supera el tope de **USD 500**.",
           "color": "teal"
         },
         {

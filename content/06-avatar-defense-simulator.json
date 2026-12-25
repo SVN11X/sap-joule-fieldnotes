@@ -235,7 +235,7 @@
         {
           "fase": "Práctica 2",
           "horizonte": "Horas 5 a 8",
-          "entregable": "Adaptar agente SAP, **MCP**, **Hook** y logs.",
+          "entregable": "Extender agente SAP con **Instructions**, probar y ver logs.",
           "color": "teal"
         },
         {
@@ -300,7 +300,7 @@
         {
           "etiqueta": "1. Task 3 bloqueada",
           "titulo": "Failed to load agents",
-          "detalle": "Abre un caso y pide a Joule la extensión por chat.",
+          "detalle": "Abre un caso. Pedirla a Joule por chat no siempre funciona.",
           "color_hex": "#0070F2",
           "icono": "puzzle"
         },
@@ -384,7 +384,7 @@
         {
           "etiqueta": "20 segundos",
           "titulo": "A: Arquitectura",
-          "detalle": "Adapté el agente SAP con enchufe MCP y alarma Hook...",
+          "detalle": "Creé un agente que lee factura y contrato por MCP...",
           "color_hex": "#5D36FF",
           "icono": "puzzle"
         },
@@ -396,7 +396,7 @@
           "icono": "shield"
         }
       ],
-      "notas": "PRACTICA EN VOZ ALTA: 45 segundos bastan para dar una respuesta de puntaje perfecto sin divagar. LÍMITE GA: en el alcance de GA (General Availability) solo se admiten extensiones de tipo Instructions. Tools y Hooks llegan pronto y solo un administrador despliega una extensión. Si el avatar pregunta, explica el diseño y lo que GA soporta hoy. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions CONSEJOS DE QUIENES APROBARON (comunidad, 2026): 1) El avatar espera que hagas preguntas aclaratorias cuando el intent o los requisitos son vagos, como haría un buen desarrollador ante un pedido de negocio poco claro. 2) Antes de explicar algo, ábrelo en pantalla, señala la línea y léela. 3) Elige un idioma y no lo cambies en toda la sesión, tampoco en lo que escribes al agente durante la demo. 4) Di en voz alta los números, umbrales e IDs para que nada se malinterprete. 5) Si tu construcción tiene un punto débil, nómbralo tú primero, di por qué pasó y qué harías para arreglarlo. Fuentes de la comunidad: https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-i-passed-the-sap-certified-joule-studio-developer-exam-c-jsd-a-complete/ba-p/14523593 y https://community.sap.com/t5/artificial-intelligence-blogs-posts/i-passed-the-sap-joule-studio-developer-exam-here-s-what-i-wish-i-d-known/ba-p/14517312"
+      "notas": "DI SOLO LO QUE CONSTRUISTE: estas frases son un ejemplo del Ejercicio 1. Cámbialas por tu propio agente y no nombres herramientas ni Hooks que no hayas creado. PRACTICA EN VOZ ALTA: 45 segundos bastan para dar una respuesta de puntaje perfecto sin divagar. LÍMITE GA: en el alcance de GA (General Availability) solo se admiten extensiones de tipo Instructions. Tools y Hooks llegan pronto y solo un administrador despliega una extensión. Si el avatar pregunta, explica el diseño y lo que GA soporta hoy. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions CONSEJOS DE QUIENES APROBARON (comunidad, 2026): 1) El avatar espera que hagas preguntas aclaratorias cuando el intent o los requisitos son vagos, como haría un buen desarrollador ante un pedido de negocio poco claro. 2) Antes de explicar algo, ábrelo en pantalla, señala la línea y léela. 3) Elige un idioma y no lo cambies en toda la sesión, tampoco en lo que escribes al agente durante la demo. 4) Di en voz alta los números, umbrales e IDs para que nada se malinterprete. 5) Si tu construcción tiene un punto débil, nómbralo tú primero, di por qué pasó y qué harías para arreglarlo. Fuentes de la comunidad: https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-i-passed-the-sap-certified-joule-studio-developer-exam-c-jsd-a-complete/ba-p/14523593 y https://community.sap.com/t5/artificial-intelligence-blogs-posts/i-passed-the-sap-joule-studio-developer-exam-here-s-what-i-wish-i-d-known/ba-p/14517312"
     },
     {
       "tipo": "duelo_plataformas",
@@ -407,23 +407,23 @@
         "actual": 5,
         "total": 8
       },
-      "escenario": "Avatar: ¿Por qué usaste alarma Post-Hook con n8n en vez de pedirlo solo en el prompt?",
+      "escenario": "Avatar: ¿Por qué extendiste el agente de SAP en vez de crear uno nuevo?",
       "candidatos": [
         {
           "nombre": "Respuesta floja",
           "gana": false,
-          "motivo": "Porque me gustó más y así salía en un video.",
+          "motivo": "Porque era más fácil y así salía en un video.",
           "icono": "decline"
         },
         {
           "nombre": "Respuesta C-A-G",
           "gana": true,
-          "motivo": "Un prompt puede variar. Post-Hook y n8n garantizan 100 % la tarea al jefe.",
+          "motivo": "SAP mantiene la base y yo solo agrego mi regla. Crear otro duplica trabajo.",
           "icono": "accept"
         }
       ],
       "regla": "Justifica siempre el motivo comparando contra la opción descartada.",
-      "notas": "CLAVE DE RÚBRICA: el avatar premia cuando explicas qué riesgo evitaste al descartar la otra opción. PUNTAJE: la IA analiza la intención semántica de tu respuesta, no palabras clave. Cada objetivo del examen recibe de 1 (Insufficient) a 5 (Excellent) según criterios de expertos de SAP. Explica las ideas con tus palabras y con los términos oficiales. Fuente: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs LÍMITE GA: en el alcance de GA (General Availability) solo se admiten extensiones de tipo Instructions. Tools y Hooks llegan pronto y solo un administrador despliega una extensión. Si el avatar pregunta, explica el diseño y lo que GA soporta hoy. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
+      "notas": "DI SOLO LO QUE CONSTRUISTE: si tu tarea no usó Hooks ni MCP en la extensión, no digas que los usaste. CLAVE DE RÚBRICA: el avatar premia cuando explicas qué riesgo evitaste al descartar la otra opción. PUNTAJE: la IA analiza la intención semántica de tu respuesta, no palabras clave. Cada objetivo del examen recibe de 1 (Insufficient) a 5 (Excellent) según criterios de expertos de SAP. Explica las ideas con tus palabras y con los términos oficiales. Fuente: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs LÍMITE GA: en el alcance de GA (General Availability) solo se admiten extensiones de tipo Instructions. Tools y Hooks llegan pronto y solo un administrador despliega una extensión. Si el avatar pregunta, explica el diseño y lo que GA soporta hoy. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
     },
     {
       "tipo": "pausa",
@@ -586,7 +586,7 @@
         {
           "etiqueta": "Ecosistema: Datos",
           "pregunta": "¿Cómo evita SAP que el agente invente cifras?",
-          "respuesta": "SAP Knowledge Graph une datos reales y el agente cita documentos oficiales.",
+          "respuesta": "SAP Knowledge Graph une datos reales y el agente cita el dato que usó.",
           "icono": "database",
           "color": "azul"
         },
@@ -641,7 +641,7 @@
         },
         {
           "letra": "B",
-          "texto": "Con 2 correos en SAP Universal ID, audio y pantalla validados, los 6 módulos estudiados y 24 h despejadas.",
+          "texto": "Con 2 correos en SAP Universal ID, audio y pantalla validados, los módulos estudiados y 24 h despejadas.",
           "correcta": true
         },
         {
@@ -653,7 +653,7 @@
           "texto": "Sin haber practicado hablar tus respuestas en voz alta."
         }
       ],
-      "explicacion": "Con [[cuenta lista]], [[audio probado]], los [[6 módulos]] claros y un día libre, las 24 horas alcanzan con calma para superar el 60 %.",
+      "explicacion": "Con [[cuenta lista]], [[audio probado]], los [[módulos]] claros y un día libre, las 24 horas alcanzan con calma para superar el 60 %.",
       "notas": "QUIZ 1 MÓDULO 06."
     },
     {
@@ -707,7 +707,7 @@
           "semana": "Días 6-7"
         }
       ],
-      "notas": "CIERRE FINAL DE TODA LA SUITE: complementa tus presentaciones con la guía escrita detallada en content/00-guia-completa-desde-cero.md y las fuentes en bibliography/references.json."
+      "notas": "SI TIENES MENOS DE 7 DÍAS: usa el plan corto de 4 días del Módulo 07. CIERRE FINAL DE TODA LA SUITE: complementa tus presentaciones con la guía escrita detallada en content/00-guia-completa-desde-cero.md y las fuentes en bibliography/references.json."
     }
   ],
   "terminos": [
