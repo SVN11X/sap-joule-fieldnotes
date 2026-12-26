@@ -13,7 +13,7 @@ Este capítulo es un **ejemplo original de práctica**. Imita la forma del exame
 | **A. Simulacro escrito** (este capítulo) | María y la Factura 90412 | Responder en voz alta, con pronunciación |
 | **B. Galería ilustrada** (`content/09-galeria-ilustrada.md`) | Revisión de facturación de un cliente | Ver el recorrido en 12 ilustraciones hechas con IA |
 
-Empieza por la B para conocer el orden. Sigue con la A para practicar las respuestas. La línea **Suena** escribe el inglés como lo leería una persona que habla español. Es aproximada: escucha también la frase en un traductor con voz.
+Empieza por la B para conocer el orden. Construye tu agente con el laboratorio (`content/10-laboratorio-construye-tu-agente.md`). Termina con la A para practicar las respuestas. La línea **Suena** escribe el inglés como lo leería una persona que habla español. Es aproximada: escucha también la frase en un traductor con voz.
 
 ## 1. Antes de empezar: dos avisos
 

@@ -21,7 +21,7 @@ flowchart LR
 
 ## Parts
 
-- `content/`: Zero-knowledge written companion fieldbook (`content/00-guia-completa-desde-cero.md`) plus seven numbered JSON deck specifications covering the full `C_JSD` exam blueprint (`content/01-exam-route-and-business-ai.json` to `content/07-express-review-and-cheat-sheet.json`). Module 07 is a short express review with a one-page cheat sheet. `content/08-simulacro-examen-practico.md` is a written mock exam and has no deck. `content/09-galeria-ilustrada.md` illustrates it with the images in `figures/`.
+- `content/`: Zero-knowledge written companion fieldbook (`content/00-guia-completa-desde-cero.md`) plus seven numbered JSON deck specifications covering the full `C_JSD` exam blueprint (`content/01-exam-route-and-business-ai.json` to `content/07-express-review-and-cheat-sheet.json`). Module 07 is a short express review with a one-page cheat sheet. `content/08-simulacro-examen-practico.md` is a written mock exam and has no deck. `content/09-galeria-ilustrada.md` illustrates it with the images in `figures/`. `content/10-laboratorio-construye-tu-agente.md` is a hands-on lab with no deck.
 - `bibliography/`: Single APA reference catalog (`bibliography/references.json`) of official SAP Learning, SAP Help Portal, SAP Developer Center, and SAP Community guides.
 - `templates/`: Design-system pointer (`templates/README.md`) documenting the sibling `sap_pptx_template` repository (SAP Horizon Executive 2026, masters `M01`–`M12`, `aprendizaje_sap` mode).
 - `scripts/`: Single-command build and UX-lint runner (`scripts/render_all.py`).
