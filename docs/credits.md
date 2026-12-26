@@ -13,6 +13,10 @@ This is an independent study resource. It is not an official SAP product and SAP
 | `assets/photos/collected/sap-ac-north-star-vision.png` | Module 04 | SAP Architecture Center (SAP SE) | Apache-2.0 | https://github.com/SAP/architecture-center |
 | `assets/photos/collected/sap-teched-build-process-automation-ui.png` | Module 05 | SAP TechEd 2025 XP262 (SAP-samples) | Apache-2.0 | https://github.com/SAP-samples/teched2025-XP262 |
 
+## Illustrations in figures/
+
+The 12 `agent-*.jpg` and `extension-*.jpg` images were generated with Google Gemini by the repository owner. They imitate a product screen for study, are not SAP screenshots, and carry a label that says so. The SAP name and logo belong to SAP SE.
+
 ## Icons in the decks
 
 The SAP BTP service and category icons in modules 01, 03 and 05 (`sap-digital-assistant`, `sap-ai-core`, `authorization-management`, `document-grounding`, `object-store-on-sap-btp`, `sap-credential-store`, `identity-authentication`, `sap-audit-log-service`) come from SAP BTP Solution Diagrams by SAP SE, Apache-2.0, https://github.com/SAP/btp-solution-diagrams.

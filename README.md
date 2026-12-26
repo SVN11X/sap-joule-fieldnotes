@@ -36,7 +36,7 @@ For the full route, start with the plain-language companion guide `content/00-gu
 | 06 | `content/06-avatar-defense-simulator.json` | `decks/06_Simulador_Defensa_Avatar_IA_y_Cheat_Sheet.pptx` | 30 | How the exam unfolds, Technical Readiness Checklist, how the exam starts (Activity box), open-book rule, Share your screen, non-AI video recording, wrong-language fix, 24 h schedule, after the exam (badge, certificate and plan B), 4 browser tabs, common testing failures, Practice System plan B, C-A-G formula, weak vs. winning answer duel, 15 spoken practice questions, exam-day rules (Save and view analysis, pause, scoring), 7-day plan |
 | 07 | `content/07-express-review-and-cheat-sheet.json` | `decks/07_Repaso_Expres_y_Hoja_de_1_Pagina.pptx` | 21 | 25-minute express review for learners with attention deficit: 4-day short plan, exam rules and deadlines, exam-day rules, Practice System tasks, 6 official IBD stages, Quick Create vs. Iterative Track, Instructions/Tools/Hooks, MCP vs. A2A vs. n8n, C-A-G, one-page cheat sheet |
 
-To rehearse the whole exam, use `content/08-simulacro-examen-practico.md`: a written mock with 24 original practice questions, model answers in English, a map of the real Joule Studio screens and a sheet to fill in with your own results.
+To rehearse the whole exam, use `content/08-simulacro-examen-practico.md`: a written mock with 24 original practice questions, model answers in English, a map of the real Joule Studio screens and a sheet to fill in with your own results. `content/09-galeria-ilustrada.md` walks through the same steps with 12 AI-generated illustrations, which are not product screenshots.
 
 ## Build and verify
 
