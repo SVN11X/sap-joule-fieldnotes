@@ -247,4 +247,4 @@ Dónde dice que es de solo lectura: __________________________________
 - SAP SE. (2026). *Scenario-Based Assessment FAQs*. SAP Learning. https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs
 - SAP SE. (n.d.). *Agent Extensions*. SAP Help Portal. https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions
 - SAP Community Contributors. (2026). *How I Passed the SAP Certified Joule Studio Developer Exam (C_JSD): A Complete Guide*. SAP Community. https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-i-passed-the-sap-certified-joule-studio-developer-exam-c-jsd-a-complete/ba-p/14523593
-- *How I Passed SAP Joule Studio Certification | Exam Experience, Questions & Preparation* [Video]. (2026). Autor y enlace no identificados. Se consultó una copia local.
+- Artani, S. (2026, 4 de diciembre). *How I Passed SAP Joule Studio Certification | Exam Experience, Questions & Preparation* [Video]. YouTube. https://www.youtube.com/watch?v=KjxwsiBVF5M
