@@ -2,8 +2,6 @@
 
 <!-- An AI tool may draft this file from the real code, never from a guess. It stays a draft until the owner confirms it. Update it in the same change that alters the main flow. Paths in backticks must exist: the check reads them. -->
 
-Status: draft.
-
 ## From start to finish
 
 ```mermaid
@@ -26,7 +24,7 @@ flowchart LR
 - `templates/`: Design-system pointer (`templates/README.md`) documenting the sibling `sap_pptx_template` repository (SAP Horizon Executive 2026, masters `M01`–`M12`, `aprendizaje_sap` mode).
 - `scripts/`: Single-command build and UX-lint runner (`scripts/render_all.py`).
 - `decks/`: The seven compiled `.pptx` decks, committed together with the `content/` change they reflect (`decks/README.md`).
-- `figures/`: AI-generated illustrations for the gallery, each with a source note of the same name (`figures/README.md`).
+- `figures/`: 13 AI-generated illustrations for the gallery, each with a source note of the same name (`figures/README.md`).
 - `docs/`: Repository intent (`docs/goals.md`), shared terminology (`docs/glossary.md`), assumptions (`docs/assumptions.md`), decisions (`docs/decisions/`), third-party credits (`docs/credits.md`), and this guide (`docs/how-it-works.md`).
 
 ## Where to start reading
