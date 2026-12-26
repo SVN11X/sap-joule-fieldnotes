@@ -8,7 +8,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from style_sap_joule import apply_sap_joule_chrome
+from style_sap_joule import add_image_captions, apply_sap_joule_chrome
 
 WORKSPACE = Path(__file__).resolve().parent.parent
 TEMPLATE_REPO = Path(os.environ.get("SAP_PPTX_TEMPLATE_DIR", r"C:\my_drive\Portafolio\sap_pptx_template"))
@@ -77,6 +77,7 @@ def main() -> int:
             continue
 
         apply_sap_joule_chrome(dst, TEMPLATE_REPO)
+        add_image_captions(dst, json.loads(src.read_text(encoding="utf-8")))
 
         l = subprocess.run(
             [sys.executable, str(LINT_SCRIPT), str(dst)],
