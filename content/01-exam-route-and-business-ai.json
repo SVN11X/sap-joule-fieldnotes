@@ -286,7 +286,7 @@
         }
       ],
       "hallazgo": "ahora cada empresa diseña agentes propios con sus reglas y límites.",
-      "notas": "Imagen oficial: SAP Architecture Center (SAP SE), licencia Apache-2.0, fuente assets/photos/collected/sap-ac-autonomous-enterprise.png. Cronología verificada: 2025 primera generación. SAP y n8n anunciaron su alianza en SAP TechEd 2025 (noviembre de 2025, Berlín) para que los agentes de Joule Studio y los de n8n trabajen juntos. El 12 de mayo de 2026, en SAP Sapphire, SAP anunció una inversión minoritaria en n8n y n8n integrado dentro de Joule Studio, con disponibilidad general prevista para el tercer trimestre de 2026. Octubre 2026 despliegue general en TechEd."
+      "notas": "Imagen oficial: SAP Architecture Center (SAP SE), licencia Apache-2.0, fuente assets/photos/collected/sap-ac-autonomous-enterprise.png. Cronología verificada: 2025 primera generación. SAP y n8n anunciaron su alianza en SAP TechEd 2025 (noviembre de 2025, Berlín) para que los agentes de Joule Studio y los de n8n trabajen juntos. El 12 de mayo de 2026, en SAP Sapphire, SAP anunció una inversión minoritaria en n8n y n8n integrado dentro de Joule Studio, con disponibilidad general prevista para el tercer trimestre de 2026. Esa era la meta anunciada. En diciembre de 2026 la ayuda de SAP lo describe como vista previa limitada. Octubre 2026 despliegue general en TechEd."
     },
     {
       "tipo": "capas",
