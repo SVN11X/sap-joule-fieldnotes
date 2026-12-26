@@ -139,7 +139,7 @@
           "icono": "accept"
         }
       ],
-      "notas": "FUENTE OFICIAL: FAQ de evaluación por escenarios https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs . Se inicia desde la página de certificación con Go to Certification Exam o desde el learning journey con Open. Entras con tu SAP Universal ID, sin otro registro. El menú Language está abajo a la izquierda de la vista previa del video. Si el avatar sale en otro idioma, reinicia por completo el navegador, deja el inglés como primer idioma preferido del navegador y borra la caché. Si sigue igual, crea un caso. Ayuda durante el examen: crea un caso con Service Category Scenario Based Assessment. PUNTAJE: la IA analiza la intención semántica, no palabras clave. Cada objetivo recibe de 1 (Insufficient) a 5 (Excellent). Explica con tus palabras y los términos oficiales. PÁGINA DEL EXAMEN (texto oficial visto el 26 de diciembre de 2026): puedes repetir el roleplay con IA hasta aprobar o hasta que se acabe el tiempo. Envía con Submit & Exit antes de que termine el reloj. No cierres la página, porque pierdes el intento y el avance. Usa un computador de escritorio o portátil. REINTENTO: la FAQ general dice que si repruebas y aún queda tiempo puedes reintentar de inmediato como un solo intento. La FAQ de la campaña gratuita dice que el intento fallido se consume. La página del examen de la campaña sí permite repetir mientras quede tiempo. Lee la tuya antes de empezar. LIBRO ABIERTO: puedes usar SAP Help Portal, SAP Joule for Consultants y otras herramientas y recursos, como en un proyecto real. FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs"
+      "notas": "FUENTE OFICIAL: FAQ de evaluación por escenarios https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs . Se inicia desde la página de certificación con Go to Certification Exam o desde el learning journey con Open. Entras con tu SAP Universal ID, sin otro registro. El menú Language está abajo a la izquierda de la vista previa del video. Si el avatar sale en otro idioma, reinicia por completo el navegador, deja el inglés como primer idioma preferido del navegador y borra la caché. Si sigue igual, crea un caso. Ayuda durante el examen: crea un caso con Service Category Scenario Based Assessment. PUNTAJE Y ESTRUCTURA (confirmada en C_JSD_2610, aprobado por el autor con 80 %, 4/5 en los 3 bloques): 24 preguntas en 3 bloques de 8 (agente creado, asistente extendido y Parte 2: SAP AI Beyond the Build), máximo 60 minutos por intento de roleplay dentro de la ventana de 2 horas. Cada objetivo recibe de 1 (Insufficient) a 5 (Excellent). PÁGINA DEL EXAMEN (visto el 26 de diciembre de 2026): puedes usar Retry mientras quede tiempo o pulsar I'm Done, y enviar con Submit & Exit antes de que termine el reloj. No cierres la página, ni siquiera ante una breve interrupción de conexión al calcular la nota, porque el resultado sigue procesándose. LIBRO ABIERTO: puedes usar SAP Help Portal, SAP Joule for Consultants y otras herramientas y recursos, como en un proyecto real."
     },
     {
       "tipo": "portadilla_capitulo",
@@ -376,7 +376,7 @@
           "icono": "shield"
         }
       ],
-      "notas": "Fórmula del módulo 06. Ejemplo con María: C, evitar pagar USD 1,800 de más. A, extendí el agente SAP con Instructions, que es lo disponible hoy. G, solo lectura y firma humana. LÍMITE GA: en el alcance de GA (General Availability) solo se admiten extensiones de tipo Instructions. Tools y Hooks llegan pronto y solo un administrador despliega una extensión. Si el avatar pregunta, explica el diseño y lo que GA soporta hoy. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions CONSEJOS DE QUIENES APROBARON (comunidad, 2026): 1) El avatar espera que hagas preguntas aclaratorias cuando el intent o los requisitos son vagos, como haría un buen desarrollador ante un pedido de negocio poco claro. 2) Antes de explicar algo, ábrelo en pantalla, señala la línea y léela. 3) Elige un idioma y no lo cambies en toda la sesión, tampoco en lo que escribes al agente durante la demo. 4) Di en voz alta los números, umbrales e IDs para que nada se malinterprete. 5) Si tu construcción tiene un punto débil, nómbralo tú primero, di por qué pasó y qué harías para arreglarlo. Fuentes de la comunidad: https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-i-passed-the-sap-certified-joule-studio-developer-exam-c-jsd-a-complete/ba-p/14523593 y https://community.sap.com/t5/artificial-intelligence-blogs-posts/i-passed-the-sap-joule-studio-developer-exam-here-s-what-i-wish-i-d-known/ba-p/14517312"
+      "notas": "Fórmula del módulo 06. Ejemplo con María: C, evitar pagar USD 1,800 de más. A, extendí el agente SAP con Instructions, que es lo disponible hoy. G, solo lectura y firma humana. CLAVE PARA PASAR DE 4/5 A 5/5 (coaching real C_JSD_2610): 1) Cierra todas las partes de cada pregunta con una conclusión concreta de valor de negocio, sin cortar frases estratégicas ni de múltiples reglas. 2) Interpreta métricas (base frente a meta en Intent Summary) y completitud de salida (Preview) en vez de solo leer títulos. 3) Presenta siempre Joule Studio y tus respuestas en inglés, haciendo preguntas aclaratorias si el requisito es vago. LÍMITE GA: hoy solo se admiten extensiones de tipo Instructions. FUENTE OFICIAL: https://help.sap.com/docs/joule-studio/joule-studio/agent-extensions"
     },
     {
       "tipo": "concepto_visual",
@@ -467,7 +467,7 @@
           "color": "amarillo"
         }
       ],
-      "notas": "Un aprendiz reportó 3 bloques de 8 preguntas (ejercicio 1, ejercicio 2 y conceptos de SAP Business AI). Otro aprobado contó 20 preguntas: unas 15 sobre sus dos construcciones y unas 5 sobre la plataforma SAP Business AI, por ejemplo los servicios de SAP AI Core y SAP AI Agent Hub. Los dos relatos coinciden en que la mayoría de las preguntas son sobre lo que tú construiste. Fuente de la comunidad: https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-i-passed-the-sap-certified-joule-studio-developer-exam-c-jsd-a-complete/ba-p/14523593 Es un reporte de la comunidad, no oficial. SAP no publica el número de preguntas."
+      "notas": "Estructura confirmada en C_JSD_2610: 24 preguntas en 3 bloques de 8 (8 agente creado, 8 asistente extendido y 8 Parte 2: SAP AI Beyond the Build: AI Strategy, Governance, and Agent Operations), con máximo 60 minutos por intento de roleplay dentro de la ventana de 2 horas. Otro aprobado contó 20 preguntas en otra sesión."
     },
     {
       "tipo": "quiz",
@@ -478,7 +478,7 @@
       "alternativas": [
         {
           "letra": "A",
-          "texto": "Usar el avatar en español."
+          "texto": "Responder todo sin preparar el idioma inglés."
         },
         {
           "letra": "B",
@@ -553,7 +553,7 @@
           "semana": "Examen"
         }
       ],
-      "notas": "Alternativa sin IA: video grabado (.mp4, menos de 1,000 MB, pantalla y audio), solo en inglés, revisado por personas, resultado en hasta 20 días hábiles. Cómo grabar: en Mac con Shift + Command + 5, en Windows con Microsoft Clipchamp. Si pesa más de 1,000 MB, exporta de nuevo en 720p. Haz una grabación corta de prueba y no esperes al final del plazo para subir. FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/free-joule-studio IDIOMA: las fuentes no coinciden. La página de la certificación ofrece el roleplay en inglés, español, italiano, francés y japonés. La guía de ejercicios del Practice System que muestra un video de diciembre de 2026 dice que todo el examen es en inglés. Lee tu propia guía y prepárate en inglés. Requisito previo: SAP Universal ID con dos correos distintos."
+      "notas": "Alternativa sin IA: video grabado (.mp4, menos de 1,000 MB, pantalla y audio), solo en inglés, revisado por personas, resultado en hasta 20 días hábiles. Cómo grabar: en Mac con Shift + Command + 5, en Windows con Microsoft Clipchamp. Si pesa más de 1,000 MB, exporta de nuevo en 720p. Haz una grabación corta de prueba y no esperes al final del plazo para subir. FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/free-joule-studio IDIOMA: debes hablar y responder en inglés, aunque el avatar de IA pueda hablarte en español o en inglés según la configuración. La página de la certificación ofrece varios idiomas, pero la guía de ejercicios del Practice System vista en un video de diciembre de 2026 pide responder en inglés. Lee tu propia guía primero. Requisito previo: SAP Universal ID con dos correos distintos."
     }
   ],
   "terminos": [
