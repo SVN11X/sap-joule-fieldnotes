@@ -24,14 +24,14 @@ Guarda el texto en un archivo. Lo compararás con lo que genere Joule Studio.
 
 Un *guardrail* es una regla que el agente no debe romper. Escribe uno de cada tipo para el caso de María.
 
-| Tipo de límite | Pregunta que responde | Ejemplo |
+| Código y tipo | Pregunta que responde | Ejemplo |
 | :--- | :--- | :--- |
-| Solo lectura | ¿Puede cambiar algo? | No paga ni modifica facturas |
-| Alcance | ¿De qué temas habla? | Solo facturas y contratos |
-| Exactitud | ¿De dónde salen las cifras? | De la herramienta, nunca estimadas |
-| Datos faltantes | ¿Qué hace si falta algo? | Lo dice y detiene la comparación |
-| Privacidad | ¿Qué datos personales muestra? | Solo los necesarios para la tarea |
-| Recomendación | ¿Puede opinar sin datos? | Cita el dato que la justifica |
+| `G1` Solo lectura | ¿Puede cambiar algo? | No paga ni modifica facturas |
+| `G2` Alcance | ¿De qué temas habla? | Solo facturas y contratos |
+| `G3` Exactitud | ¿De dónde salen las cifras? | De la herramienta, nunca estimadas |
+| `G4` Datos faltantes | ¿Qué hace si falta algo? | Lo dice y detiene la comparación |
+| `G5` Privacidad | ¿Qué datos personales muestra? | Solo los necesarios para la tarea |
+| `G6` Recomendación | ¿Puede opinar sin datos? | Cita el dato que la justifica |
 
 **Reto:** el equipo pide sumar órdenes de compra. Decide qué límites cambian y cuáles quedan igual. *Pista: cambia el alcance y agregas una herramienta de lectura.*
 
@@ -65,8 +65,8 @@ flowchart LR
 3. Genera **Requirements** y busca tus seis límites. Si falta uno, agrégalo.
 4. Genera **Specifications** y revisa que cada herramienta sea de solo lectura.
 5. Genera la solución. Abre el **System Prompt** y confirma cuándo usa cada herramienta.
-6. En **Testing**, pulsa **Test Solution** y anota los resultados.
-7. En **Preview with Mock Data**, escribe tus seis pruebas.
+6. En **Testing**, **Overview**, pulsa **Test Solution** y anota los resultados (`prebuilt_tests` y `coverage.json`, incluyendo pruebas funcionales y *malicious tests*). Si alguna prueba falla, revisa `Requirements.md`, el *system prompt* y los límites antes de reintentar.
+7. En **Preview with Mock Data** (los datos simulados viven en **File Tree**, `assets`, `<tu-agente>`, `mcp-mock.json`), escribe tus seis pruebas.
 8. Después de cada una, abre **Console** y mira **Traces** y **Logs**.
 
 No pulses **Deploy** si tu enunciado no lo pide.
@@ -88,7 +88,7 @@ Con esto tienes una historia propia: qué cambiaste, qué pasó y cómo lo resol
 4. Agrega el límite de solo lectura.
 5. Diseña una prueba por regla, una con dos reglas y una para el límite.
 
-Artani (2026) cuenta que las pruebas de una extensión solo se generan después de desplegarla. Si no la desplegaste, tus pruebas son un **plan**. Anótalas así.
+Artani (2026) cuenta que las pruebas de una extensión solo se generan después de desplegarla. Sin desplegar, **Testing**, **Overview** muestra `Tests: 0` y `Status: Not Deployed`, así que tus pruebas quedan como un **plan**. Anótalas así.
 
 ## 7. Tu registro
 
@@ -107,11 +107,11 @@ Llena esta tabla con lo que viste. Si una prueba falló, escribe que falló.
 
 Con tu solución abierta y sin leer notas, explica cada punto en menos de un minuto:
 
-1. El problema y para quién lo resolviste.
-2. El límite más importante y dónde está escrito.
-3. Una prueba que falló, o el error que provocaste, y cómo lo arreglaste.
-4. Algo que agregó Joule Studio y por qué lo aceptaste o lo quitaste.
-5. Qué harías distinto en una segunda versión.
+1. El problema y para quién lo resolviste, leyendo e interpretando las métricas base y meta en **Intent Summary**.
+2. El límite más importante (`G1` a `G6`) y dónde está escrito.
+3. Si la salida de **Preview** estuvo completa con todas sus secciones, qué significan los números y cómo detectarías si faltó una sección.
+4. Una prueba que falló, o el error que provocaste, y cómo lo arreglaste.
+5. Qué harías distinto en una segunda versión, cerrando cada respuesta con una frase de valor de negocio.
 
 Si te trabas en uno, vuelve a ese paso del laboratorio. Después ensaya con `content/08-simulacro-examen-practico.md`.
 
