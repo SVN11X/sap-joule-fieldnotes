@@ -4,6 +4,19 @@ Doce ilustraciones para recorrer con la vista el simulacro de `content/08-simula
 
 Úsalas para entender el orden y qué explicar en cada paso. No las muestres en el examen: ahí el avatar pide ver tu propio agente. Cada lámina dice dónde está esa información en el producto real.
 
+Esta es la **versión B** de la práctica. La **versión A** es el simulacro escrito, con otro caso y con pronunciación. Al terminar cada lámina, responde la pregunta equivalente:
+
+| Láminas | Preguntas del simulacro |
+| :--- | :--- |
+| 1 a 3 | 1, 2 y 3 |
+| 4 | 5 |
+| 5 y 6 | 6 y 7 |
+| 7 | 8 |
+| 8 y 9 | 9 y 10 |
+| 10 | 11 |
+| 11 | 12 |
+| 12 | 13 |
+
 ## Tu agente: revisión de facturación
 
 ### 1. El prompt del agente
