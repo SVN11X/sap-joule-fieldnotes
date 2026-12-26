@@ -21,12 +21,12 @@ flowchart LR
 
 ## Parts
 
-- `content/`: Zero-knowledge written companion fieldbook (`content/00-guia-completa-desde-cero.md`) plus seven numbered JSON deck specifications covering the full `C_JSD` exam blueprint (`content/01-exam-route-and-business-ai.json` to `content/07-express-review-and-cheat-sheet.json`). Module 07 is a short express review with a one-page cheat sheet.
+- `content/`: Zero-knowledge written companion fieldbook (`content/00-guia-completa-desde-cero.md`) plus seven numbered JSON deck specifications covering the full `C_JSD` exam blueprint (`content/01-exam-route-and-business-ai.json` to `content/07-express-review-and-cheat-sheet.json`). Module 07 is a short express review with a one-page cheat sheet. `content/08-simulacro-examen-practico.md` is a written mock exam and has no deck. `content/09-galeria-ilustrada.md` illustrates it with the images in `figures/`.
 - `bibliography/`: Single APA reference catalog (`bibliography/references.json`) of official SAP Learning, SAP Help Portal, SAP Developer Center, and SAP Community guides.
 - `templates/`: Design-system pointer (`templates/README.md`) documenting the sibling `sap_pptx_template` repository (SAP Horizon Executive 2026, masters `M01`–`M12`, `aprendizaje_sap` mode).
 - `scripts/`: Single-command build and UX-lint runner (`scripts/render_all.py`).
 - `decks/`: The seven compiled `.pptx` decks, committed together with the `content/` change they reflect (`decks/README.md`).
-- `figures/`: Placeholder for custom source figures and exports (`figures/README.md`).
+- `figures/`: AI-generated illustrations for the gallery, each with a source note of the same name (`figures/README.md`).
 - `docs/`: Repository intent (`docs/goals.md`), shared terminology (`docs/glossary.md`), assumptions (`docs/assumptions.md`), decisions (`docs/decisions/`), third-party credits (`docs/credits.md`), and this guide (`docs/how-it-works.md`).
 
 ## Where to start reading

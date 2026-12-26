@@ -3,7 +3,7 @@
   "modo_uso": "aprendizaje_sap",
   "organizacion_autora": "",
   "pie_marca": "Guía completa desde cero | Joule Studio | Módulo 06",
-  "tesis_central": "¿Cómo ordenar tus pantallas, planificar las 24 horas con descansos y responder al avatar en español sin bloquearte?",
+  "tesis_central": "¿Cómo ordenar tus pantallas, planificar las 24 horas con descansos y responder al avatar sin bloquearte?",
   "fecha_estimacion": "Edición 2026",
   "creditos_incluidos": true,
   "transiciones": {
@@ -33,7 +33,7 @@
       "tipo": "portada",
       "etiqueta": "Módulo 06 de 07 | Entrenamiento Final Anti-Estrés",
       "titulo": "Superar la charla con el [[Avatar IA]] sin bloquearte",
-      "subtitulo": "Pantallas listas, bloques cortos de 24 h, fórmula de 3 frases y simulacro en español.",
+      "subtitulo": "Pantallas listas, bloques cortos de 24 h, fórmula de 3 frases y simulacro completo.",
       "notas": "PORTADA MÓDULO 06 (25 láminas): te entrena para la experiencia real del examen con bloques cortos, calma mental y respuestas modelo listas."
     },
     {
@@ -59,7 +59,7 @@
         {
           "frase": "Si me trabo en inglés repruebo de inmediato.",
           "veredicto": "mito",
-          "motivo": "El examen está en español y evalúa tu criterio real."
+          "motivo": "Evalúa tu criterio. Prepárate en inglés y pide repetir."
         },
         {
           "frase": "Debo trabajar 20 horas sin dormir para terminar.",
@@ -72,7 +72,7 @@
           "motivo": "El checklist técnico oficial valida todo sin estrés."
         }
       ],
-      "notas": "RECUERDA: antes de inscribirte al Practice System verifica 2 correos en tu SAP Universal ID y completa el Technical Readiness Checklist en la página oficial del examen. CAMPAÑA GRATUITA: no se envía correo de confirmación, la confirmación aparece en la página de inscripción. No necesitas subaccount personal de BTP ni suscripción a Joule Studio. Para aprobar son necesarias dos actividades: los ejercicios del Practice System y el examen por escenarios. Fuente: https://learning.sap.com/helpcenter/certification-support/free-joule-studio"
+      "notas": "IDIOMA: las fuentes no coinciden. La página de la certificación ofrece el roleplay en inglés, español, italiano, francés y japonés. La guía de ejercicios del Practice System que muestra un video de diciembre de 2026 dice que todo el examen es en inglés. Lee tu propia guía y prepárate en inglés. RECUERDA: antes de inscribirte al Practice System verifica 2 correos en tu SAP Universal ID y completa el Technical Readiness Checklist en la página oficial del examen. CAMPAÑA GRATUITA: no se envía correo de confirmación, la confirmación aparece en la página de inscripción. No necesitas subaccount personal de BTP ni suscripción a Joule Studio. Para aprobar son necesarias dos actividades: los ejercicios del Practice System y el examen por escenarios. Fuente: https://learning.sap.com/helpcenter/certification-support/free-joule-studio"
     },
     {
       "tipo": "tarjetas",
@@ -115,7 +115,7 @@
       "titular": "Tres reglas del [[día del examen]] antes de pulsar [[Start]]",
       "idea_clave": {
         "etiqueta": "Cuenta atrás",
-        "texto": "Al pulsar **Start the Certification Exam** el reloj ya corre."
+        "texto": "El reloj ya corre. **No cierres la página** o pierdes el intento."
       },
       "tarjetas": [
         {
@@ -135,12 +135,12 @@
         {
           "etiqueta": "3. Antes de enviar",
           "titulo": "Save and view analysis",
-          "detalle": "Mira tu nota. Si aprobaste, envía el examen.",
+          "detalle": "Mira tu nota. Envía a tiempo con **Submit & Exit**.",
           "color_hex": "#188918",
           "icono": "accept"
         }
       ],
-      "notas": "REGLAS DEL DÍA DEL EXAMEN (FAQ oficial https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs). Se inicia desde la página de certificación con Go to Certification Exam, o desde el learning journey con Open. En el primer arranque el micrófono es obligatorio y la cámara es opcional. Entras al roleplay con tu SAP Universal ID, sin otro registro. El botón de pausa congela el roleplay con IA, pero no detiene la cuenta atrás general del examen. El menú Language está abajo a la izquierda de la vista previa del video. Si el avatar sale en otro idioma, la FAQ pide reiniciar por completo el navegador, dejar el inglés como primer idioma preferido del navegador y borrar la caché. Si sigue igual, crea un caso. La evaluación admite 22 idiomas. Si necesitas ayuda durante el examen, crea un caso con Service Category Scenario Based Assessment. REINTENTO: la FAQ general dice que si repruebas y aún queda tiempo en el reloj puedes reintentar de inmediato y cuenta como un solo intento. La FAQ de la campaña gratuita dice que un intento fallido se consume y no menciona esto. Confirma con soporte de SAP antes de confiar en el reintento. Fuente campaña: https://learning.sap.com/helpcenter/certification-support/free-joule-studio EN LA CHARLA: habla como si guiaras a un cliente real, con calma y a fondo. El avatar no te interrumpe, y es mejor dar más información que poca. Para mejorar una respuesta di algo como let me start again. Cuando respondes todo, la IA termina sola y pulsas Save and View Analysis. Luego recibes consejos de coaching y comentarios con fortalezas y áreas por mejorar. El examen por escenarios no tiene supervisión (no proctored) y se rige por los SAP Standard Terms and Conditions. SOPORTE: SAP Learning support atiende de lunes a viernes, 24 horas al día, y responde la mayoría de los casos en 24 horas. La campaña gratuita no incluye contenido de SAP Learning Hub, sesiones en vivo ni intentos de certificación comerciales. FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs , https://learning.sap.com/helpcenter/certification-support/free-joule-studio"
+      "notas": "REGLAS DEL DÍA DEL EXAMEN (FAQ oficial https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs). Se inicia desde la página de certificación con Go to Certification Exam, o desde el learning journey con Open. En el primer arranque el micrófono es obligatorio y la cámara es opcional. Entras al roleplay con tu SAP Universal ID, sin otro registro. El botón de pausa congela el roleplay con IA, pero no detiene la cuenta atrás general del examen. El menú Language está abajo a la izquierda de la vista previa del video. Si el avatar sale en otro idioma, la FAQ pide reiniciar por completo el navegador, dejar el inglés como primer idioma preferido del navegador y borrar la caché. Si sigue igual, crea un caso. La evaluación admite 22 idiomas. Si necesitas ayuda durante el examen, crea un caso con Service Category Scenario Based Assessment. PÁGINA DEL EXAMEN (texto oficial visto el 26 de diciembre de 2026): puedes repetir el roleplay con IA hasta aprobar o hasta que se acabe el tiempo. Envía con Submit & Exit antes de que termine el reloj. No cierres la página, porque pierdes el intento y el avance. Usa un computador de escritorio o portátil. REINTENTO: la FAQ general dice que si repruebas y aún queda tiempo en el reloj puedes reintentar de inmediato y cuenta como un solo intento. La FAQ de la campaña gratuita dice que un intento fallido se consume y no menciona esto. La página del examen de la campaña sí permite repetir mientras quede tiempo. Lee la tuya antes de empezar. Fuente campaña: https://learning.sap.com/helpcenter/certification-support/free-joule-studio EN LA CHARLA: habla como si guiaras a un cliente real, con calma y a fondo. El avatar no te interrumpe, y es mejor dar más información que poca. Para mejorar una respuesta di algo como let me start again. Cuando respondes todo, la IA termina sola y pulsas Save and View Analysis. Luego recibes consejos de coaching y comentarios con fortalezas y áreas por mejorar. El examen por escenarios no tiene supervisión (no proctored) y se rige por los SAP Standard Terms and Conditions. SOPORTE: SAP Learning support atiende de lunes a viernes, 24 horas al día, y responde la mayoría de los casos en 24 horas. La campaña gratuita no incluye contenido de SAP Learning Hub, sesiones en vivo ni intentos de certificación comerciales. FUENTE OFICIAL: https://learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs , https://learning.sap.com/helpcenter/certification-support/free-joule-studio"
     },
     {
       "tipo": "tarjetas",
@@ -448,6 +448,39 @@
       "tipo": "portadilla_capitulo",
       "capitulo": 3,
       "notas": "CAPÍTULO 3: simulacro práctico cubriendo 3 bloques de 8 preguntas (24 en total). Es un reporte de la comunidad, no una cifra oficial de SAP. Otro aprobado contó 20 preguntas: unas 15 sobre sus dos construcciones y unas 5 sobre la plataforma SAP Business AI, por ejemplo los servicios de SAP AI Core y SAP AI Agent Hub. Los dos relatos coinciden en que la mayoría de las preguntas son sobre lo que tú construiste. Fuente de la comunidad: https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-i-passed-the-sap-certified-joule-studio-developer-exam-c-jsd-a-complete/ba-p/14523593"
+    },
+    {
+      "tipo": "hoja_de_ruta",
+      "capitulo": 3,
+      "subtema": "Así se ve el examen",
+      "titular": "El examen recorre [[tu agente]], [[tu extensión]] y los [[conceptos]]",
+      "fases": [
+        {
+          "fase": "1. Tu agente",
+          "horizonte": "Unas 8 preguntas",
+          "entregable": "Abre **Intent**, **Requirements**, **Testing** y **Preview**.",
+          "color": "azul"
+        },
+        {
+          "fase": "2. Tu extensión",
+          "horizonte": "Unas 8 preguntas",
+          "entregable": "Explica tus **reglas**, su orden y el límite.",
+          "color": "teal"
+        },
+        {
+          "fase": "3. Conceptos",
+          "horizonte": "Unas 8 preguntas",
+          "entregable": "Une **Agent Hub**, **MCP** y **A2A** con tu caso.",
+          "color": "indigo"
+        },
+        {
+          "fase": "4. Tu nota",
+          "horizonte": "Al terminar",
+          "entregable": "Pulsa **Save and view analysis**.",
+          "color": "verde"
+        }
+      ],
+      "notas": "ESTRUCTURA REPORTADA POR LA COMUNIDAD, NO OFICIAL. Otra persona contó 20 preguntas. El simulacro completo, con 24 preguntas originales y respuestas modelo en inglés, está en content/08-simulacro-examen-practico.md. IDIOMA: las fuentes no coinciden. La página de la certificación ofrece el roleplay en inglés, español, italiano, francés y japonés. La guía de ejercicios del Practice System que muestra un video de diciembre de 2026 dice que todo el examen es en inglés. Lee tu propia guía y prepárate en inglés. Muestra solo tu trabajo real y lee tus propias cifras. Si no desplegaste la extensión, presenta sus pruebas como un plan, no como un resultado."
     },
     {
       "tipo": "repaso",

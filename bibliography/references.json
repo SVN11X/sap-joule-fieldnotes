@@ -685,6 +685,16 @@
       "source": "SAP Help Portal",
       "url": "https://help.sap.com/docs/latest/4a368c163b08418890a406d413933ba7/63a30a4ac00811d2851c0000e8a57770.html",
       "apa": "SAP SE. (n.d.). System Landscape. SAP Help Portal. https://help.sap.com/docs/latest/4a368c163b08418890a406d413933ba7/63a30a4ac00811d2851c0000e8a57770.html"
+    },
+    {
+      "id": "youtube-artani-cjsd-exam",
+      "type": "video",
+      "author": "Artani, S.",
+      "year": 2026,
+      "title": "How I Passed SAP Joule Studio Certification | Exam Experience, Questions & Preparation",
+      "source": "YouTube",
+      "url": "https://www.youtube.com/watch?v=KjxwsiBVF5M",
+      "apa": "Artani, S. (2026, December 4). How I Passed SAP Joule Studio Certification | Exam Experience, Questions & Preparation [Video]. YouTube. https://www.youtube.com/watch?v=KjxwsiBVF5M"
     }
   ]
 }

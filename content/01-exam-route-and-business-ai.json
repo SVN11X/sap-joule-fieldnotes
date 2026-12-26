@@ -69,7 +69,7 @@
         {
           "frase": "El examen es solo un cuestionario cerrado en inglés.",
           "veredicto": "mito",
-          "motivo": "Construyes soluciones reales y conversas con un avatar en español."
+          "motivo": "Construyes soluciones reales y hablas con un avatar en inglés."
         },
         {
           "frase": "Puedo estudiar gratis antes de activar el reloj de 24 horas.",
@@ -877,7 +877,7 @@
           "criterio": "Charla 2 h",
           "actual": "Marcar A, B, C o D",
           "propuesta": "Avatar pide **ver** y **explicar** tu trabajo",
-          "delta": "En español",
+          "delta": "Prepara inglés",
           "delta_color": "azul"
         },
         {
@@ -888,7 +888,7 @@
           "delta_color": "verde"
         }
       ],
-      "notas": "CÓMO ES EL EXAMEN SEGÚN SAP: un avatar de IA te pide mostrar los agentes que construiste en el Practice System y responder preguntas sobre ellos. Si te pide ver tu pantalla, usa el botón Share your screen, junto a Start. SAP advierte que saltarse los ejercicios o la guía del examen es la causa más común de reprobar. OPCIÓN SIN IA: puedes grabar un video en inglés (.mp4, menos de 1.000 MB), revisado por personas, con resultado en hasta 20 días hábiles. ESTRUCTURA REPORTADA POR LA COMUNIDAD, NO OFICIAL (SAP no publica el número de preguntas): un aprobado contó 3 bloques de 8 preguntas. Otro aprobado contó 20 preguntas: unas 15 sobre sus dos construcciones y unas 5 sobre la plataforma SAP Business AI, por ejemplo los servicios de SAP AI Core y SAP AI Agent Hub. Los dos relatos coinciden en que la mayoría de las preguntas son sobre lo que tú construiste. Fuente de la comunidad: https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-i-passed-the-sap-certified-joule-studio-developer-exam-c-jsd-a-complete/ba-p/14523593 Mapa del primer relato: Bloque 1 sobre tu Ejercicio Práctico 1 (Custom Agent), Bloque 2 sobre tu Ejercicio Práctico 2 (Extensión) y Bloque 3 conceptual sobre SAP Business AI y SAP Autonomous Enterprise. Úsalo como mapa de práctica. QUÉ EVALÚA (anuncio oficial de SAP Learning): cuatro áreas. Intent-based development, crear y extender agentes, anclar el agente en el contexto de negocio de SAP, y despliegue y ciclo de vida. FUENTE OFICIAL: https://community.sap.com/t5/sap-learning-blog-posts/introducing-joule-studio-certification-build-real-world-ai-skills-practice/ba-p/14511559",
+      "notas": "CÓMO ES EL EXAMEN SEGÚN SAP: un avatar de IA te pide mostrar los agentes que construiste en el Practice System y responder preguntas sobre ellos. Si te pide ver tu pantalla, usa el botón Share your screen, junto a Start. SAP advierte que saltarse los ejercicios o la guía del examen es la causa más común de reprobar. IDIOMA: las fuentes no coinciden. La página de la certificación ofrece el roleplay en inglés, español, italiano, francés y japonés. La guía de ejercicios del Practice System que muestra un video de diciembre de 2026 dice que todo el examen es en inglés. Lee tu propia guía y prepárate en inglés. OPCIÓN SIN IA: puedes grabar un video en inglés (.mp4, menos de 1.000 MB), revisado por personas, con resultado en hasta 20 días hábiles. ESTRUCTURA REPORTADA POR LA COMUNIDAD, NO OFICIAL (SAP no publica el número de preguntas): un aprobado contó 3 bloques de 8 preguntas. Otro aprobado contó 20 preguntas: unas 15 sobre sus dos construcciones y unas 5 sobre la plataforma SAP Business AI, por ejemplo los servicios de SAP AI Core y SAP AI Agent Hub. Los dos relatos coinciden en que la mayoría de las preguntas son sobre lo que tú construiste. Fuente de la comunidad: https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-i-passed-the-sap-certified-joule-studio-developer-exam-c-jsd-a-complete/ba-p/14523593 Mapa del primer relato: Bloque 1 sobre tu Ejercicio Práctico 1 (Custom Agent), Bloque 2 sobre tu Ejercicio Práctico 2 (Extensión) y Bloque 3 conceptual sobre SAP Business AI y SAP Autonomous Enterprise. Úsalo como mapa de práctica. QUÉ EVALÚA (anuncio oficial de SAP Learning): cuatro áreas. Intent-based development, crear y extender agentes, anclar el agente en el contexto de negocio de SAP, y despliegue y ciclo de vida. FUENTE OFICIAL: https://community.sap.com/t5/sap-learning-blog-posts/introducing-joule-studio-certification-build-real-world-ai-skills-practice/ba-p/14511559",
       "etiqueta_actual": "Examen clásico",
       "etiqueta_propuesta": "Examen práctico"
     },
@@ -955,10 +955,10 @@
         },
         {
           "letra": "D",
-          "texto": "Estudiar solo en inglés porque el examen no existe en español."
+          "texto": "Estudiar solo teoría porque el examen no tiene práctica."
         }
       ],
-      "explicacion": "Reclama el cupón antes del [[31 dic 2026]] y pregunta a SAP hasta qué día puedes rendir. Las [[24 horas]] corren al abrir el Practice System. Rinde en [[español]].",
+      "explicacion": "Reclama el cupón antes del [[31 dic 2026]] y pregunta a SAP hasta qué día puedes rendir. Las [[24 horas]] corren al abrir el Practice System. Prepárate en [[inglés]].",
       "notas": "QUIZ 2 MÓDULO 01: asegura que nadie pierda su intento gratis por desconocer la regla de las 24 horas. FECHAS OFICIALES: cupón hasta el 31 de diciembre de 2026 y examen hasta el 31 de enero de 2027, plazo que conviene confirmar con soporte de SAP porque la FAQ de la campaña da dos fechas. FUENTE OFICIAL: https://learning.sap.com/joule-studio-certification"
     },
     {
