@@ -7,7 +7,7 @@ from pathlib import Path
 from pptx import Presentation
 from pptx.dml.color import RGBColor
 from pptx.enum.shapes import MSO_SHAPE
-from pptx.util import Inches
+from pptx.util import Inches, Pt
 
 DEEP_COBALT = RGBColor(0x00, 0x2A, 0x86)
 HORIZON_BLUE = RGBColor(0x00, 0x70, 0xF2)
@@ -57,4 +57,34 @@ def apply_sap_joule_chrome(pptx_path: Path, template_repo: Path, workspace: Path
         _add_bg_rect(slide, Inches(0.0), Inches(0.0), Inches(0.14), Inches(1.265), JOULE_INDIGO, "SAP Joule Spine Crown")
         _add_bg_rect(slide, Inches(0.0), Inches(1.265), Inches(0.14), slide_h - Inches(1.265), DEEP_COBALT, "SAP Cobalt Spine")
 
+    prs.save(str(pptx_path))
+
+
+def add_image_captions(pptx_path: Path, spec: dict) -> None:
+    """Write `visual.pie` under the framed picture of its slide. The template compiler has no caption field."""
+    captions = [
+        lam["visual"].get("pie")
+        for lam in spec["laminas"]
+        if lam.get("tipo") == "concepto_visual" and lam.get("pasos") and (lam.get("visual") or {}).get("imagen")
+    ]
+    if not any(captions):
+        return
+    prs = Presentation(str(pptx_path))
+    framed = [(slide, shape) for slide in prs.slides for shape in slide.shapes if shape.name == "!!Diagram frame"]
+    if len(framed) != len(captions):
+        raise ValueError(f"{pptx_path.name}: {len(framed)} framed pictures for {len(captions)} image slides in the spec")
+    for (slide, frame), caption in zip(framed, captions):
+        if not caption:
+            continue
+        font_name = next(s for s in slide.shapes if s.name == "Rail takeaway").text_frame.paragraphs[0].runs[0].font.name
+        box = slide.shapes.add_textbox(frame.left, frame.top + frame.height + Inches(0.06), frame.width, Inches(0.30))
+        box.name = "Image caption"
+        tf = box.text_frame
+        tf.margin_left = tf.margin_right = tf.margin_top = tf.margin_bottom = 0
+        run = tf.paragraphs[0].add_run()
+        run.text = caption
+        run.font.name = font_name
+        run.font.size = Pt(12)
+        run.font.bold = True
+        run.font.color.rgb = DEEP_COBALT
     prs.save(str(pptx_path))
