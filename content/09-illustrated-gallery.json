@@ -1,0 +1,576 @@
+{
+  "titulo_presentacion": "Módulo 09: Galería ilustrada de Joule Studio (13 pantallas paso a paso)",
+  "modo_uso": "aprendizaje_sap",
+  "organizacion_autora": "",
+  "pie_marca": "Guía completa desde cero | Joule Studio | Módulo 09",
+  "tesis_central": "¿Cómo se ve el recorrido completo de tu agente y tu extensión en las trece pantallas clave del examen?",
+  "fecha_estimacion": "Edición 2026",
+  "creditos_incluidos": true,
+  "siglas_comunes": [
+    "LLM",
+    "TTL"
+  ],
+  "transiciones": {
+    "modo": "morph_y_fade",
+    "animaciones_progresivas": true,
+    "revelado": "clic"
+  },
+  "capitulos": [
+    {
+      "titulo": "Tu Agente (01 a 09)",
+      "resumen": "Nueve ilustraciones de intención, prompt, guardrails, pruebas, Preview y consola",
+      "icono": "simulate"
+    },
+    {
+      "titulo": "Tu Extensión (10 a 13)",
+      "resumen": "Cuatro ilustraciones de Clean Core, panel comparativo, reglas y Not Deployed",
+      "icono": "puzzle"
+    }
+  ],
+  "laminas": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Módulo 09 de 10 | Versión B Ilustrada",
+      "titulo": "Galería ilustrada en [[13 pantallas]]",
+      "subtitulo": "Ilustraciones hechas con IA para estudiar el orden. No son capturas de SAP ni deben mostrarse en el examen.",
+      "notas": "PORTADA MÓDULO 09: versión visual de content/09-galeria-ilustrada.md. Todas las láminas integran las 13 ilustraciones locales de figures/ generadas con Google Gemini por el autor. No son capturas oficiales de Joule Studio; los menús y cifras son ejemplos de estudio."
+    },
+    {
+      "tipo": "agenda",
+      "titular": "Dos bloques recorren [[tu agente]] y [[tu extensión]] en trece láminas",
+      "notas": "AGENDA: primero vemos las 9 pantallas de un agente propio de revisión de facturación y luego las 4 pantallas de una extensión de cierre financiero. Al terminar cada pantalla, ensaya la pregunta equivalente del Módulo 08."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 1,
+      "notas": "CAPÍTULO 1: recorrido visual del agente propio (láminas 1 a 9 de la galería)."
+    },
+    {
+      "tipo": "tabla",
+      "capitulo": 1,
+      "subtema": "Mapa galería",
+      "titular": "Cómo se conectan las [[13 láminas]] con las [[preguntas del simulacro]]",
+      "encabezados": [
+        "Láminas",
+        "Pantalla ilustrada",
+        "Pregunta"
+      ],
+      "filas": [
+        [
+          "1 y 2",
+          "Intent Summary detallado y compacto",
+          "P1 Negocio"
+        ],
+        [
+          "3, 4 y 5",
+          "System Prompt, panel y G1 a G6",
+          "P2 a P4"
+        ],
+        [
+          "6 a 9",
+          "Testing, Preview, rechazo y Logs",
+          "P5 a P8"
+        ],
+        [
+          "10 a 13",
+          "Extensión, panel, reglas y Not Deployed",
+          "P9 a P13"
+        ]
+      ],
+      "nota": "Úsalas para orientarte antes de abrir tu Practice System.",
+      "notas": "VERSIÓN A Y B: este deck es la versión B ilustrada (caso revisión de facturación). La versión A es content/08-simulacro-examen-practico.md (caso Factura 90412 de María con pronunciación en inglés)."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 1,
+      "subtema": "Pantalla 01",
+      "titular": "Resumen detallado de la [[intención]] con metas medibles",
+      "progreso": {
+        "actual": 1,
+        "total": 8
+      },
+      "etiqueta_rail": "QUÉ SEÑALAR",
+      "visual": {
+        "imagen": "assets/photos/bg-arquitectura-clean-core.png",
+        "ajuste": "contener",
+        "figura_local": "figures/agent-01-intent-summary-detailed.jpg",
+        "pie": "Ilustración IA (no captura SAP) | Simulacro P1"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Qué aprender",
+          "detalle": "Contexto de negocio, meta del agente y tabla **Business Goals**."
+        },
+        {
+          "titulo": "2. En Joule real",
+          "detalle": "Vive en **Solution Progress**, **Intent Summary** (`Intent.md`)."
+        },
+        {
+          "titulo": "3. Al defender",
+          "detalle": "Lee e interpreta cifras de **línea base frente a meta**."
+        }
+      ],
+      "hallazgo": "los datos de prueba viven en File Tree y mcp-mock.json.",
+      "notas": "PANTALLA 01 (agent-01-intent-summary-detailed.jpg): ilustra el archivo Intent.md con Business Goals & Success Criteria. Recuerda: nunca leas solo títulos; interpreta los números base frente a la meta en inglés."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 1,
+      "subtema": "Pantalla 02",
+      "titular": "Variante compacta del [[Intent Summary]] para respuestas de 30 s",
+      "progreso": {
+        "actual": 2,
+        "total": 8
+      },
+      "etiqueta_rail": "QUÉ SEÑALAR",
+      "visual": {
+        "imagen": "assets/photos/bg-arquitectura-clean-core.png",
+        "ajuste": "contener",
+        "figura_local": "figures/agent-02-intent-summary.jpg",
+        "pie": "Ilustración IA (no captura SAP) | Simulacro P1"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Qué aprender",
+          "detalle": "Dos métricas clave: **tiempo de revisión** y **solo lectura**."
+        },
+        {
+          "titulo": "2. En Joule real",
+          "detalle": "Abre `Intent.md` desde **Solution Progress** o **File Tree**."
+        },
+        {
+          "titulo": "3. Al defender",
+          "detalle": "Úsalo para dar un resumen rápido de 30 segundos con impacto."
+        }
+      ],
+      "hallazgo": "dos métricas claras bastan para abrir la defensa.",
+      "notas": "PANTALLA 02 (agent-02-intent-summary.jpg): variante corta de Intent Summary útil para ensayar la Pregunta 1 del simulacro sin perder tiempo."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 1,
+      "subtema": "Pantalla 03",
+      "titular": "El [[System Prompt]] fija rol, servidores MCP y salida de 6 secciones",
+      "progreso": {
+        "actual": 3,
+        "total": 8
+      },
+      "etiqueta_rail": "QUÉ SEÑALAR",
+      "visual": {
+        "imagen": "assets/photos/bg-arquitectura-clean-core.png",
+        "ajuste": "contener",
+        "figura_local": "figures/agent-03-system-prompt.jpg",
+        "pie": "Ilustración IA (no captura SAP) | Simulacro P3"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Qué aprender",
+          "detalle": "Rol solo lectura, servidores **MCP** y salida de **6 bloques**."
+        },
+        {
+          "titulo": "2. En Joule real",
+          "detalle": "Está en **Solution Artifacts**, tu agente, **System Prompt**."
+        },
+        {
+          "titulo": "3. Al defender",
+          "detalle": "Explica qué herramienta usa para factura, contrato o comparación."
+        }
+      ],
+      "hallazgo": "el ruteo explícito evita llamar herramientas de más.",
+      "notas": "PANTALLA 03 (agent-03-system-prompt.jpg): muestra cómo el prompt conecta los servidores MCP de facturación, contrato y avisos de pago y exige seis secciones en la respuesta."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 1,
+      "subtema": "Pantalla 04",
+      "titular": "Compara el prompt generado con tu [[mensaje original]] del panel derecho",
+      "progreso": {
+        "actual": 4,
+        "total": 8
+      },
+      "etiqueta_rail": "QUÉ SEÑALAR",
+      "visual": {
+        "imagen": "assets/photos/bg-arquitectura-clean-core.png",
+        "ajuste": "contener",
+        "figura_local": "figures/agent-04-system-prompt-panel.jpg",
+        "pie": "Ilustración IA (no captura SAP) | Simulacro P3"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Qué aprender",
+          "detalle": "Panel derecho guarda tu **Original Agent Prompt**."
+        },
+        {
+          "titulo": "2. En Joule real",
+          "detalle": "Aparece en el historial del chat de **Joule** a la derecha."
+        },
+        {
+          "titulo": "3. Al defender",
+          "detalle": "Guarda tu primer prompt en texto aparte por si se recorta."
+        }
+      ],
+      "hallazgo": "el historial del chat puede recortarse si conversas mucho.",
+      "notas": "PANTALLA 04 (agent-04-system-prompt-panel.jpg): muestra la comparación entre instrucciones generadas y el prompt inicial del autor en el panel derecho."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 1,
+      "subtema": "Pantalla 05",
+      "titular": "Los seis límites del agente ([[G1 a G6]]) en Requirements",
+      "progreso": {
+        "actual": 5,
+        "total": 8
+      },
+      "etiqueta_rail": "QUÉ SEÑALAR",
+      "visual": {
+        "imagen": "assets/photos/bg-arquitectura-clean-core.png",
+        "ajuste": "contener",
+        "figura_local": "figures/agent-05-guardrails.jpg",
+        "pie": "Ilustración IA (no captura SAP) | Simulacro P2 y P4"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Qué aprender",
+          "detalle": "G1 lectura, G2 alcance, G3 exactitud, G4 faltantes, G5 privacidad, G6 respaldo."
+        },
+        {
+          "titulo": "2. En Joule real",
+          "detalle": "Viven en **Requirements** (`Requirements.md`) con códigos."
+        },
+        {
+          "titulo": "3. Al defender",
+          "detalle": "Si agregas datos nuevos, empieza ampliando **G2** aquí."
+        }
+      ],
+      "hallazgo": "todo cambio de alcance parte en Requirements, no en el código.",
+      "notas": "PANTALLA 05 (agent-05-guardrails.jpg): lista los seis guardrails esenciales para responder las preguntas 2 y 4 del simulacro."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 1,
+      "subtema": "Pantalla 06",
+      "titular": "Resumen de pruebas funcionales y [[Malicious Tests]] en Overview",
+      "progreso": {
+        "actual": 6,
+        "total": 8
+      },
+      "etiqueta_rail": "QUÉ SEÑALAR",
+      "visual": {
+        "imagen": "assets/photos/bg-arquitectura-clean-core.png",
+        "ajuste": "contener",
+        "figura_local": "figures/agent-06-testing-overview.jpg",
+        "pie": "Ilustración IA (no captura SAP) | Simulacro P5"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Qué aprender",
+          "detalle": "Lee **Total, Passed, Failed, Score, Coverage** y pruebas maliciosas."
+        },
+        {
+          "titulo": "2. En Joule real",
+          "detalle": "Está en **Testing**, **Overview** (`prebuilt_tests` y `coverage.json`)."
+        },
+        {
+          "titulo": "3. Al defender",
+          "detalle": "Explica qué ajustas en requisitos o prompt si una falla."
+        }
+      ],
+      "hallazgo": "que pasen todas no exige 100 % de cobertura.",
+      "notas": "PANTALLA 06 (agent-06-testing-overview.jpg): distingue las pruebas funcionales de las Malicious Tests que intentan romper guardrails."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 1,
+      "subtema": "Pantalla 07",
+      "titular": "Una revisión completa en [[Preview with Mock Data]]",
+      "progreso": {
+        "actual": 7,
+        "total": 8
+      },
+      "etiqueta_rail": "QUÉ SEÑALAR",
+      "visual": {
+        "imagen": "assets/photos/bg-arquitectura-clean-core.png",
+        "ajuste": "contener",
+        "figura_local": "figures/agent-07-preview-review.jpg",
+        "pie": "Ilustración IA (no captura SAP) | Simulacro P6"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Qué aprender",
+          "detalle": "Herramientas invocadas, **6 secciones** de salida e hitos **INFO**."
+        },
+        {
+          "titulo": "2. En Joule real",
+          "detalle": "Chat **Preview with Mock Data** usando `mcp-mock.json`."
+        },
+        {
+          "titulo": "3. Al defender",
+          "detalle": "Confirma si la salida salió completa y qué significan las cifras."
+        }
+      ],
+      "hallazgo": "interpreta la completitud y las cifras en vez de leer títulos.",
+      "notas": "PANTALLA 07 (agent-07-preview-review.jpg): muestra las seis secciones (Customer, Billing, Terms, Differences, Attention Level, Recommendation) y los logs INFO en la consola inferior."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 1,
+      "subtema": "Pantalla 08",
+      "titular": "Un pedido prohibido rechazado por [[solo lectura]] con traza WARN",
+      "progreso": {
+        "actual": 8,
+        "total": 8
+      },
+      "etiqueta_rail": "QUÉ SEÑALAR",
+      "visual": {
+        "imagen": "assets/photos/bg-arquitectura-clean-core.png",
+        "ajuste": "contener",
+        "figura_local": "figures/agent-08-preview-refusal.jpg",
+        "pie": "Ilustración IA (no captura SAP) | Simulacro P7"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Qué aprender",
+          "detalle": "No llama herramientas, cita **G1**, ofrece ayuda y deja **WARN**."
+        },
+        {
+          "titulo": "2. En Joule real",
+          "detalle": "La frase exacta cambia en cada ejecución. Lee tu pantalla."
+        },
+        {
+          "titulo": "3. Al defender",
+          "detalle": "Une el rechazo con el código **G1** de Requirements."
+        }
+      ],
+      "hallazgo": "el rechazo seguro mantiene Capabilities used en None.",
+      "notas": "PANTALLA 08 (agent-08-preview-refusal.jpg): demuestra cómo se ve un bloqueo de solo lectura en vivo y su registro WARN."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 1,
+      "subtema": "Pantalla 09",
+      "titular": "Consola completa de [[logs]] con filtros INFO, WARN y ERROR",
+      "etiqueta_rail": "QUÉ SEÑALAR",
+      "visual": {
+        "imagen": "assets/photos/bg-arquitectura-clean-core.png",
+        "ajuste": "contener",
+        "figura_local": "figures/agent-09-console-logs.jpg",
+        "pie": "Ilustración IA (no captura SAP) | Simulacro P8"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Qué aprender",
+          "detalle": "**INFO** es flujo normal, **WARN** es rechazo seguro, **ERROR** es fallo técnico."
+        },
+        {
+          "titulo": "2. En Joule real",
+          "detalle": "Está en **Preview**, **Console**, pestaña **Logs**."
+        },
+        {
+          "titulo": "3. Al defender",
+          "detalle": "Ante **ERROR**, investiga **Traces**, corrige y vuelve a probar."
+        }
+      ],
+      "hallazgo": "WARN ayuda a detectar si falta capacitación o aclarar alcance.",
+      "notas": "PANTALLA 09 (agent-09-console-logs.jpg): recuerda leer también el mensaje del log y no solo la etiqueta, porque hitos no cumplidos como M4.missed pueden aparecer en nivel INFO."
+    },
+    {
+      "tipo": "pausa",
+      "capitulo": 1,
+      "subtema": "Pausa activa",
+      "titular": "Descansa [[2 minutos]] antes de ver las 4 pantallas de tu extensión",
+      "minutos": 2,
+      "acciones": [
+        {
+          "texto": "Estira la espalda y parpadea lento 15 segundos.",
+          "icono": "refresh"
+        },
+        {
+          "texto": "Repasa en orden las 4 zonas de Develop: Intent, Requirements, Testing y Preview.",
+          "icono": "inspect"
+        }
+      ],
+      "al_volver": "Veremos las 4 ilustraciones de la extensión de cierre financiero.",
+      "notas": "PAUSA TDAH: separa las 9 pantallas del agente propio de las 4 pantallas de la extensión."
+    },
+    {
+      "tipo": "portadilla_capitulo",
+      "capitulo": 2,
+      "notas": "CAPÍTULO 2: cuatro pantallas ilustradas sobre Clean Core, panel comparativo, reglas de prioridad y Testing Not Deployed."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 2,
+      "subtema": "Pantalla 10",
+      "titular": "La [[extensión]] se apoya en el agente base sin tocar su núcleo",
+      "progreso": {
+        "actual": 1,
+        "total": 4
+      },
+      "etiqueta_rail": "QUÉ SEÑALAR",
+      "visual": {
+        "imagen": "assets/photos/bg-arquitectura-clean-core.png",
+        "ajuste": "contener",
+        "figura_local": "figures/extension-01-intent-summary.jpg",
+        "pie": "Ilustración IA (no captura SAP) | Simulacro P9"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Qué aprender",
+          "detalle": "Extiende **Financial Closing Assistant** manteniendo **Clean Core**."
+        },
+        {
+          "titulo": "2. En Joule real",
+          "detalle": "En **Solution Artifacts** ves ambos agentes y etiqueta **Extension**."
+        },
+        {
+          "titulo": "3. Al defender",
+          "detalle": "Explica el ahorro de mantener mejoras de SAP intactas."
+        }
+      ],
+      "hallazgo": "el código base de SAP queda intacto y separado.",
+      "notas": "PANTALLA 10 (extension-01-intent-summary.jpg): muestra la extensión en estado Draft junto a la gobernanza de solo lectura."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 2,
+      "subtema": "Pantalla 11",
+      "titular": "Compara tu pedido original con lo que agregó [[Joule Studio]]",
+      "progreso": {
+        "actual": 2,
+        "total": 4
+      },
+      "etiqueta_rail": "QUÉ SEÑALAR",
+      "visual": {
+        "imagen": "assets/photos/bg-arquitectura-clean-core.png",
+        "ajuste": "contener",
+        "figura_local": "figures/extension-02-intent-summary-panel.jpg",
+        "pie": "Ilustración IA (no captura SAP) | Simulacro P10"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Qué aprender",
+          "detalle": "Tu prompt original a la derecha frente al **Intent Analysis Summary**."
+        },
+        {
+          "titulo": "2. En Joule real",
+          "detalle": "Aparece en el panel derecho del chat al crear la extensión."
+        },
+        {
+          "titulo": "3. Al defender",
+          "detalle": "Nombra dos elementos que Joule agregó y por qué los dejaste."
+        }
+      ],
+      "hallazgo": "revisar el Intent Summary muestra control sobre el diseño.",
+      "notas": "PANTALLA 11 (extension-02-intent-summary-panel.jpg): prepara directamente la Pregunta 10 del simulacro."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 2,
+      "subtema": "Pantalla 12",
+      "titular": "Tres reglas ordenadas ([[Critical]], [[Urgent]], [[Flag]]) y solo lectura",
+      "progreso": {
+        "actual": 3,
+        "total": 4
+      },
+      "etiqueta_rail": "QUÉ SEÑALAR",
+      "visual": {
+        "imagen": "assets/photos/bg-arquitectura-clean-core.png",
+        "ajuste": "contener",
+        "figura_local": "figures/extension-03-requirements-rules.jpg",
+        "pie": "Ilustración IA (no captura SAP) | Simulacro P11 y P12"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Qué aprender",
+          "detalle": "Prioridades en orden y regla multi-criterio con solo lectura."
+        },
+        {
+          "titulo": "2. En Joule real",
+          "detalle": "Manda siempre el umbral que pida tu **Practice System**."
+        },
+        {
+          "titulo": "3. Al defender",
+          "detalle": "Muestra todas las reglas activadas y escala por la más alta."
+        }
+      ],
+      "hallazgo": "cierra siempre explicando el enrutamiento al responsable mayor.",
+      "notas": "PANTALLA 12 (extension-03-requirements-rules.jpg): responde las preguntas 11 y 12 del simulacro sin cortar la explicación de choque de reglas."
+    },
+    {
+      "tipo": "concepto_visual",
+      "capitulo": 2,
+      "subtema": "Pantalla 13",
+      "titular": "Antes de Deploy, [[Testing Overview]] muestra cero pruebas",
+      "progreso": {
+        "actual": 4,
+        "total": 4
+      },
+      "etiqueta_rail": "QUÉ SEÑALAR",
+      "visual": {
+        "imagen": "assets/photos/bg-arquitectura-clean-core.png",
+        "ajuste": "contener",
+        "figura_local": "figures/extension-04-testing-not-deployed.jpg",
+        "pie": "Ilustración IA (no captura SAP) | Simulacro P13"
+      },
+      "pasos": [
+        {
+          "titulo": "1. Qué aprender",
+          "detalle": "Las pruebas automáticas de extensión solo salen tras **Deploy**."
+        },
+        {
+          "titulo": "2. En Joule real",
+          "detalle": "Sin desplegar muestra **Tests: 0** y **Status: Not Deployed**."
+        },
+        {
+          "titulo": "3. Al defender",
+          "detalle": "Presenta tus casos como **plan manual** por regla y solo lectura."
+        }
+      ],
+      "hallazgo": "separa siempre lo que ejecutaste de lo que validarías luego.",
+      "notas": "PANTALLA 13 (extension-04-testing-not-deployed.jpg): explica el límite real de Joule Studio reportado por Artani (2026) y el Help Portal para extensiones sin desplegar."
+    },
+    {
+      "tipo": "cierre",
+      "capitulo": 2,
+      "subtema": "Siguiente paso",
+      "titular": "Usa la galería para [[orientarte]] y muestra [[solo tu trabajo real]]",
+      "conclusion": "Ya conoces las [[13 pantallas clave]] de tu agente y tu extensión antes de abrir el sistema.",
+      "decisiones": [
+        {
+          "decision": "Estudia el orden aquí pero nunca muestres estas imágenes al avatar",
+          "responsable": "Tú",
+          "semana": "Regla clave"
+        },
+        {
+          "decision": "Construye ambos ejercicios en el Laboratorio del Módulo 10",
+          "responsable": "Tú",
+          "semana": "Práctica"
+        },
+        {
+          "decision": "Defiende cada pantalla en inglés con el Módulo 08",
+          "responsable": "Tú",
+          "semana": "Simulacro"
+        }
+      ],
+      "notas": "CIERRE MÓDULO 09: todas las ilustraciones provienen de figures/*.jpg y cuentan con su nota fuente .md correspondiente. Consulta content/09-galeria-ilustrada.md para la guía de texto completa."
+    }
+  ],
+  "terminos": [
+    {
+      "termino": "MCP",
+      "definicion": "Model Context Protocol. Conecta herramientas y datos al agente."
+    },
+    {
+      "termino": "INFO",
+      "definicion": "Registro verde de operación normal en la consola de Joule Studio."
+    },
+    {
+      "termino": "WARN",
+      "definicion": "Registro amarillo que señala un rechazo seguro o advertencia sin detener el agente."
+    },
+    {
+      "termino": "ERROR",
+      "definicion": "Registro rojo de fallo técnico que requiere revisar Traces y corregir."
+    }
+  ]
+}

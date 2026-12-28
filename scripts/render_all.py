@@ -6,14 +6,18 @@ import json
 import os
 import subprocess
 import sys
+import zipfile
 from pathlib import Path
 
-from style_sap_joule import add_image_captions, apply_sap_joule_chrome
+from lxml import etree
+
+from style_sap_joule import add_image_captions, apply_sap_joule_chrome, replace_local_figures
 
 WORKSPACE = Path(__file__).resolve().parent.parent
 TEMPLATE_REPO = Path(os.environ.get("SAP_PPTX_TEMPLATE_DIR", r"C:\my_drive\Portafolio\sap_pptx_template"))
 RENDER_SCRIPT = TEMPLATE_REPO / "scripts" / "render_from_json.py"
 LINT_SCRIPT = TEMPLATE_REPO / "scripts" / "ux_lint.py"
+MAX_PPTX_MB = 5.0
 
 DECKS = [
     ("content/01-exam-route-and-business-ai.json", "decks/01_Ruta_Examen_C_JSD_y_SAP_Business_AI.pptx"),
@@ -23,6 +27,9 @@ DECKS = [
     ("content/05-n8n-workflows-and-governance.json", "decks/05_Orquestacion_n8n_Workflows_y_Gobernanza_GRC.pptx"),
     ("content/06-avatar-defense-simulator.json", "decks/06_Simulador_Defensa_Avatar_IA_y_Cheat_Sheet.pptx"),
     ("content/07-express-review-and-cheat-sheet.json", "decks/07_Repaso_Expres_y_Hoja_de_1_Pagina.pptx"),
+    ("content/08-practical-exam-mock.json", "decks/08_Simulacro_Examen_Practico_C_JSD.pptx"),
+    ("content/09-illustrated-gallery.json", "decks/09_Galeria_Ilustrada_Joule_Studio.pptx"),
+    ("content/10-build-your-agent-lab.json", "decks/10_Laboratorio_Construye_tu_Agente.pptx"),
 ]
 
 FORBIDDEN = [";", "\u2014", "\u2022", "\u00b7", "~", "'"]
@@ -48,6 +55,52 @@ def check_punctuation(json_path: Path) -> list[str]:
 
     walk(data)
     return hits
+
+
+def check_ooxml(pptx_path: Path) -> list[str]:
+    """Validate XML parsing, shape IDs, animation spids, and relationships inside a compiled .pptx."""
+    issues: list[str] = []
+    with zipfile.ZipFile(pptx_path) as z:
+        names = set(z.namelist())
+        for name in sorted(names):
+            if name.endswith((".xml", ".rels")):
+                try:
+                    etree.fromstring(z.read(name))
+                except etree.XMLSyntaxError as err:
+                    issues.append(f"{name}: XML parse error: {err}")
+
+        slides = sorted(n for n in names if n.startswith("ppt/slides/slide") and n.endswith(".xml"))
+        for slide_name in slides:
+            root = etree.fromstring(z.read(slide_name))
+            ids = [el.get("id") for el in root.xpath(".//*[local-name()='cNvPr']")]
+            dups = sorted({x for x in ids if ids.count(x) > 1})
+            if dups:
+                issues.append(f"{slide_name}: duplicate cNvPr ids {dups}")
+            spids = set(ids)
+            for el in root.xpath(".//*[local-name()='timing']//*[@spid]"):
+                spid = el.get("spid")
+                if spid not in spids:
+                    issues.append(f"{slide_name}: dangling timing {etree.QName(el).localname} spid={spid}")
+
+            rels_path = slide_name.replace("ppt/slides/", "ppt/slides/_rels/") + ".rels"
+            rels = etree.fromstring(z.read(rels_path))
+            rel_map = {r.get("Id"): r.get("Target") for r in rels}
+            for rid in set(root.xpath(".//@*[local-name()='embed' or local-name()='link' or local-name()='id']")):
+                if rid and rid.startswith("rId") and rid not in rel_map:
+                    issues.append(f"{slide_name}: missing rel {rid}")
+            for rid, tgt in rel_map.items():
+                if tgt.startswith("http"):
+                    continue
+                resolved = "ppt/" + tgt[3:] if tgt.startswith("../") else "ppt/slides/" + tgt
+                if resolved not in names:
+                    issues.append(f"{slide_name}: broken rel target {rid} -> {resolved}")
+
+        pres = etree.fromstring(z.read("ppt/presentation.xml"))
+        pres_sld_ids = {el.get("id") for el in pres.xpath(".//*[local-name()='sldIdLst']/*[local-name()='sldId']")}
+        for sec_sld in pres.xpath(".//*[local-name()='sectionLst']//*[local-name()='sldId']"):
+            if sec_sld.get("id") not in pres_sld_ids:
+                issues.append(f"ppt/presentation.xml: section references unknown sldId {sec_sld.get('id')}")
+    return issues
 
 
 def main() -> int:
@@ -76,8 +129,22 @@ def main() -> int:
             print("  RENDER ERROR:", r.stderr.strip())
             continue
 
+        spec = json.loads(src.read_text(encoding="utf-8"))
         apply_sap_joule_chrome(dst, TEMPLATE_REPO)
-        add_image_captions(dst, json.loads(src.read_text(encoding="utf-8")))
+        replace_local_figures(dst, spec, WORKSPACE)
+        add_image_captions(dst, spec)
+
+        ooxml_issues = check_ooxml(dst)
+        if ooxml_issues:
+            any_fail = True
+            for issue in ooxml_issues:
+                print("  OOXML:", issue)
+
+        size_mb = dst.stat().st_size / (1024 * 1024)
+        print(f"  Size: {size_mb:.2f} MB")
+        if size_mb > MAX_PPTX_MB:
+            any_fail = True
+            print(f"  SIZE ERROR: {dst.name} exceeds {MAX_PPTX_MB:.1f} MB limit")
 
         l = subprocess.run(
             [sys.executable, str(LINT_SCRIPT), str(dst)],
