@@ -1,7 +1,9 @@
+> [English version](README.en.md)
+
 # docs
 
-Intent and knowledge of this repository, for people and AI tools.
+Propósito y conocimiento del repositorio, para personas y herramientas de IA.
 
-- Goes here: `goals.md` (what this repository is for, written by the owner), `how-it-works.md` (the main flow from start to finish, the parts with their paths, where to start reading and how to check it), `glossary.md` (shared terms), `assumptions.md` (things taken as true without confirmation), `decisions/` (one record per decision), `specs/` (specifications for large changes), and other documentation about the project.
-- Does not go here: user-facing content of the product, generated build output.
-- Naming: kebab-case, for example `api-overview.md`.
+- Va aquí: `goals.md` (para qué existe el repositorio, escrito por su autor), `how-it-works.md` (el flujo principal de principio a fin, las partes con sus rutas, dónde empezar a leer y cómo verificarlo), `glossary.md` (términos compartidos), `assumptions.md` (supuestos sin confirmar todavía), `decisions/` (un registro por decisión), `specs/` (especificaciones para cambios grandes) y otra documentación del proyecto.
+- No va aquí: contenido de estudio orientado al estudiante ni salidas generadas al compilar.
+- Convención de nombres: kebab-case, por ejemplo `how-it-works.md`.

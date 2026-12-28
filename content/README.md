@@ -1,7 +1,9 @@
+> [English version](README.en.md)
+
 # content
 
-The text of the document.
+El texto de estudio y las especificaciones de cada presentación.
 
-- Goes here: One chapter or section per file, numbered in reading order, plus the main file.
-- Does not go here: Figures (figures/), references (bibliography/), templates (templates/).
-- Naming: NN-short-title, for example 03-methods.tex.
+- Va aquí: Un capítulo o sección por archivo, numerado en orden de lectura (`00` a `10`), tanto en Markdown como en las especificaciones `.json` de los 10 módulos.
+- No va aquí: Figuras (`figures/`), referencias (`bibliography/`), plantillas (`templates/`).
+- Convención de nombres: `NN-titulo-corto`, por ejemplo `08-practical-exam-mock.json`.

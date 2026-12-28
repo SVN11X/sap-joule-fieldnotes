@@ -1,9 +1,11 @@
+> [English version](README.en.md)
+
 # decisions
 
-One architecture decision record (ADR) per decision: a short file that says what was decided and why.
+Un registro de decisión de arquitectura (ADR) por decisión: un archivo breve que explica qué se decidió y por qué.
 
-- Goes here: decisions that are hard to undo, add a dependency, introduce or remove a design pattern, or use anything from "Allowed only with a written reason" in `AGENTS.md`.
-- Does not go here: meeting notes, task lists.
-- Naming: `NNNN-short-title.md`, numbered in order, for example `0003-use-medallion-layers.md`. Copy `0000-template.md` to start.
+- Va aquí: decisiones difíciles de revertir, nuevas dependencias, inclusión o retiro de patrones de diseño o excepciones que requieren motivo escrito según `AGENTS.md`.
+- No va aquí: notas de reunión ni listas de tareas.
+- Convención de nombres: `NNNN-titulo-corto.md`, numerados en orden, por ejemplo `0001-version-compiled-decks.md`. Parte copiando `0000-template.md`.
 
-A record stays proposed until the owner accepts it. Records are never deleted. A newer record supersedes an older one.
+Un registro queda como propuesto hasta que el autor lo acepta. Los registros nunca se borran. Un registro nuevo reemplaza al anterior.

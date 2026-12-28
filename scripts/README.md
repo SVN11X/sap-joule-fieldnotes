@@ -1,13 +1,15 @@
+> [English version](README.en.md)
+
 # scripts
 
-Build and UX-lint automation for this repository.
+Automatización de compilación y revisión UX para este repositorio.
 
-## What goes here
+## Qué va aquí
 
-- `render_all.py`: Validates punctuation in `content/01-*.json` through `content/07-*.json`, compiles each deck into `decks/*.pptx` using the sibling `sap_pptx_template` repository (`SAP_PPTX_TEMPLATE_DIR`), applies the SAP Joule Studio structural chrome, and runs `ux_lint.py` on every generated file.
-- `style_sap_joule.py`: Post-render framing pass adding the SAP Deep Cobalt / Joule Indigo spine, Horizon Mist canvas, and header/footer dividers to differentiate decks from GCP layouts while keeping `ux_lint.py` at zero errors. It also writes the optional `visual.pie` text of a `concepto_visual` slide as a caption under its picture.
+- `render_all.py`: Valida puntuación en `content/01-*.json` hasta `content/10-*.json`, compila cada presentación en `decks/*.pptx` usando el repositorio hermano `sap_pptx_template` (`SAP_PPTX_TEMPLATE_DIR`), aplica el acabado estructural de SAP Joule Studio, incrusta ilustraciones locales para el Módulo 09, verifica que ningún `.pptx` supere 5 MB y ejecuta `ux_lint.py` sobre cada archivo generado.
+- `style_sap_joule.py`: Pasada posterior al renderizado que añade el borde lateral Deep Cobalt / Joule Indigo, el lienzo Horizon Mist y divisores de cabecera y pie manteniendo `ux_lint.py` en cero errores. También reemplaza marcadores con las figuras locales de `figures/` (`replace_local_figures`) y escribe `visual.pie` bajo la imagen de cada lámina `concepto_visual`.
 
-## Usage
+## Uso
 
 ```powershell
 python scripts/render_all.py

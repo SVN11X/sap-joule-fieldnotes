@@ -12,7 +12,7 @@ Spanish-speaking developers, consultants, students, and learners starting with z
 
 ## Objectives
 
-1. Cover all four official `C_JSD` exam areas (intent-based development, building and extending AI agents, grounding agents in SAP business context, and deployment and lifecycle management) across plain-language fieldnotes and seven compiled PowerPoint decks.
+1. Cover all four official `C_JSD` exam areas (intent-based development, building and extending AI agents, grounding agents in SAP business context, and deployment and lifecycle management) across plain-language fieldnotes and ten compiled PowerPoint decks.
 2. Prepare candidates to defend their real Joule Studio builds in English across the 24-question (3 x 8) roleplay format using original practice cases, pronunciation guides, and 13 clearly labelled AI-generated UI illustrations.
 3. Keep every technical claim traced to official SAP Learning, SAP Help Portal, SAP Community, or verified exam-run evidence in `bibliography/references.json` and `docs/assumptions.md`.
 4. Maintain reproducible single-command compilation and zero-warning UX linting for all versioned `.pptx` decks.
@@ -26,7 +26,7 @@ Spanish-speaking developers, consultants, students, and learners starting with z
 
 ## Success criteria
 
-- `python scripts/render_all.py` builds all 7 `.pptx` decks with 0 errors and 0 warnings in `ux_lint.py`.
+- `python scripts/render_all.py` builds all 10 `.pptx` decks with 0 errors and 0 warnings in `ux_lint.py`.
 - `standard.py check .` passes with 0 errors and 0 warnings.
 - Every figure in `figures/` carries its AI-generated disclaimer strip, a matching `.md` source note, and a valid link in `content/09-galeria-ilustrada.md`.
 - Verified by the repository author passing `C_JSD_2610` with 80 % (4/5 across all three rubric areas) on December 26, 2026.
@@ -40,7 +40,7 @@ Spanish-speaking developers, consultants, students, and learners starting with z
 
 ## Constraints
 
-- Study content in `content/` is written in Spanish (`content_language: es`) with official SAP English terminology, while repository metadata, docs, commits, and pull requests stay in English.
-- Compiled `.pptx` decks depend on the local sibling `sap_pptx_template` repository (`SAP_PPTX_TEMPLATE_DIR`) and must be rebuilt and committed with any `content/0*.json` change.
+- Study content in `content/` is written in Spanish (`content_language: es`) with official SAP English terminology, and all `README.md` files default to Spanish with an English twin `README.en.md` alongside each one, while repository metadata, `docs/`, commits, and pull requests stay in English.
+- Compiled `.pptx` decks depend on the local sibling `sap_pptx_template` repository (`SAP_PPTX_TEMPLATE_DIR`) and must be rebuilt and committed with any `content/*.json` change.
 - Citations follow APA style in `bibliography/references.json`, text files use UTF-8 with LF line endings, and prose avoids em dashes and semicolons as separators.
 - The free-campaign voucher deadline is December 31, 2026, with the exam moving to the commercial portfolio from January 1, 2027.

@@ -1,6 +1,6 @@
 # Guía Completa desde Cero: SAP Certified - Joule Studio Developer (`C_JSD`)
 
-Esta guía acompaña a las **7 presentaciones interactivas** en `decks/*.pptx`. Si tienes poco tiempo, empieza por la **07**, un repaso exprés de unos 25 minutos que termina con una hoja de repaso de una página. Para ensayar el examen completo usa `content/08-simulacro-examen-practico.md`, con 24 preguntas de práctica. Está escrita para personas con **cero conocimiento previo de SAP** y diseñada en bloques cortos con analogías de la vida diaria para mantener el foco sin abrumarse.
+Esta guía acompaña a las **10 presentaciones interactivas** en `decks/*.pptx`. Si tienes poco tiempo, empieza por la **07**, un repaso exprés de unos 25 minutos que termina con una hoja de repaso de una página. Para ensayar el examen completo usa `content/08-simulacro-examen-practico.md` y su presentación en `decks/08_Simulacro_Examen_Practico_C_JSD.pptx`, con 24 preguntas de práctica. Está escrita para personas con **cero conocimiento previo de SAP** y diseñada en bloques cortos con analogías de la vida diaria para mantener el foco sin abrumarse.
 
 > **Resultado verificado:** El autor de este repositorio aprobó el examen **`C_JSD_2610: SAP Certified - Joule Studio Developer`** el **26 de diciembre de 2026** con **80 %** (nota mínima: 60 %), obteniendo **4/5** en cada una de las tres áreas de la rúbrica oficial en una sesión de **38 min 36 s**. Las mecánicas y aprendizajes de mejora de esa evaluación están integrados en esta guía.
 

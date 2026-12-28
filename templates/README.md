@@ -1,15 +1,17 @@
+> [English version](README.en.md)
+
 # templates
 
-Presentation design system reference for compiling `content/*.json` into PowerPoint decks (`.pptx`).
+Referencia del sistema de diseño para compilar `content/*.json` en presentaciones PowerPoint (`.pptx`).
 
-## Design system
+## Sistema de diseño
 
-All slide decks are compiled using the external **SAP Horizon Executive 2026** repository (`sap_pptx_template`):
+Las diez presentaciones se compilan con el repositorio externo **SAP Horizon Executive 2026** (`sap_pptx_template`):
 
-- **Local sibling path:** `../sap_pptx_template` (configurable via `SAP_PPTX_TEMPLATE_DIR`)
-- **Slide masters:** `M01_Cover_Dark` to `M12_Decision_Closure`
-- **Typography:** SAP `72 Brand` (titles), `72` (body), and `72 Mono` (code/logs)
-- **Learning mode:** `aprendizaje_sap` with click-to-reveal quizzes and progressive steps
-- **UX validation:** `scripts/ux_lint.py` enforced at zero errors and zero warnings
+- **Ruta local hermana:** `../sap_pptx_template` (configurable con `SAP_PPTX_TEMPLATE_DIR`)
+- **Maestros de diapositiva:** `M01_Cover_Dark` a `M12_Decision_Closure`
+- **Tipografía:** SAP `72 Brand` (títulos), `72` (cuerpo) y `72 Mono` (código y logs)
+- **Modo de aprendizaje:** `aprendizaje_sap` con cuestionarios revelados al clic y pasos progresivos
+- **Validación UX:** `scripts/ux_lint.py` exigido en cero errores y cero advertencias
 
-Keep `sap_pptx_template` unmodified; do not copy its binaries into this folder.
+Mantén `sap_pptx_template` sin modificar y no copies sus binarios en esta carpeta.

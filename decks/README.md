@@ -1,9 +1,11 @@
+> [English version](README.en.md)
+
 # decks
 
-The seven compiled study decks, ready to download and open in PowerPoint.
+Las diez presentaciones de estudio compiladas, listas para descargar y abrir en PowerPoint.
 
-- Goes here: The `.pptx` files that `python scripts/render_all.py` writes, one per `content/0*.json` spec.
-- Does not go here: Hand-edited decks, other formats, or files that no spec in `content/` produces. Change the spec and compile again instead.
-- Naming: the two-digit module number of the source spec, then the Spanish deck title in `Title_Case_With_Underscores`, for example `01_Ruta_Examen_C_JSD_y_SAP_Business_AI.pptx`. `scripts/render_all.py` sets each name.
+- Va aquí: Los archivos `.pptx` que genera `python scripts/render_all.py`, uno por cada especificación `01` a `10` en `content/`.
+- No va aquí: Presentaciones editadas a mano, otros formatos ni archivos que no nazcan de una especificación en `content/`. Cambia el archivo `.json` y vuelve a compilar.
+- Convención de nombres: el número de módulo de dos dígitos seguido del título en español en `Title_Case_With_Underscores`, por ejemplo `01_Ruta_Examen_C_JSD_y_SAP_Business_AI.pptx`. `scripts/render_all.py` fija cada nombre.
 
-Commit a regenerated deck in the same pull request as the `content/` change it reflects. Third-party images and icons inside the decks are credited in `docs/credits.md`.
+Envía la presentación regenerada en el mismo pull request que el cambio en `content/`. Las imágenes e iconos de terceros usados dentro de los mazos están acreditados en `docs/credits.md`.

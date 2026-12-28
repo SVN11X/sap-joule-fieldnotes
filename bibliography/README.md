@@ -1,7 +1,9 @@
+> [English version](README.en.md)
+
 # bibliography
 
-References.
+Referencias bibliográficas.
 
-- Goes here: A single references.bib or references.json, and citation style files.
-- Does not go here: Full-text PDFs of other authors' work.
-- Naming: references.bib
+- Va aquí: Un único archivo `references.bib` o `references.json`, y archivos de estilo de cita.
+- No va aquí: Archivos PDF con el texto completo de trabajos de otros autores.
+- Convención de nombres: `references.bib` o `references.json`.

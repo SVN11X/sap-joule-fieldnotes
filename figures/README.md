@@ -1,7 +1,9 @@
+> [English version](README.en.md)
+
 # figures
 
-Figures with their sources.
+Figuras e ilustraciones con sus notas de fuente.
 
-- Goes here: Each exported figure next to its source (script, drawing or data) with the same base name.
-- Does not go here: Photos or media that are not figures.
-- Naming: kebab-case, for example robot-architecture.svg next to robot-architecture.drawio.
+- Va aquí: Cada figura exportada junto a su fuente (script, dibujo o nota `.md`) con el mismo nombre base. Las 13 ilustraciones de esta carpeta también quedan integradas en `decks/09_Galeria_Ilustrada_Joule_Studio.pptx`.
+- No va aquí: Fotos o medios que no sean figuras.
+- Convención de nombres: kebab-case, por ejemplo `agent-02-intent-summary.jpg` junto a `agent-02-intent-summary.md`.

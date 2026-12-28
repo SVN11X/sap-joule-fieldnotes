@@ -15,7 +15,7 @@ This is an independent study resource. It is not an official SAP product and SAP
 
 ## Illustrations in figures/
 
-The 13 `agent-*.jpg` and `extension-*.jpg` images were generated with Google Gemini by the repository owner. They imitate a product screen for study, are not SAP screenshots, and carry a label that says so. The SAP name and logo belong to SAP SE.
+The 13 `agent-*.jpg` and `extension-*.jpg` images were generated with Google Gemini by the repository owner. They imitate a product screen for study, are not SAP screenshots, and carry a label that says so. All 13 illustrations are also embedded in Module 09 (`decks/09_Galeria_Ilustrada_Joule_Studio.pptx`). The SAP name and logo belong to SAP SE.
 
 ## Icons in the decks
 
