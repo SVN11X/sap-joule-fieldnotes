@@ -1,62 +1,64 @@
-> [English version](README.en.md)
+[Read this page in English](README.en.md)
 
-# sap-joule-fieldnotes
+# Apuntes para certificarse en Joule Studio
 
-Apuntes de estudio y diez presentaciones modulares en PowerPoint (en español, conservando los términos oficiales de SAP en inglés) para preparar el examen de certificación por escenarios **SAP Certified - Joule Studio Developer (`C_JSD`)**.
+Apuntes y presentaciones en español para preparar el examen **SAP Certified - Joule Studio Developer (`C_JSD`)**.
 
-> **Resultado verificado del examen:** El autor de este repositorio aprobó **`C_JSD_2610: SAP Certified - Joule Studio Developer`** el **26 de diciembre de 2026** con **80 %** (nota mínima: 60 %), obteniendo **4/5** en las tres áreas oficiales de la rúbrica en una sesión de roleplay de **38 min 36 s**. Las mecánicas verificadas y los aprendizajes de mejora de esa evaluación están integrados en estas notas.
+> Es un recurso de estudio independiente. **No es un producto oficial de SAP ni cuenta con su respaldo.** SAP y Joule son marcas de SAP SE ([créditos](docs/credits.md)).
 
-## Resumen del examen y reglas críticas
+![Tres pasos: un repaso corto, los módulos de estudio y un simulacro de preguntas.](docs/images/study-route.es.svg)
 
-- **Plazos de campaña:** Reclama el cupón gratuito hasta el **31 de diciembre de 2026** (botón **Activate** en la [página de la campaña](https://learning.sap.com/joule-studio-certification)) y completa el examen hasta el **31 de enero de 2027**. La página de la campaña lo indica en *More time to get certified*, pero la FAQ de la campaña da dos fechas: una respuesta indica 31 de enero de 2027 y otra dice que el intento vence el 31 de diciembre de 2026. Pide a soporte de SAP Learning que confirme el plazo por escrito. Sin respuesta, lo más seguro es terminar antes del 31 de diciembre de 2026.
-- **Un solo intento gratuito:** Si repruebas, el intento de la campaña se consume y no hay repetición gratis. La FAQ general indica que, si repruebas y queda tiempo en el reloj, puedes reintentar de inmediato dentro del mismo intento. La página del examen, vista el 26 de diciembre de 2026, lo confirma: puedes reintentar el roleplay con IA hasta aprobar o hasta que se acabe el tiempo. Envía con **Submit & Exit** antes de que termine el reloj y no cierres la página, porque cerrarla pierde el intento. No puedes volver a inscribirte en la campaña. Desde el **1 de enero de 2027**, el examen pasa al portafolio comercial (compra directa o suscripción a SAP Learning Hub), y el intento fallido de la campaña no cuenta para el límite comercial. La regla general permite hasta cuatro intentos en 12 meses, con 24 horas entre cada uno, y un año de espera tras el cuarto fallo.
-- **Después de aprobar:** La insignia digital y el certificado aparecen en la sección **Certification** de tu perfil de SAP Learning. La certificación sigue vigente al terminar la campaña y queda sujeta a las reglas estándar de *Stay Certified* al pasar al portafolio comercial.
-- **Qué evalúa el examen:** El anuncio oficial de SAP Learning nombra cuatro áreas: desarrollo basado en intención (*intent-based development*), creación y extensión de agentes IA, anclaje de agentes en el contexto de negocio de SAP y despliegue junto con gestión del ciclo de vida.
-- **Dos actividades obligatorias:** Los ejercicios del *Practice System* y el examen por escenarios. No llega correo de confirmación al inscribirte y no necesitas una subcuenta personal de SAP BTP.
-- **Requisito previo de SAP Universal ID:** Asocia **dos direcciones de correo distintas** a tu SAP Universal ID antes de registrarte.
-- **Regla de las 24 horas:** El reloj de 24 horas empieza al inscribirte en el **Practice System** (no al reclamar el cupón) y cubre tanto los ejercicios prácticos **como** el examen en vivo de 2 horas. Estudia toda la teoría antes de abrir el Practice System. Al vencer las 24 horas ya no puedes rendir.
-- **Empieza en un día hábil:** Abre el Practice System entre lunes y miércoles. El soporte de SAP Learning responde de lunes a viernes. Cuando falló el Agent Catalog del 11 al 14 de diciembre de 2026, quienes estaban en fin de semana esperaron unos dos días por respuesta (hilo en SAP Learning Q&A).
-- **Primero el Practice System:** SAP señala que saltarse los ejercicios prácticos o la guía del examen es la causa más común de reprobar. Los planos de ejercicios de estas presentaciones son ejemplos reportados por la comunidad y siempre mandan las instrucciones de tu Practice System.
-- **No despliegues salvo que te lo pidan:** Dos candidatos que aprobaron reportan que el examen corre tu agente con datos simulados (*mock*). Construye, prueba con datos simulados y detente ahí. Uno de ellos desplegó por su cuenta y perdió horas con errores de permisos de IAS que el examen no mide.
-- **Plan B en el Practice System:** En diciembre de 2026, la Task 3 pedía extender el *Financial Closing Assistant* desde el Agent Catalog. Si el catálogo muestra *Failed to load agents*, falta el ícono Develop o no carga el roleplay, abre un caso de soporte de inmediato. El Módulo 06 detalla el plan alternativo de la comunidad y sus límites.
-- **Formato del roleplay:** Ventana total de 2 horas (máximo **60 minutos por intento de roleplay**), 60 % para aprobar. Las instrucciones del roleplay piden a los candidatos **usar Joule Studio y presentar respuestas en inglés**, aunque el avatar de IA y el coaching puedan mostrarse en español o en inglés según la configuración de idioma. Un avatar de IA te pide mostrar los agentes que construiste y responder preguntas sobre ellos compartiendo pantalla con **Share your screen**. Como alternativa sin IA puedes grabar un video solo en inglés, revisado por personas en hasta 20 días hábiles: archivo `.mp4` menor a 1,000 MB con pantalla y audio, grabado con Shift + Command + 5 en Mac o Microsoft Clipchamp en Windows, exportado de nuevo en 720p si pesa demasiado. El roleplay especifica **24 preguntas en 3 bloques de 8**: 8 sobre tu agente personalizado, 8 sobre el asistente estándar extendido y 8 en la Parte 2 (**SAP AI Beyond the Build: AI Strategy, Governance, and Agent Operations**). Un reporte de la comunidad contó 20 preguntas (unas 15 sobre tus dos construcciones y 5 sobre habilidades de SAP Business AI Platform), y ambos confirman que la mayor parte evalúa lo que construiste.
-- **Día del examen:** Elige **Save and view analysis** para ver tu puntaje antes de enviar. Dentro del roleplay puedes usar **Retry** si queda tiempo en la ventana de 2 horas, o **I'm Done**, y luego finalizar con **Submit & Exit** en la página del examen. Si ocurre una breve interrupción de conexión al calcular la nota, deja la página abierta porque el resultado termina procesándose. La IA evalúa el significado de cada respuesta y califica cada una de las tres áreas de 1 (Insufficient) a 5 (Excellent). Para pasar de 4/5 a 5/5, interpreta métricas en pantalla (línea base frente a meta en Intent Summary) y la completitud de Preview en lugar de solo leer nombres de secciones, completa las explicaciones de choque entre múltiples reglas y cierra cada respuesta múltiple con impacto de negocio. El botón de pausa congela al avatar, pero no el reloj. El micrófono es obligatorio y la cámara es opcional. Una red corporativa puede bloquear el roleplay: usa otra red o pide a TI permitir `*.yoodli.ai` y `storage.googleapis.com`. Si el avatar sale en otro idioma, reinicia el navegador por completo, fija inglés como primer idioma preferido y borra la caché. El video oficial de la FAQ añade que el examen no es supervisado y es a libro abierto (se permiten SAP Help Portal y SAP Joule for Consultants), que puedes decir "let me start again" para reformular y que la IA cierra la simulación sola al responder todo. Quienes aprobaron suman tres hábitos: hacer preguntas aclaratorias si el requisito es vago, abrir cada pantalla antes de explicarla y mantener un solo idioma en toda la sesión.
-- **Curso oficial:** El trayecto *Developing with Joule Studio* tiene tres pasos: el curso **AIJ200** *Introducing Joule Studio* (4 unidades, 7 lecciones, 1 h 16 min), el sistema de práctica *Hands-on Practice for Joule Studio Developer* y el examen. El curso es gratuito, también está disponible [en español](https://learning.sap.com/courses/introducing-joule-studio-es), y sus cuatro cuestionarios de unidad son públicos.
+## La idea en un minuto
 
-## Módulos de estudio (`content/` y `decks/`)
+Vas a rendir este examen y no sabes qué estudiar primero. La información oficial está repartida y casi toda en inglés. Los nombres nuevos se acumulan.
 
-¿Tienes poco tiempo o necesitas una ruta corta para déficit de atención? Abre primero el módulo 07, un repaso exprés de unos 25 minutos con hoja resumen de una página, y vuelve a abrirlo el día anterior al examen.
+Con estos apuntes:
 
-Para la ruta completa, empieza por la guía escrita sin jerga `content/00-guia-completa-desde-cero.md` (no asume conocimiento previo de SAP) y luego abre cada presentación interactiva en modo Presentación (`F5`) en PowerPoint para usar revelados al clic, recorridos de código y JSON, pausas activas de 2 minutos y cuestionarios:
+1. **⏱️ Empieza** por el repaso exprés, de unos 25 minutos.
+2. **📚 Estudia** la guía desde cero y los módulos en presentaciones.
+3. **❓ Practica** con el simulacro de 24 preguntas.
+4. **🔧 Construye** tu propio asistente con el laboratorio guiado.
 
-| Módulo | Fuente (`content/`) | Presentación compilada (`decks/`) | Láminas | Enfoque |
-| :---: | :--- | :--- | :---: | :--- |
-| 00 | `content/00-guia-completa-desde-cero.md` | Guía escrita | N/A | Diccionario sin jerga, cronología verificada 2023-2026, flujo de 6 etapas, 5 pruebas mock, logs y guiones C-A-G |
-| 01 | `content/01-exam-route-and-business-ai.json` | `decks/01_Ruta_Examen_C_JSD_y_SAP_Business_AI.pptx` | 37 | SAP/ERP/HANA/BTP/Cloud/API/JSON desde cero, historia 2023-2026, caso Factura #90412 de María, pilares oficiales de Business AI Platform, principios de agentes confiables, quiz Unidad 1, Assistants vs. Agents, AI Core/Launchpad, Knowledge Graph y reglas 24 h / 3x8 |
-| 02 | `content/02-joule-studio-and-ibd.json` | `decks/02_Joule_Studio_e_Intent_Based_Development.pptx` | 35 | Interfaz de Joule Studio, 6 etapas oficiales de IBD, Quick Create vs. Iterative Track, Intent vs. PRD vs. Specification, caza de errores, Testing oficial, evaluaciones y memoria, escalera de pruebas y quizzes de Unidades 2 y 3 |
-| 03 | `content/03-custom-agents-guardrails-testing.json` | `decks/03_Agentes_IA_Personalizados_Guardrails_y_Testing.pptx` | 24 | Anatomía de 5 piezas, chunking/vectores, prompt de 6 bloques, laboratorio de prompt injection, 5 pruebas mock, detective de logs, puerto ocupado y respaldo ZIP, plano Ejercicio 1 |
-| 04 | `content/04-lob-extensions-mcp-hooks.json` | `decks/04_Extension_Agentes_SAP_LoB_MCP_y_Hooks.pptx` | 30 | Duelo extender vs. crear, Agent Catalog y Clean Core en Ejercicio 2 (`Critical`/`Urgent`/`Flag`), recorrido oficial de extensión, `solution.yaml` línea por línea, MCP, A2A, Hooks, límites GA (solo Instructions) y quiz de extensión |
-| 05 | `content/05-n8n-workflows-and-governance.json` | `decks/05_Orquestacion_n8n_Workflows_y_Gobernanza_GRC.pptx` | 28 | SAP + n8n (TechEd 2025, 12 mayo 2026 y estado limited preview), hook vs. webhook, Idea Board y flujo oficial n8n, lienzo de 7 nodos, maqueta y Webhook real, torre de control SAP AI Agent Hub, responsables, Data Masking y permisos |
-| 06 | `content/06-avatar-defense-simulator.json` | `decks/06_Simulador_Defensa_Avatar_IA_y_Cheat_Sheet.pptx` | 30 | Cómo avanza el examen, Technical Readiness Checklist, inicio en Activity, libro abierto, Share your screen, video sin IA, arreglo de idioma, agenda de 24 h, post-examen, 4 pestañas, fallas comunes, plan B, fórmula C-A-G, duelo de respuestas, 15 preguntas, reglas del día y plan de 7 días |
-| 07 | `content/07-express-review-and-cheat-sheet.json` | `decks/07_Repaso_Expres_y_Hoja_de_1_Pagina.pptx` | 21 | Repaso exprés de 25 minutos para déficit de atención: plan corto de 4 días, reglas, plazos, tareas, 6 etapas IBD, Quick Create vs. Iterative Track, Instructions/Tools/Hooks, MCP vs. A2A vs. n8n, C-A-G y hoja resumen de una página |
-| 08 | `content/08-practical-exam-mock.json` | `decks/08_Simulacro_Examen_Practico_C_JSD.pptx` | 20 | Simulacro completo de 24 preguntas originales en 3 bloques de 8, mapa real de Develop, 6 preguntas extra, frases de rescate en inglés, pauta de 6 puntos y guía escrita con pronunciación en `content/08-simulacro-examen-practico.md` |
-| 09 | `content/09-illustrated-gallery.json` | `decks/09_Galeria_Ilustrada_Joule_Studio.pptx` | 20 | Galería visual con las 13 ilustraciones hechas con IA de `figures/` (9 del agente y 4 de la extensión), sin capturas de SAP, alineadas a `content/09-galeria-ilustrada.md` y a las preguntas 1 a 13 del simulacro |
-| 10 | `content/10-build-your-agent-lab.json` | `decks/10_Laboratorio_Construye_tu_Agente.pptx` | 16 | Laboratorio práctico: 5 preguntas de diseño, guardrails G1 a G6, 6 pruebas antes de construir, flujo Develop, experimento de fallo con G4, extensión sin Deploy (`Tests: 0`) y defensa de 1 minuto con guía escrita en `content/10-laboratorio-construye-tu-agente.md` |
+## Palabras que vas a encontrar
 
-## Compilar y verificar
+| Palabra | Qué significa |
+| --- | --- |
+| SAP | La empresa que hace programas de gestión para otras empresas. |
+| Joule Studio | La herramienta de SAP para crear asistentes de inteligencia artificial. |
+| Agente | Un asistente de inteligencia artificial que además puede hacer tareas. |
+| Certificación | Un examen que, si lo apruebas, te da un certificado de SAP. |
+| Módulo | Una parte del curso: un tema con su presentación. |
 
-Las diez presentaciones se compilan con el sistema de diseño hermano **SAP Horizon Executive 2026** (`sap_pptx_template`, configurable con `SAP_PPTX_TEMPLATE_DIR`) y se auditan con `ux_lint.py` con cero errores y cero advertencias:
+## Inicio rápido
 
-```powershell
-python scripts/render_all.py
-```
+Necesitas PowerPoint. No tienes que programar.
 
-Los archivos compilados viven en `decks/` y están versionados porque GitHub Actions no alcanza la plantilla hermana para compilarlos. Cualquier cambio en un archivo `content/*.json` requiere ejecutar este comando y enviar el `.pptx` regenerado en el mismo pull request.
+1. Descarga [el repaso exprés](decks/07_Repaso_Expres_y_Hoja_de_1_Pagina.pptx) con el botón de descarga de GitHub.
+2. Ábrelo y presiona `F5` para verlo en modo presentación.
 
-## Referencias y estilo de citas
+Aparecen 21 láminas. El contenido se muestra poco a poco, con cada clic. Las otras presentaciones están en la carpeta [decks](decks) y la guía escrita está en [la guía desde cero](content/00-guia-completa-desde-cero.md).
 
-Las citas siguen el estilo **APA**. Todas las referencias oficiales de SAP Learning, SAP Help Portal, SAP Developer Center y SAP Community están catalogadas en `bibliography/references.json`. Las imágenes e iconos de terceros usados dentro de los mazos están acreditados en `docs/credits.md`.
+Antes de inscribirte, lee los [plazos y reglas del examen](docs/reference.md#exam-summary-and-critical-rules). Hay fechas que vencen y SAP puede cambiarlas.
 
-## Estructura del repositorio
+## Un paso más: qué pasa por dentro
 
-Este repositorio sigue `SVN11X/standards@v1` (perfil `docs`, licencia `CC-BY-4.0`, `content_language: es`). Consulta `docs/how-it-works.md` y `AGENTS.md` para conocer las convenciones. Cada carpeta incluye `README.md` en español y su gemelo en inglés `README.en.md`.
+![El contenido se escribe en archivos, un programa arma las presentaciones y otro programa las revisa.](docs/images/how-it-works.es.svg)
+
+El contenido de cada módulo vive en un archivo de texto. Un programa arma la presentación y otro revisa su diseño. Para compilar necesitas además la [plantilla para SAP](https://github.com/SVN11X/sap-pptx-template), descrita en [cómo funciona](docs/how-it-works.md).
+
+## Para profundizar
+
+| Si quieres | Lee |
+| --- | --- |
+| Ver las reglas del examen, los 11 módulos y cómo compilar | [Referencia (en inglés)](docs/reference.md) |
+| Practicar en inglés las preguntas | [Simulacro](content/08-simulacro-examen-practico.md) |
+| Armar tu asistente paso a paso | [Laboratorio](content/10-laboratorio-construye-tu-agente.md) |
+| Saber de dónde salen los datos | [Bibliografía](bibliography/references.json) |
+
+## Contribuir
+
+Abre una tarea en la pestaña Issues. Las reglas para los cambios están en [AGENTS.md](AGENTS.md).
+
+## Licencia
+
+[CC-BY-4.0](LICENSE), que permite usar y adaptar el contenido si das crédito. Las marcas y los materiales de terceros pertenecen a sus dueños.

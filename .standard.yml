@@ -8,7 +8,7 @@ setup: done
 license: CC-BY-4.0
 content_language: es
 github:
-  description: Study fieldnotes and SAP Horizon PowerPoint decks for the SAP Certified - Joule Studio Developer (C_JSD) exam.
+  description: Apuntes y presentaciones en español para preparar el examen de Joule Studio, la herramienta de SAP para crear asistentes de inteligencia artificial.
   homepage: ''
   topics:
   - documentation
