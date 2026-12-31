@@ -1,0 +1,25 @@
+# The content of each image. The style and the icons live in SVN11X/standards. Never edit an SVG by hand.
+# From a clone of standards: python scripts/diagrams.py build --folder ../sap-joule-fieldnotes/docs/images
+
+diagrams:
+  study-route:
+    format: steps
+    title: {es: "¿Por dónde empiezas?", en: "Where do you start?"}
+    alt:
+      es: "Tres pasos: un repaso corto, los módulos de estudio y un simulacro de preguntas."
+      en: "Three steps: a short review, the study modules and a mock of questions."
+    cards:
+      - {role: neutral, icon: calendar, es: ["Repaso corto", "módulo 07"], en: ["Short review", "module 07"]}
+      - {role: work, icon: study, es: ["Estudias", "guía y módulos"], en: ["You study", "guide, modules"]}
+      - {role: person, icon: question, es: ["Te pruebas", "módulo 08"], en: ["Test yourself", "module 08"]}
+
+  how-it-works:
+    format: steps
+    title: {es: "¿Cómo se arma cada presentación?", en: "How is each deck built?"}
+    alt:
+      es: "El contenido se escribe en archivos, un programa arma las presentaciones y otro programa las revisa."
+      en: "The content is written in files, a program builds the decks and another program checks them."
+    cards:
+      - {role: person, icon: document, es: ["Contenido", "en archivos"], en: ["Content", "in files"]}
+      - {brand: python, es: ["Python", "arma láminas"], en: ["Python", "builds slides"]}
+      - {role: check, icon: check, es: ["Revisión", "automática"], en: ["Check", "automatic"]}
